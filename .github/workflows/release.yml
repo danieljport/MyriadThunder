@@ -20,7 +20,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
       - name: Build and self-test
         run: ./gradlew build coretest --no-daemon
-      - name: Package the jar (a zip too: some browsers refuse to download a bare jar)
+      - name: Package the jar and a zip of it (some browsers refuse a bare jar)
         run: |
           set -e
           jar=$(ls build/libs/myriad-thunder-*.jar | grep -v -e sources -e dev | head -1)
@@ -34,7 +34,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           notes="docs/release-notes/RELEASE_NOTES-${VERSION}.md"
-          [ -f "$notes" ] || notes=""
-          gh release create "$GITHUB_REF_NAME" "$JAR" "$ZIP" \
-            --draft --title "Myriad Thunder ${VERSION}" \
-            ${notes:+--notes-file "$notes"} ${notes:---generate-notes}
+          if [ -f "$notes" ]; then extra=(--notes-file "$notes"); else extra=(--generate-notes); fi
+          gh release create "$GITHUB_REF_NAME" "$JAR" "$ZIP" --draft \
+            --title "Myriad Thunder ${VERSION}" "${extra[@]}"
