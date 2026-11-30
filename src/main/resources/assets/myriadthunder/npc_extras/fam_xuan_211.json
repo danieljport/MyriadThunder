@@ -1,0 +1,105 @@
+{
+ "tex": "fam_xuan_211",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    7,
+    -1.5
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "twin_bun"
+  },
+  {
+   "part": "head",
+   "from": [
+    1.5,
+    7,
+    -1.5
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "uv": [
+    12,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "twin_bun"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    8,
+    -0.5
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    24,
+    0
+   ],
+   "inflate": 0.1,
+   "name": "hairpin"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.6,
+    -4,
+    1.5
+   ],
+   "size": [
+    1,
+    8,
+    1
+   ],
+   "uv": [
+    32,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hair_lock_l",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    3.6,
+    -1,
+    1.5
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    36,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hair_lock_r",
+   "keep": 1
+  }
+ ]
+}

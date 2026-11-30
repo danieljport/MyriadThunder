@@ -1,7 +1,7 @@
 {
- "tex": "evergreen_core_f",
+ "tex": "evergreen_core_f_1",
  "w": 64,
- "h": 128,
+ "h": 192,
  "slim": false,
  "cubes": [
   {
@@ -355,6 +355,25 @@
    ],
    "inflate": 0.2,
    "name": "gold_pin"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -4.5,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "pendant"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
- "tex": "evergreen_disciple_m",
+ "tex": "evergreen_disciple_m_2",
  "w": 64,
- "h": 64,
+ "h": 128,
  "slim": false,
  "cubes": [
   {
@@ -288,6 +288,35 @@
    ],
    "inflate": 0.0,
    "name": "ribbon"
+  },
+  {
+   "part": "body",
+   "from": [
+    -4.5,
+    -9.6,
+    2.1
+   ],
+   "size": [
+    9,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    64
+   ],
+   "inflate": 0.0,
+   "name": "flute",
+   "rot": [
+    0,
+    0,
+    14
+   ],
+   "pivot": [
+    0,
+    -9.1,
+    2.6
+   ]
   }
  ]
 }

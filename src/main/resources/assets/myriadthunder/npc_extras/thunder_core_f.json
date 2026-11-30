@@ -1,7 +1,103 @@
 {
  "tex": "thunder_core_f",
  "w": 64,
- "h": 128,
+ "h": 192,
  "slim": false,
- "cubes": []
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -2.5,
+    8,
+    -2.5
+   ],
+   "size": [
+    5,
+    2,
+    5
+   ],
+   "uv": [
+    0,
+    64
+   ],
+   "inflate": 0.0,
+   "name": "cap"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1,
+    10,
+    -1
+   ],
+   "size": [
+    2,
+    1,
+    2
+   ],
+   "uv": [
+    20,
+    64
+   ],
+   "inflate": 0.0,
+   "name": "topknot"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    1,
+    -5
+   ],
+   "size": [
+    3,
+    6,
+    1
+   ],
+   "uv": [
+    28,
+    64
+   ],
+   "inflate": 0.0,
+   "name": "tail_lock"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    6,
+    -5
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    36,
+    64
+   ],
+   "inflate": 0.3,
+   "name": "hair_tie"
+  },
+  {
+   "part": "body",
+   "from": [
+    1.0,
+    -3.4,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "brooch"
+  }
+ ]
 }

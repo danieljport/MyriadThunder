@@ -1,0 +1,84 @@
+{
+ "tex": "fam_du_9",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    6,
+    -4.5
+   ],
+   "size": [
+    9,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.1,
+   "name": "crown_braid"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    6,
+    3.5
+   ],
+   "size": [
+    9,
+    2,
+    1
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "inflate": 0.1,
+   "name": "crown_braid"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    6,
+    -3.5
+   ],
+   "size": [
+    1,
+    2,
+    7
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "inflate": 0.1,
+   "name": "crown_braid"
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    6,
+    -3.5
+   ],
+   "size": [
+    1,
+    2,
+    7
+   ],
+   "uv": [
+    0,
+    9
+   ],
+   "inflate": 0.1,
+   "name": "crown_braid"
+  }
+ ]
+}

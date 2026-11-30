@@ -1,0 +1,141 @@
+{
+ "tex": "fam_xuan_60",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "rarm",
+   "from": [
+    -3.5,
+    0.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "broad_shoulder"
+  },
+  {
+   "part": "larm",
+   "from": [
+    -1.5,
+    0.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "broad_shoulder"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    6,
+    -4.5
+   ],
+   "size": [
+    9,
+    2,
+    1
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "inflate": 0.1,
+   "name": "crown_braid"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    6,
+    3.5
+   ],
+   "size": [
+    9,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    6
+   ],
+   "inflate": 0.1,
+   "name": "crown_braid"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    6,
+    -3.5
+   ],
+   "size": [
+    1,
+    2,
+    7
+   ],
+   "uv": [
+    20,
+    6
+   ],
+   "inflate": 0.1,
+   "name": "crown_braid"
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    6,
+    -3.5
+   ],
+   "size": [
+    1,
+    2,
+    7
+   ],
+   "uv": [
+    36,
+    6
+   ],
+   "inflate": 0.1,
+   "name": "crown_braid"
+  },
+  {
+   "part": "head",
+   "from": [
+    2,
+    7.5,
+    3.6
+   ],
+   "size": [
+    2,
+    1,
+    1
+   ],
+   "uv": [
+    52,
+    6
+   ],
+   "inflate": 0.2,
+   "name": "hairpin"
+  }
+ ]
+}

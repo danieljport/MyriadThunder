@@ -1,0 +1,221 @@
+{
+ "tex": "fam_wei_16",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -1,
+    6,
+    -4.5
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "braid_root"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    0,
+    -5
+   ],
+   "size": [
+    3,
+    7,
+    1
+   ],
+   "uv": [
+    46,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "braid_head"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -3,
+    -4
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    54,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -5,
+    -4
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    0,
+    8
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -7,
+    -4
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    8,
+    8
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -9,
+    -4
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    16,
+    8
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -0.5,
+    -11,
+    -4
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    24,
+    8
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    2.0,
+    -5.0
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    28,
+    8
+   ],
+   "inflate": 0.0,
+   "name": "band_tail_a",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    0.5,
+    2.0,
+    -5.0
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    32,
+    8
+   ],
+   "inflate": 0.0,
+   "name": "band_tail_b",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.6,
+    -4,
+    1.5
+   ],
+   "size": [
+    1,
+    8,
+    1
+   ],
+   "uv": [
+    36,
+    8
+   ],
+   "inflate": 0.0,
+   "name": "hair_lock_l",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    3.6,
+    -1,
+    1.5
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    40,
+    8
+   ],
+   "inflate": 0.0,
+   "name": "hair_lock_r",
+   "keep": 1
+  }
+ ]
+}

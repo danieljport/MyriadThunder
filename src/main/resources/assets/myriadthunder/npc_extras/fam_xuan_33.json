@@ -1,0 +1,144 @@
+{
+ "tex": "fam_xuan_33",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "rarm",
+   "from": [
+    -3.5,
+    0.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "broad_shoulder"
+  },
+  {
+   "part": "larm",
+   "from": [
+    -1.5,
+    0.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "broad_shoulder"
+  },
+  {
+   "part": "rarm",
+   "from": [
+    -2,
+    -13,
+    -2.5
+   ],
+   "size": [
+    1,
+    3,
+    5
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "fan"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1,
+    -1.5,
+    3.5
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    52,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "beard_tuft"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.6,
+    -4,
+    1.5
+   ],
+   "size": [
+    1,
+    8,
+    1
+   ],
+   "uv": [
+    58,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hair_lock_l",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    3.6,
+    -1,
+    1.5
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    0,
+    9
+   ],
+   "inflate": 0.0,
+   "name": "hair_lock_r",
+   "keep": 1
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -4.5,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    4,
+    9
+   ],
+   "inflate": 0.0,
+   "name": "pendant",
+   "keep": 1
+  }
+ ]
+}

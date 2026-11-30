@@ -1,0 +1,66 @@
+{
+ "tex": "fam_pei_51",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "rarm",
+   "from": [
+    -2,
+    -13,
+    -2.5
+   ],
+   "size": [
+    1,
+    3,
+    5
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "fan"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1,
+    -1.5,
+    3.5
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    12,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "beard_tuft"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -4.5,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    18,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "pendant",
+   "keep": 1
+  }
+ ]
+}

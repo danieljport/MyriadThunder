@@ -1,0 +1,144 @@
+{
+ "tex": "fam_murong_66",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "body",
+   "from": [
+    -4.5,
+    -8,
+    -3
+   ],
+   "size": [
+    9,
+    8,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "short_cape"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    4,
+    -5
+   ],
+   "size": [
+    3,
+    2,
+    1
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "tied_knot"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    4.5,
+    -5.3
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    28,
+    0
+   ],
+   "inflate": 0.2,
+   "name": "hair_tie"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1,
+    0,
+    -5
+   ],
+   "size": [
+    2,
+    4,
+    1
+   ],
+   "uv": [
+    36,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "tied_tail"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    9.5,
+    -1.5
+   ],
+   "size": [
+    9,
+    1,
+    1
+   ],
+   "uv": [
+    42,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hairpin",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    -5.0,
+    9.5,
+    -1.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    9
+   ],
+   "inflate": 0.0,
+   "name": "pin_head",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    4.0,
+    9.5,
+    -1.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    4,
+    9
+   ],
+   "inflate": 0.0,
+   "name": "pin_head",
+   "keep": 1
+  }
+ ]
+}

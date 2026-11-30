@@ -1,9 +1,66 @@
 {
  "tex": "bloodmoon_inner_m",
  "w": 64,
- "h": 128,
+ "h": 192,
  "slim": false,
  "cubes": [
+  {
+   "part": "rarm",
+   "from": [
+    -3.5,
+    0.5,
+    -3.0
+   ],
+   "size": [
+    5,
+    1,
+    6
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "pad"
+  },
+  {
+   "part": "larm",
+   "from": [
+    -1.5,
+    0.5,
+    -3.0
+   ],
+   "size": [
+    5,
+    1,
+    6
+   ],
+   "uv": [
+    22,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "pad"
+  },
+  {
+   "part": "body",
+   "from": [
+    -4,
+    -6,
+    -3.2
+   ],
+   "size": [
+    8,
+    6,
+    1
+   ],
+   "uv": [
+    24,
+    7
+   ],
+   "inflate": 0.0,
+   "name": "hood_drape"
+  },
   {
    "part": "head",
    "from": [
@@ -60,6 +117,121 @@
    ],
    "inflate": 0.0,
    "name": "ribbon"
+  },
+  {
+   "part": "head",
+   "from": [
+    -3.3,
+    4.0,
+    4.1
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "beard_brow_l",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "pivot": [
+    -1.8,
+    4.5,
+    4.6
+   ]
+  },
+  {
+   "part": "head",
+   "from": [
+    0.3,
+    4.0,
+    4.1
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    8,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "beard_brow_r",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "pivot": [
+    1.8,
+    4.5,
+    4.6
+   ]
+  },
+  {
+   "part": "body",
+   "from": [
+    -2.0,
+    -5.2,
+    2.0
+   ],
+   "size": [
+    1,
+    3,
+    1
+   ],
+   "uv": [
+    16,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "fang_l"
+  },
+  {
+   "part": "body",
+   "from": [
+    -0.5,
+    -6.2,
+    2.0
+   ],
+   "size": [
+    1,
+    4,
+    1
+   ],
+   "uv": [
+    20,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "fang_c"
+  },
+  {
+   "part": "body",
+   "from": [
+    1.0,
+    -5.2,
+    2.0
+   ],
+   "size": [
+    1,
+    3,
+    1
+   ],
+   "uv": [
+    24,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "fang_r"
   }
  ]
 }

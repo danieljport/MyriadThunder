@@ -230,7 +230,7 @@ final class LooksTour {
 				if (est == null || est.roster.size() < 30) for (WorldData.Site t : d.sites) if ("family".equals(t.kind) && t.roster.size() >= 30) { est = t; break; }
 				ServerLevel lv = s.overworld();
 				Set<String> distinct = new HashSet<>();
-				int n = 0;
+				int n = 0, drawn = 0;
 				for (Roster.Member m : est.roster) {
 					if (n >= 30) break;
 					Npc b = Creatures.NPC.create(lv, EntitySpawnReason.COMMAND);
@@ -238,16 +238,18 @@ final class LooksTour {
 					b.setNoAi(true); b.temp = true;
 					String sk = skin(est, m); int code = Looks.code(est, m);
 					b.setSkin(sk); b.setLook(code);
-					distinct.add(sk + "#" + code);
+					if (sk.startsWith("fam_")) drawn++;   // 2.5.1.16: a person of the trees wears their drawn skin; nothing is composed
+					else distinct.add(sk + "#" + code);
 					int row = n / 10, col = n % 10;
 					b.snapTo(X + 0.5 + (col - 4.5) * 1.1, Y, Z + 3.5 + row * 1.6, 180, 0); b.setYBodyRot(180f); b.setYHeadRot(180f);
 					lv.addFreshEntity(b);
 					n++;
 				}
-				return new String[]{est.id, Integer.toString(n), Integer.toString(distinct.size())};
+				return new String[]{est.id, Integer.toString(n), Integer.toString(distinct.size()), Integer.toString(drawn)};
 			});
 			int want = Integer.parseInt(spawned[2]);
-			say("household of %s: %s bodies, %d looks", spawned[0], spawned[1], want);
+			say("household of %s: %s bodies, %s in their drawn skins, %d composed looks", spawned[0], spawned[1], spawned[3], want);
+			ClientTests.check("family_estate_murong".equals(spawned[0]) ? Integer.parseInt(spawned[3]) == 30 : true, "the trees' household wears its drawn skins (2.5.1.16)");
 			ClientTests.check(Integer.parseInt(spawned[1]) == 30, "30 bodies of one household");
 			server.runCommand(String.format(Locale.ROOT, "tp @p %.1f %.1f %.1f 0 12", X + 0.5, Y + 2.2, Z - 2.5));
 			long t0 = System.nanoTime();
@@ -257,6 +259,9 @@ final class LooksTour {
 			long fails = ctx.computeOnClient(mc -> NpcLooks.failures);
 			say("household: %d of %d composites in %.1f s (%d failed), masks loaded in %d ms", got, want, secs, fails, ctx.computeOnClient(mc -> NpcLooks.loadNanos / 1_000_000));
 			ClientTests.check(got >= want && fails == 0, got + " of " + want + " composites within 5 s, " + fails + " failed");
+			ctx.waitTicks(40);   // the bodies reach the client; with no composites to wait for, nothing above waited
+			ClientTests.check(ctx.computeOnClient(mc -> { int c = 0; for (net.minecraft.world.entity.Entity e : mc.level.entitiesForRendering()) if (e instanceof Npc q && q.skin().startsWith("fam_") && mc.getResourceManager().getResource(com.myriadthunder.MyriadThunder.id("textures/entity/npc/" + q.skin() + ".png")).isPresent()) c++; return c; }) == Integer.parseInt(spawned[3]),
+				"every drawn skin in view has its picture");
 			server.runCommand(String.format(Locale.ROOT, "tp @p %.1f %.1f %.1f 0 10", X + 0.5, Y + 1.9, Z - 2.0));
 			ctx.runOnClient(mc -> mc.gui.hud.toggle());
 			ctx.waitTicks(20);
@@ -357,7 +362,7 @@ final class LooksTour {
 	 * 2.5.1.9 redrew on purpose (456); the only files added beside them are 2.5.1.9's _fallen (114) and _drawn (76) skins.
 	 */
 	static final java.util.regex.Pattern REDRAWN = java.util.regex.Pattern.compile("[a-z]+_(disciple|inner|core)_[mf](_[1-3])?\\.png");
-	static final java.util.regex.Pattern ADDED = java.util.regex.Pattern.compile("[a-z]+_.*_(fallen|drawn)\\.png");
+	static final java.util.regex.Pattern ADDED = java.util.regex.Pattern.compile("([a-z]+_.*_(fallen|drawn)|fam_[a-z0-9_]+)\\.png");   // 2.5.1.16: and the trees' drawn skins
 
 	static void pngs() {
 		Path dir = Path.of("..", "src/main/resources/assets/myriadthunder/textures/entity/npc");
@@ -389,8 +394,8 @@ final class LooksTour {
 			}
 			say("the NPC PNGs: %d of %d kept byte identical to 2.5.1.6, %d disciple tiers redrawn in 2.5.1.9, %d fallen and drawn skins added, %d other files added, %d files in the folder%s",
 				n - bad, n, redrawn, added, stray, files, sb);
-			ClientTests.check(bad == 0 && n == 445 && redrawn == 456 && SHA.length == 901 && stray == 0 && (files == 0 || added == 190),
-				"the 445 NPC PNGs not redrawn in 2.5.1.9 are byte identical to 2.5.1.6, and only its 190 fallen and drawn skins were added");
+			ClientTests.check(bad == 0 && n == 445 && redrawn == 456 && SHA.length == 901 && stray == 0 && (files == 0 || added >= 190 + 2000),
+				"the 445 NPC PNGs not redrawn in 2.5.1.9 are byte identical to 2.5.1.6, and only the fallen, drawn and family skins were added");
 		} catch (java.io.IOException | java.security.NoSuchAlgorithmException e) {
 			throw new AssertionError("could not hash the NPC PNGs: " + e);
 		}

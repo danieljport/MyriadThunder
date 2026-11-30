@@ -1,7 +1,7 @@
 {
- "tex": "verdant_core_m",
+ "tex": "verdant_core_m_2",
  "w": 64,
- "h": 64,
+ "h": 128,
  "slim": false,
  "cubes": [
   {
@@ -41,6 +41,25 @@
    ],
    "inflate": 0.25,
    "name": "knot_band"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -4.5,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    64
+   ],
+   "inflate": 0.0,
+   "name": "pendant"
   }
  ]
 }

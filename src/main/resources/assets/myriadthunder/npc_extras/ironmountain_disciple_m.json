@@ -1,7 +1,7 @@
 {
  "tex": "ironmountain_disciple_m",
  "w": 64,
- "h": 64,
+ "h": 128,
  "slim": false,
  "cubes": [
   {
@@ -193,6 +193,25 @@
    ],
    "inflate": 0.2,
    "name": "hair_band"
+  },
+  {
+   "part": "body",
+   "from": [
+    -5,
+    -2.2,
+    -3
+   ],
+   "size": [
+    10,
+    2,
+    6
+   ],
+   "uv": [
+    0,
+    64
+   ],
+   "inflate": 0.0,
+   "name": "fur_collar"
   }
  ]
 }

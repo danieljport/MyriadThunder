@@ -1,0 +1,198 @@
+{
+ "tex": "fam_lei_22",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "rarm",
+   "from": [
+    -3.5,
+    -9.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    5,
+    5
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "wide_sleeve"
+  },
+  {
+   "part": "rarm",
+   "from": [
+    -3.5,
+    -10.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "sleeve_edge"
+  },
+  {
+   "part": "larm",
+   "from": [
+    -1.5,
+    -9.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    5,
+    5
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "wide_sleeve"
+  },
+  {
+   "part": "larm",
+   "from": [
+    -1.5,
+    -10.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    0,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "sleeve_edge"
+  },
+  {
+   "part": "rarm",
+   "from": [
+    -3.5,
+    0.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    20,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "broad_shoulder"
+  },
+  {
+   "part": "larm",
+   "from": [
+    -1.5,
+    0.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    40,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "broad_shoulder"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    2,
+    0.5
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    60,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "earring"
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    2,
+    0.5
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    16
+   ],
+   "inflate": 0.0,
+   "name": "earring"
+  },
+  {
+   "part": "head",
+   "from": [
+    -2.5,
+    1,
+    -6
+   ],
+   "size": [
+    5,
+    4,
+    2
+   ],
+   "uv": [
+    4,
+    16
+   ],
+   "inflate": 0.0,
+   "name": "chignon"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    2,
+    -6.6
+   ],
+   "size": [
+    3,
+    2,
+    1
+   ],
+   "uv": [
+    18,
+    16
+   ],
+   "inflate": 0.0,
+   "name": "chignon_coil"
+  }
+ ]
+}

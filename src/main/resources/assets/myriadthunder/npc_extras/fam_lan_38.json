@@ -1,0 +1,162 @@
+{
+ "tex": "fam_lan_38",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    6,
+    -1.5
+   ],
+   "size": [
+    9,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.2,
+   "name": "hair_ribbon"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.6,
+    2.5,
+    -2
+   ],
+   "size": [
+    1,
+    4,
+    1
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "ribbon_tail"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    6,
+    -4.5
+   ],
+   "size": [
+    9,
+    2,
+    1
+   ],
+   "uv": [
+    24,
+    0
+   ],
+   "inflate": 0.1,
+   "name": "crown_braid"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    6,
+    3.5
+   ],
+   "size": [
+    9,
+    2,
+    1
+   ],
+   "uv": [
+    44,
+    0
+   ],
+   "inflate": 0.1,
+   "name": "crown_braid"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    6,
+    -3.5
+   ],
+   "size": [
+    1,
+    2,
+    7
+   ],
+   "uv": [
+    0,
+    5
+   ],
+   "inflate": 0.1,
+   "name": "crown_braid"
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    6,
+    -3.5
+   ],
+   "size": [
+    1,
+    2,
+    7
+   ],
+   "uv": [
+    16,
+    5
+   ],
+   "inflate": 0.1,
+   "name": "crown_braid"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    2.5,
+    0.0
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    32,
+    5
+   ],
+   "inflate": 0.0,
+   "name": "earring",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    2.5,
+    0.0
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    36,
+    5
+   ],
+   "inflate": 0.0,
+   "name": "earring",
+   "keep": 1
+  }
+ ]
+}

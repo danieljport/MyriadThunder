@@ -1,0 +1,373 @@
+{
+ "tex": "fam_tian_37",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -5,
+    -0.5,
+    -5
+   ],
+   "size": [
+    10,
+    3,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "collar_back"
+  },
+  {
+   "part": "head",
+   "from": [
+    -5,
+    -0.5,
+    -4
+   ],
+   "size": [
+    1,
+    3,
+    7
+   ],
+   "uv": [
+    22,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "collar_side"
+  },
+  {
+   "part": "head",
+   "from": [
+    4,
+    -0.5,
+    -4
+   ],
+   "size": [
+    1,
+    3,
+    7
+   ],
+   "uv": [
+    38,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "collar_side"
+  },
+  {
+   "part": "rarm",
+   "from": [
+    -3.5,
+    0.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    0,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "broad_shoulder"
+  },
+  {
+   "part": "larm",
+   "from": [
+    -1.5,
+    0.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    20,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "broad_shoulder"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.5,
+    7,
+    1
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    40,
+    10
+   ],
+   "inflate": 0.1,
+   "name": "flower"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    8,
+    -2.5
+   ],
+   "size": [
+    3,
+    2,
+    5
+   ],
+   "uv": [
+    46,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "crown"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1,
+    10,
+    -1.5
+   ],
+   "size": [
+    2,
+    1,
+    3
+   ],
+   "uv": [
+    0,
+    17
+   ],
+   "inflate": 0.0,
+   "name": "crown_ridge"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4,
+    9,
+    -0.5
+   ],
+   "size": [
+    8,
+    1,
+    1
+   ],
+   "uv": [
+    10,
+    17
+   ],
+   "inflate": 0.0,
+   "name": "crown_pin"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.6,
+    0,
+    0.5
+   ],
+   "size": [
+    2,
+    4,
+    2
+   ],
+   "uv": [
+    28,
+    17
+   ],
+   "inflate": 0.0,
+   "name": "plait_root"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.6,
+    -2,
+    1
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    36,
+    17
+   ],
+   "inflate": 0.0,
+   "name": "side_plait"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.6,
+    -4,
+    1
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    44,
+    17
+   ],
+   "inflate": 0.0,
+   "name": "side_plait"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.6,
+    -6,
+    1
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    52,
+    17
+   ],
+   "inflate": 0.0,
+   "name": "side_plait"
+  },
+  {
+   "part": "head",
+   "from": [
+    3.1,
+    -8,
+    1
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    60,
+    17
+   ],
+   "inflate": 0.0,
+   "name": "side_plait"
+  },
+  {
+   "part": "head",
+   "from": [
+    3,
+    6.5,
+    -1
+   ],
+   "size": [
+    2,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    23
+   ],
+   "inflate": 0.0,
+   "name": "hairpin"
+  },
+  {
+   "part": "head",
+   "from": [
+    -3.8,
+    2.0,
+    3.3
+   ],
+   "size": [
+    1,
+    3,
+    1
+   ],
+   "uv": [
+    6,
+    23
+   ],
+   "inflate": 0.0,
+   "name": "beard_brow_l",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    2.8,
+    2.0,
+    3.3
+   ],
+   "size": [
+    1,
+    3,
+    1
+   ],
+   "uv": [
+    10,
+    23
+   ],
+   "inflate": 0.0,
+   "name": "beard_brow_r",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    3.0,
+    0.0
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    14,
+    23
+   ],
+   "inflate": 0.0,
+   "name": "earring",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    3.0,
+    0.0
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    18,
+    23
+   ],
+   "inflate": 0.0,
+   "name": "earring",
+   "keep": 1
+  }
+ ]
+}

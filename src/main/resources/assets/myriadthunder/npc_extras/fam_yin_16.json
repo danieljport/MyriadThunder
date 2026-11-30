@@ -1,0 +1,84 @@
+{
+ "tex": "fam_yin_16",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    8,
+    -3.5
+   ],
+   "size": [
+    3,
+    2,
+    3
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "bun"
+  },
+  {
+   "part": "head",
+   "from": [
+    -3.0,
+    9,
+    -2.5
+   ],
+   "size": [
+    6,
+    1,
+    1
+   ],
+   "uv": [
+    12,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hairpin"
+  },
+  {
+   "part": "body",
+   "from": [
+    -3.0,
+    -9,
+    -3.0
+   ],
+   "size": [
+    6,
+    8,
+    1
+   ],
+   "uv": [
+    26,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hair_panel"
+  },
+  {
+   "part": "body",
+   "from": [
+    -2.0,
+    -12,
+    -3.0
+   ],
+   "size": [
+    4,
+    3,
+    1
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hair_panel_tip"
+  }
+ ]
+}

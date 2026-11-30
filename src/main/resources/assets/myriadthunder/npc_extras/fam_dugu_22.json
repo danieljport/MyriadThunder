@@ -1,0 +1,182 @@
+{
+ "tex": "fam_dugu_22",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "rarm",
+   "from": [
+    -3.5,
+    0.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "broad_shoulder"
+  },
+  {
+   "part": "larm",
+   "from": [
+    -1.5,
+    0.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "broad_shoulder"
+  },
+  {
+   "part": "head",
+   "from": [
+    -0.5,
+    -7.5,
+    3.5
+   ],
+   "size": [
+    1,
+    8,
+    1
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "beard_mid"
+  },
+  {
+   "part": "head",
+   "from": [
+    -2.5,
+    -5.5,
+    3.5
+   ],
+   "size": [
+    1,
+    6,
+    1
+   ],
+   "uv": [
+    44,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "beard_l"
+  },
+  {
+   "part": "head",
+   "from": [
+    1.5,
+    -5.5,
+    3.5
+   ],
+   "size": [
+    1,
+    6,
+    1
+   ],
+   "uv": [
+    48,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "beard_r"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    -1.0,
+    3.5
+   ],
+   "size": [
+    3,
+    2,
+    1
+   ],
+   "uv": [
+    52,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "beard_top"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    2.0,
+    -5.0
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    60,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "band_tail_a",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    0.5,
+    2.0,
+    -5.0
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    0,
+    9
+   ],
+   "inflate": 0.0,
+   "name": "band_tail_b",
+   "keep": 1
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -4.5,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    4,
+    9
+   ],
+   "inflate": 0.0,
+   "name": "pendant",
+   "keep": 1
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "tex": "fam_fu_19",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    2,
+    0.5
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "earring"
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    2,
+    0.5
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    4,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "earring"
+  },
+  {
+   "part": "head",
+   "from": [
+    -2.0,
+    8,
+    -2.5
+   ],
+   "size": [
+    4,
+    3,
+    4
+   ],
+   "uv": [
+    8,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "bun"
+  },
+  {
+   "part": "head",
+   "from": [
+    -2.5,
+    8,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    24,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "bun_base"
+  }
+ ]
+}

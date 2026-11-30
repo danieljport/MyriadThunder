@@ -5,44 +5,6 @@
  "slim": false,
  "cubes": [
   {
-   "part": "rarm",
-   "from": [
-    -3.5,
-    0.5,
-    -3.0
-   ],
-   "size": [
-    5,
-    2,
-    6
-   ],
-   "uv": [
-    0,
-    0
-   ],
-   "inflate": 0.0,
-   "name": "pad"
-  },
-  {
-   "part": "larm",
-   "from": [
-    -1.5,
-    0.5,
-    -3.0
-   ],
-   "size": [
-    5,
-    2,
-    6
-   ],
-   "uv": [
-    22,
-    0
-   ],
-   "inflate": 0.0,
-   "name": "pad"
-  },
-  {
    "part": "head",
    "from": [
     -4,

@@ -1,0 +1,103 @@
+{
+ "tex": "fam_xuan_272",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "rarm",
+   "from": [
+    -3.5,
+    0.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "broad_shoulder"
+  },
+  {
+   "part": "larm",
+   "from": [
+    -1.5,
+    0.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "broad_shoulder"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1,
+    0,
+    -5
+   ],
+   "size": [
+    2,
+    3,
+    1
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "tail_root"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    0.5,
+    -5.4
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    46,
+    0
+   ],
+   "inflate": 0.2,
+   "name": "hair_tie"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -11,
+    -3.0
+   ],
+   "size": [
+    3,
+    11,
+    1
+   ],
+   "uv": [
+    54,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "low_tail"
+  }
+ ]
+}

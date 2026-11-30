@@ -1,0 +1,315 @@
+{
+ "tex": "fam_shangguan_18",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "rarm",
+   "from": [
+    -3.5,
+    -9.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    5,
+    5
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "wide_sleeve"
+  },
+  {
+   "part": "rarm",
+   "from": [
+    -3.5,
+    -10.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "sleeve_edge"
+  },
+  {
+   "part": "larm",
+   "from": [
+    -1.5,
+    -9.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    5,
+    5
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "wide_sleeve"
+  },
+  {
+   "part": "larm",
+   "from": [
+    -1.5,
+    -10.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    0,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "sleeve_edge"
+  },
+  {
+   "part": "body",
+   "from": [
+    3.6,
+    -12,
+    0
+   ],
+   "size": [
+    1,
+    7,
+    1
+   ],
+   "uv": [
+    20,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "pipe"
+  },
+  {
+   "part": "body",
+   "from": [
+    3.6,
+    -12.5,
+    -0.5
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    24,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "pipe_bowl"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1,
+    6,
+    -4.5
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    30,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "braid_root"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    0,
+    -5
+   ],
+   "size": [
+    3,
+    7,
+    1
+   ],
+   "uv": [
+    36,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "braid_head"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -3,
+    -4
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    44,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -5,
+    -4
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    52,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -7,
+    -4
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    0,
+    18
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -9,
+    -4
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    8,
+    18
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -0.5,
+    -11,
+    -4
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    16,
+    18
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    2.0,
+    -5.0
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    20,
+    18
+   ],
+   "inflate": 0.0,
+   "name": "band_tail_a",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    0.5,
+    2.0,
+    -5.0
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    24,
+    18
+   ],
+   "inflate": 0.0,
+   "name": "band_tail_b",
+   "keep": 1
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -4.5,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    28,
+    18
+   ],
+   "inflate": 0.0,
+   "name": "pendant",
+   "keep": 1
+  }
+ ]
+}

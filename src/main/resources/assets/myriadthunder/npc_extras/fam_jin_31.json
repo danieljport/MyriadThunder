@@ -1,0 +1,165 @@
+{
+ "tex": "fam_jin_31",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -2.5,
+    1,
+    -6
+   ],
+   "size": [
+    5,
+    4,
+    2
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "chignon"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    2,
+    -6.6
+   ],
+   "size": [
+    3,
+    2,
+    1
+   ],
+   "uv": [
+    14,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "chignon_coil"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4,
+    3.5,
+    -5.5
+   ],
+   "size": [
+    8,
+    1,
+    1
+   ],
+   "uv": [
+    22,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hairpin"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.6,
+    -4,
+    1.5
+   ],
+   "size": [
+    1,
+    8,
+    1
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hair_lock_l",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    3.6,
+    -1,
+    1.5
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    44,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hair_lock_r",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    2.5,
+    0.0
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    48,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "earring",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    2.5,
+    0.0
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    52,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "earring",
+   "keep": 1
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -5.5,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    56,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "pendant",
+   "keep": 1
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "tex": "sword_core_f",
  "w": 64,
- "h": 128,
+ "h": 192,
  "slim": false,
  "cubes": [
   {
@@ -79,6 +79,82 @@
    ],
    "inflate": 0.25,
    "name": "knot_band"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    2.5,
+    0.0
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "earring"
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    2.5,
+    0.0
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    4,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "earring"
+  },
+  {
+   "part": "body",
+   "from": [
+    3.0,
+    -10.0,
+    2.1
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    8,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "knot_ring"
+  },
+  {
+   "part": "body",
+   "from": [
+    2.5,
+    -16.0,
+    2.1
+   ],
+   "size": [
+    2,
+    6,
+    1
+   ],
+   "uv": [
+    12,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "knot_tassel"
   }
  ]
 }

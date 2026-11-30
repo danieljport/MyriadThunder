@@ -1,0 +1,124 @@
+{
+ "tex": "fam_cui_14",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "body",
+   "from": [
+    -3,
+    -10,
+    2
+   ],
+   "size": [
+    6,
+    6,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "belly"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    7,
+    -1.5
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "uv": [
+    14,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "twin_bun"
+  },
+  {
+   "part": "head",
+   "from": [
+    1.5,
+    7,
+    -1.5
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "uv": [
+    26,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "twin_bun"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    8,
+    -0.5
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    38,
+    0
+   ],
+   "inflate": 0.1,
+   "name": "hairpin"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    3.0,
+    0.0
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    46,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "earring",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    3.0,
+    0.0
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    50,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "earring",
+   "keep": 1
+  }
+ ]
+}

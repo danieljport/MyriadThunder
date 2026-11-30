@@ -1,7 +1,7 @@
 {
- "tex": "dragon_core_f",
+ "tex": "dragon_core_f_2",
  "w": 64,
- "h": 128,
+ "h": 192,
  "slim": false,
  "cubes": [
   {
@@ -231,6 +231,102 @@
    ],
    "inflate": 0.0,
    "name": "hairpin"
+  },
+  {
+   "part": "head",
+   "from": [
+    -3.3,
+    4.0,
+    4.1
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "beard_brow_l",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "pivot": [
+    -1.8,
+    4.5,
+    4.6
+   ]
+  },
+  {
+   "part": "head",
+   "from": [
+    0.3,
+    4.0,
+    4.1
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    8,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "beard_brow_r",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "pivot": [
+    1.8,
+    4.5,
+    4.6
+   ]
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    3.0,
+    0.0
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    16,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "earring"
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    3.0,
+    0.0
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    20,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "earring"
   }
  ]
 }

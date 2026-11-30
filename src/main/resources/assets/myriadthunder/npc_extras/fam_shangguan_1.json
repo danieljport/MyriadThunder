@@ -1,0 +1,65 @@
+{
+ "tex": "fam_shangguan_1",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    4,
+    -5
+   ],
+   "size": [
+    3,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "tied_knot"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    4.5,
+    -5.3
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    8,
+    0
+   ],
+   "inflate": 0.2,
+   "name": "hair_tie"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1,
+    0,
+    -5
+   ],
+   "size": [
+    2,
+    4,
+    1
+   ],
+   "uv": [
+    16,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "tied_tail"
+  }
+ ]
+}

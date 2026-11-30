@@ -1,85 +1,9 @@
 {
- "tex": "cauldron_core_f",
+ "tex": "cauldron_core_f_2",
  "w": 64,
- "h": 128,
+ "h": 192,
  "slim": false,
  "cubes": [
-  {
-   "part": "body",
-   "from": [
-    -2.5,
-    -1.5,
-    2.2
-   ],
-   "size": [
-    1,
-    1,
-    1
-   ],
-   "uv": [
-    54,
-    0
-   ],
-   "inflate": 0.2,
-   "name": "pill"
-  },
-  {
-   "part": "body",
-   "from": [
-    -0.5,
-    -1.5,
-    2.2
-   ],
-   "size": [
-    1,
-    1,
-    1
-   ],
-   "uv": [
-    58,
-    0
-   ],
-   "inflate": 0.2,
-   "name": "pill"
-  },
-  {
-   "part": "body",
-   "from": [
-    1.5,
-    -1.5,
-    2.2
-   ],
-   "size": [
-    1,
-    1,
-    1
-   ],
-   "uv": [
-    0,
-    10
-   ],
-   "inflate": 0.2,
-   "name": "pill"
-  },
-  {
-   "part": "body",
-   "from": [
-    -3.5,
-    -11,
-    2.1
-   ],
-   "size": [
-    1,
-    2,
-    1
-   ],
-   "uv": [
-    4,
-    10
-   ],
-   "inflate": 0.0,
-   "name": "vial"
-  },
   {
    "part": "head",
    "from": [
@@ -288,6 +212,44 @@
    ],
    "inflate": 0.0,
    "name": "tassel"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    2.5,
+    0.0
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "earring"
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    2.5,
+    0.0
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    4,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "earring"
   }
  ]
 }

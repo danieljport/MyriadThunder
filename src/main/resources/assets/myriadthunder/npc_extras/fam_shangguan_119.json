@@ -1,0 +1,179 @@
+{
+ "tex": "fam_shangguan_119",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "rarm",
+   "from": [
+    -3.5,
+    -9.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    5,
+    5
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "wide_sleeve"
+  },
+  {
+   "part": "rarm",
+   "from": [
+    -3.5,
+    -10.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "sleeve_edge"
+  },
+  {
+   "part": "larm",
+   "from": [
+    -1.5,
+    -9.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    5,
+    5
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "wide_sleeve"
+  },
+  {
+   "part": "larm",
+   "from": [
+    -1.5,
+    -10.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    0,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "sleeve_edge"
+  },
+  {
+   "part": "head",
+   "from": [
+    -3,
+    -5.0,
+    3.5
+   ],
+   "size": [
+    1,
+    7,
+    1
+   ],
+   "uv": [
+    20,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "beard_moustache"
+  },
+  {
+   "part": "head",
+   "from": [
+    2,
+    -5.0,
+    3.5
+   ],
+   "size": [
+    1,
+    7,
+    1
+   ],
+   "uv": [
+    24,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "beard_moustache"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    4,
+    -5
+   ],
+   "size": [
+    3,
+    2,
+    1
+   ],
+   "uv": [
+    28,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "tied_knot"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    4.5,
+    -5.3
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    36,
+    10
+   ],
+   "inflate": 0.2,
+   "name": "hair_tie"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1,
+    0,
+    -5
+   ],
+   "size": [
+    2,
+    4,
+    1
+   ],
+   "uv": [
+    44,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "tied_tail"
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "tex": "fam_jin_17",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "body",
+   "from": [
+    3.6,
+    -12,
+    0
+   ],
+   "size": [
+    1,
+    7,
+    1
+   ],
+   "uv": [
+    20,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "pipe"
+  },
+  {
+   "part": "body",
+   "from": [
+    3.6,
+    -12.5,
+    -0.5
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    24,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "pipe_bowl"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1,
+    -1.5,
+    3.5
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    30,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "beard_tuft"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    2.0,
+    -5.0
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    36,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "band_tail_a",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    0.5,
+    2.0,
+    -5.0
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    40,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "band_tail_b",
+   "keep": 1
+  }
+ ]
+}

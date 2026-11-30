@@ -1,0 +1,220 @@
+{
+ "tex": "fam_hong_4",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -5,
+    -0.5,
+    -5
+   ],
+   "size": [
+    10,
+    3,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "collar_back"
+  },
+  {
+   "part": "head",
+   "from": [
+    -5,
+    -0.5,
+    -4
+   ],
+   "size": [
+    1,
+    3,
+    7
+   ],
+   "uv": [
+    22,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "collar_side"
+  },
+  {
+   "part": "head",
+   "from": [
+    4,
+    -0.5,
+    -4
+   ],
+   "size": [
+    1,
+    3,
+    7
+   ],
+   "uv": [
+    38,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "collar_side"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    8,
+    -2.5
+   ],
+   "size": [
+    3,
+    2,
+    5
+   ],
+   "uv": [
+    0,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "crown"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1,
+    10,
+    -1.5
+   ],
+   "size": [
+    2,
+    1,
+    3
+   ],
+   "uv": [
+    16,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "crown_ridge"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4,
+    9,
+    -0.5
+   ],
+   "size": [
+    8,
+    1,
+    1
+   ],
+   "uv": [
+    26,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "crown_pin"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    8,
+    -2.0
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "uv": [
+    44,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "bun"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.75,
+    8,
+    -2.25
+   ],
+   "size": [
+    3,
+    1,
+    3
+   ],
+   "uv": [
+    0,
+    17
+   ],
+   "inflate": 0.25,
+   "name": "knot_band"
+  },
+  {
+   "part": "head",
+   "from": [
+    -3.3,
+    4.0,
+    4.1
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    12,
+    17
+   ],
+   "inflate": 0.0,
+   "name": "beard_brow_l",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "pivot": [
+    -1.8,
+    4.5,
+    4.6
+   ],
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    0.3,
+    4.0,
+    4.1
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    20,
+    17
+   ],
+   "inflate": 0.0,
+   "name": "beard_brow_r",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "pivot": [
+    1.8,
+    4.5,
+    4.6
+   ],
+   "keep": 1
+  }
+ ]
+}

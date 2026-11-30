@@ -1,7 +1,7 @@
 {
- "tex": "ironmountain_inner_m",
+ "tex": "ironmountain_inner_m_3",
  "w": 64,
- "h": 128,
+ "h": 192,
  "slim": false,
  "cubes": [
   {
@@ -193,6 +193,25 @@
    ],
    "inflate": 0.2,
    "name": "hair_band"
+  },
+  {
+   "part": "body",
+   "from": [
+    -5,
+    -2.2,
+    -3
+   ],
+   "size": [
+    10,
+    2,
+    6
+   ],
+   "uv": [
+    0,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "fur_collar"
   }
  ]
 }

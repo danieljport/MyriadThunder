@@ -1,0 +1,161 @@
+{
+ "tex": "fam_shangguan_33",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "body",
+   "from": [
+    -3,
+    -10,
+    2
+   ],
+   "size": [
+    6,
+    6,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "belly"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.6,
+    0,
+    0.5
+   ],
+   "size": [
+    2,
+    4,
+    2
+   ],
+   "uv": [
+    14,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "plait_root"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.6,
+    -2,
+    1
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    22,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "side_plait"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.6,
+    -4,
+    1
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    30,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "side_plait"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.6,
+    -6,
+    1
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    38,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "side_plait"
+  },
+  {
+   "part": "head",
+   "from": [
+    3.1,
+    -8,
+    1
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    46,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "side_plait"
+  },
+  {
+   "part": "head",
+   "from": [
+    3,
+    6.5,
+    -1
+   ],
+   "size": [
+    2,
+    1,
+    1
+   ],
+   "uv": [
+    50,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hairpin"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -4.5,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    56,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "pendant",
+   "keep": 1
+  }
+ ]
+}

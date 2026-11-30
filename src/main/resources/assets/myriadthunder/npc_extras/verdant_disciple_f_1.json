@@ -1,7 +1,7 @@
 {
- "tex": "verdant_disciple_f",
+ "tex": "verdant_disciple_f_1",
  "w": 64,
- "h": 128,
+ "h": 192,
  "slim": false,
  "cubes": [
   {
@@ -117,6 +117,35 @@
    ],
    "inflate": 0.0,
    "name": "flower"
+  },
+  {
+   "part": "body",
+   "from": [
+    -4.5,
+    -9.6,
+    2.1
+   ],
+   "size": [
+    9,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "flute",
+   "rot": [
+    0,
+    0,
+    14
+   ],
+   "pivot": [
+    0,
+    -9.1,
+    2.6
+   ]
   }
  ]
 }

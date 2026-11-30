@@ -1,0 +1,354 @@
+{
+ "tex": "fam_xuan_9",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -5,
+    -0.5,
+    -5
+   ],
+   "size": [
+    10,
+    3,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "collar_back"
+  },
+  {
+   "part": "head",
+   "from": [
+    -5,
+    -0.5,
+    -4
+   ],
+   "size": [
+    1,
+    3,
+    7
+   ],
+   "uv": [
+    22,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "collar_side"
+  },
+  {
+   "part": "head",
+   "from": [
+    4,
+    -0.5,
+    -4
+   ],
+   "size": [
+    1,
+    3,
+    7
+   ],
+   "uv": [
+    38,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "collar_side"
+  },
+  {
+   "part": "rarm",
+   "from": [
+    -2,
+    -13,
+    -2.5
+   ],
+   "size": [
+    1,
+    3,
+    5
+   ],
+   "uv": [
+    0,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "fan"
+  },
+  {
+   "part": "head",
+   "from": [
+    -2,
+    8,
+    -2
+   ],
+   "size": [
+    4,
+    2,
+    4
+   ],
+   "uv": [
+    12,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "crown_cap"
+  },
+  {
+   "part": "head",
+   "from": [
+    -3,
+    10,
+    -4.5
+   ],
+   "size": [
+    6,
+    1,
+    9
+   ],
+   "uv": [
+    28,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "crown_board"
+  },
+  {
+   "part": "head",
+   "from": [
+    -2.8,
+    7,
+    4.2
+   ],
+   "size": [
+    1,
+    3,
+    1
+   ],
+   "uv": [
+    58,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "bead_string"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.6,
+    7,
+    4.2
+   ],
+   "size": [
+    1,
+    3,
+    1
+   ],
+   "uv": [
+    0,
+    20
+   ],
+   "inflate": 0.0,
+   "name": "bead_string"
+  },
+  {
+   "part": "head",
+   "from": [
+    -0.4,
+    7,
+    4.2
+   ],
+   "size": [
+    1,
+    3,
+    1
+   ],
+   "uv": [
+    4,
+    20
+   ],
+   "inflate": 0.0,
+   "name": "bead_string"
+  },
+  {
+   "part": "head",
+   "from": [
+    0.8,
+    7,
+    4.2
+   ],
+   "size": [
+    1,
+    3,
+    1
+   ],
+   "uv": [
+    8,
+    20
+   ],
+   "inflate": 0.0,
+   "name": "bead_string"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.0,
+    7,
+    4.2
+   ],
+   "size": [
+    1,
+    3,
+    1
+   ],
+   "uv": [
+    12,
+    20
+   ],
+   "inflate": 0.0,
+   "name": "bead_string"
+  },
+  {
+   "part": "head",
+   "from": [
+    -5.5,
+    8.5,
+    -0.5
+   ],
+   "size": [
+    11,
+    1,
+    1
+   ],
+   "uv": [
+    16,
+    20
+   ],
+   "inflate": 0.0,
+   "name": "crown_pin"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    8,
+    -2.0
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "uv": [
+    40,
+    20
+   ],
+   "inflate": 0.0,
+   "name": "bun"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.75,
+    8,
+    -2.25
+   ],
+   "size": [
+    3,
+    1,
+    3
+   ],
+   "uv": [
+    52,
+    20
+   ],
+   "inflate": 0.25,
+   "name": "knot_band"
+  },
+  {
+   "part": "head",
+   "from": [
+    -3.3,
+    4.0,
+    4.1
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    26
+   ],
+   "inflate": 0.0,
+   "name": "beard_brow_l",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "pivot": [
+    -1.8,
+    4.5,
+    4.6
+   ],
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    0.3,
+    4.0,
+    4.1
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    8,
+    26
+   ],
+   "inflate": 0.0,
+   "name": "beard_brow_r",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "pivot": [
+    1.8,
+    4.5,
+    4.6
+   ],
+   "keep": 1
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -4.5,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    16,
+    26
+   ],
+   "inflate": 0.0,
+   "name": "pendant",
+   "keep": 1
+  }
+ ]
+}

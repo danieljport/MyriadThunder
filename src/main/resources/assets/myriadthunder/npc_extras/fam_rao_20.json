@@ -1,0 +1,46 @@
+{
+ "tex": "fam_rao_20",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "body",
+   "from": [
+    1.5,
+    -10.5,
+    2
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "jade_cord"
+  },
+  {
+   "part": "body",
+   "from": [
+    1,
+    -13,
+    2
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    4,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "jade_knot"
+  }
+ ]
+}

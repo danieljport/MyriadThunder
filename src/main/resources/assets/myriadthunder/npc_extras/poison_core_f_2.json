@@ -1,66 +1,9 @@
 {
- "tex": "poison_core_f",
+ "tex": "poison_core_f_2",
  "w": 64,
  "h": 128,
  "slim": false,
  "cubes": [
-  {
-   "part": "body",
-   "from": [
-    -4,
-    -11,
-    2
-   ],
-   "size": [
-    3,
-    3,
-    3
-   ],
-   "uv": [
-    0,
-    0
-   ],
-   "inflate": 0.0,
-   "name": "gourd"
-  },
-  {
-   "part": "body",
-   "from": [
-    -3.5,
-    -8,
-    2.5
-   ],
-   "size": [
-    2,
-    2,
-    2
-   ],
-   "uv": [
-    12,
-    0
-   ],
-   "inflate": 0.0,
-   "name": "gourd_neck"
-  },
-  {
-   "part": "body",
-   "from": [
-    1.5,
-    -10,
-    2
-   ],
-   "size": [
-    2,
-    2,
-    2
-   ],
-   "uv": [
-    20,
-    0
-   ],
-   "inflate": 0.0,
-   "name": "gourd"
-  },
   {
    "part": "head",
    "from": [

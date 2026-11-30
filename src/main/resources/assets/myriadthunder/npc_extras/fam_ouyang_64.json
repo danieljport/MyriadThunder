@@ -1,0 +1,84 @@
+{
+ "tex": "fam_ouyang_64",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    2,
+    0.5
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "earring"
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    2,
+    0.5
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    4,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "earring"
+  },
+  {
+   "part": "body",
+   "from": [
+    -3.5,
+    -10,
+    -3.0
+   ],
+   "size": [
+    7,
+    9,
+    1
+   ],
+   "uv": [
+    8,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hair_panel"
+  },
+  {
+   "part": "body",
+   "from": [
+    -2.5,
+    -13,
+    -3.0
+   ],
+   "size": [
+    5,
+    3,
+    1
+   ],
+   "uv": [
+    24,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hair_panel_tip"
+  }
+ ]
+}

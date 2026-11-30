@@ -1,7 +1,7 @@
 {
- "tex": "wind_inner_m",
+ "tex": "wind_inner_m_1",
  "w": 64,
- "h": 64,
+ "h": 128,
  "slim": false,
  "cubes": [
   {
@@ -231,6 +231,82 @@
    ],
    "inflate": 0.25,
    "name": "knot_band"
+  },
+  {
+   "part": "body",
+   "from": [
+    2.6,
+    -10.2,
+    2.0
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    64
+   ],
+   "inflate": 0.0,
+   "name": "coin_cord"
+  },
+  {
+   "part": "body",
+   "from": [
+    2.0,
+    -12.4,
+    2.2
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    4,
+    64
+   ],
+   "inflate": 0.0,
+   "name": "coin"
+  },
+  {
+   "part": "body",
+   "from": [
+    2.0,
+    -14.6,
+    2.2
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    10,
+    64
+   ],
+   "inflate": 0.0,
+   "name": "coin"
+  },
+  {
+   "part": "body",
+   "from": [
+    2.0,
+    -16.8,
+    2.2
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    16,
+    64
+   ],
+   "inflate": 0.0,
+   "name": "coin"
   }
  ]
 }

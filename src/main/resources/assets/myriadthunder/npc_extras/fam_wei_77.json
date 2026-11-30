@@ -1,0 +1,46 @@
+{
+ "tex": "fam_wei_77",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "body",
+   "from": [
+    3.6,
+    -12,
+    0
+   ],
+   "size": [
+    1,
+    7,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "pipe"
+  },
+  {
+   "part": "body",
+   "from": [
+    3.6,
+    -12.5,
+    -0.5
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    4,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "pipe_bowl"
+  }
+ ]
+}

@@ -1,85 +1,9 @@
 {
- "tex": "evergreen_disciple_m",
+ "tex": "evergreen_disciple_m_3",
  "w": 64,
  "h": 64,
  "slim": false,
  "cubes": [
-  {
-   "part": "body",
-   "from": [
-    -4.6,
-    -9.0,
-    -0.5
-   ],
-   "size": [
-    1,
-    1,
-    1
-   ],
-   "uv": [
-    0,
-    0
-   ],
-   "inflate": 0.25,
-   "name": "wood_bead"
-  },
-  {
-   "part": "body",
-   "from": [
-    -4.6,
-    -10.6,
-    0.5
-   ],
-   "size": [
-    1,
-    1,
-    1
-   ],
-   "uv": [
-    4,
-    0
-   ],
-   "inflate": 0.25,
-   "name": "wood_bead"
-  },
-  {
-   "part": "body",
-   "from": [
-    -4.6,
-    -12.2,
-    -0.5
-   ],
-   "size": [
-    1,
-    1,
-    1
-   ],
-   "uv": [
-    8,
-    0
-   ],
-   "inflate": 0.25,
-   "name": "wood_bead"
-  },
-  {
-   "part": "body",
-   "from": [
-    -4.6,
-    -13.8,
-    0.5
-   ],
-   "size": [
-    1,
-    1,
-    1
-   ],
-   "uv": [
-    12,
-    0
-   ],
-   "inflate": 0.25,
-   "name": "wood_bead"
-  },
   {
    "part": "head",
    "from": [

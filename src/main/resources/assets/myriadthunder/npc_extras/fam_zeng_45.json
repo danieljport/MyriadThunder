@@ -1,0 +1,65 @@
+{
+ "tex": "fam_zeng_45",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -3,
+    -6.0,
+    3.5
+   ],
+   "size": [
+    1,
+    8,
+    1
+   ],
+   "uv": [
+    20,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "beard_moustache"
+  },
+  {
+   "part": "head",
+   "from": [
+    2,
+    -6.0,
+    3.5
+   ],
+   "size": [
+    1,
+    8,
+    1
+   ],
+   "uv": [
+    24,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "beard_moustache"
+  },
+  {
+   "part": "head",
+   "from": [
+    -0.5,
+    -4.5,
+    3.5
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    28,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "beard_string"
+  }
+ ]
+}

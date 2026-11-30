@@ -1,7 +1,7 @@
 {
- "tex": "frost_disciple_f",
+ "tex": "frost_disciple_f_1",
  "w": 64,
- "h": 128,
+ "h": 192,
  "slim": false,
  "cubes": [
   {
@@ -136,6 +136,25 @@
    ],
    "inflate": 0.0,
    "name": "tassel"
+  },
+  {
+   "part": "body",
+   "from": [
+    1.0,
+    -6.0,
+    2.0
+   ],
+   "size": [
+    2,
+    5,
+    1
+   ],
+   "uv": [
+    0,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "scarf_end"
   }
  ]
 }

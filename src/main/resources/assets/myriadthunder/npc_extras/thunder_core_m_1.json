@@ -1,7 +1,7 @@
 {
- "tex": "thunder_core_m",
+ "tex": "thunder_core_m_1",
  "w": 64,
- "h": 64,
+ "h": 128,
  "slim": false,
  "cubes": [
   {
@@ -98,6 +98,63 @@
    ],
    "inflate": 0.0,
    "name": "collar_side"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -5.5,
+    2.0
+   ],
+   "size": [
+    3,
+    3,
+    1
+   ],
+   "uv": [
+    0,
+    64
+   ],
+   "inflate": 0.0,
+   "name": "medal"
+  },
+  {
+   "part": "body",
+   "from": [
+    2.6,
+    -10.0,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    8,
+    64
+   ],
+   "inflate": 0.0,
+   "name": "sash_knot"
+  },
+  {
+   "part": "body",
+   "from": [
+    2.4,
+    -14.0,
+    2.1
+   ],
+   "size": [
+    1,
+    4,
+    1
+   ],
+   "uv": [
+    14,
+    64
+   ],
+   "inflate": 0.0,
+   "name": "sash_end"
   }
  ]
 }

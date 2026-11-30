@@ -1,7 +1,7 @@
 {
- "tex": "phoenix_core_f",
+ "tex": "phoenix_core_f_3",
  "w": 64,
- "h": 128,
+ "h": 192,
  "slim": false,
  "cubes": [
   {
@@ -261,6 +261,82 @@
     9.5,
     0
    ]
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    3.0,
+    0.0
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "earring"
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    3.0,
+    0.0
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    4,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "earring"
+  },
+  {
+   "part": "body",
+   "from": [
+    2.6,
+    -10.0,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    8,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "sash_knot"
+  },
+  {
+   "part": "body",
+   "from": [
+    2.4,
+    -14.0,
+    2.1
+   ],
+   "size": [
+    1,
+    4,
+    1
+   ],
+   "uv": [
+    14,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "sash_end"
   }
  ]
 }

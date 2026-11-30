@@ -2,7 +2,7 @@
 
 A xianxia cultivation mod for Minecraft Java Edition (Fabric). Gather qi, temper your foundation, brew pills, survive heavenly tribulations, fight the region masters and face your heart demon, from Mortal to True Immortal, inside an ordinary Minecraft world. It began as a browser game and was converted to a mod in November 2026.
 
-**Current version: 2.5.1.15.** Minecraft 26.3, Fabric Loader 0.20.1 or newer, Fabric API 0.165.2+26.3, Java 25 to build.
+**Current version: 2.5.1.16.** Minecraft 26.3, Fabric Loader 0.20.1 or newer, Fabric API 0.165.2+26.3, Java 25 to build.
 
 What is in it: cultivation realms on a cultivator path and a pure martial path (both viable alone), methods and techniques with their own attack graphics, physiques and pressure points, pills, forging, formations, spiritual gear, and a generated world of 19 sects, towns, a capital, outskirt villages, family estates and roads, all with people who live in them (daily duties, a law, a mission board, tournaments, wars, a family tree for every household).
 
@@ -52,6 +52,7 @@ Every version has its own notes in [docs/release-notes](docs/release-notes). Rel
 
 | Version | Date | What it added |
 | --- | --- | --- |
+| 2.5.1.16 | 2026-11-30 | A drawn skin for every person of the family trees, beards and adornments on the sect disciples, an arrow to the knee |
 | 2.5.1.15 | 2026-11-30 | The cultivation aura (2.5.1.13), whole-body attack movement (2.5.1.14), pill effects (2.5.1.15) |
 | 2.5.1.12 | 2026-11-30 | Effects framework (qi drawn on the client), a picture for each of the 110 techniques, every item at 32 px (2.5.1.10 to 2.5.1.12) |
 | 2.5.1.9 | 2026-11-30 | Families wrap-up (2.5.1.8), sect disciples' and leaders' skins and robes (2.5.1.9) |

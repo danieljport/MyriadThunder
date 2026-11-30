@@ -1,0 +1,46 @@
+{
+ "tex": "fam_pei_47",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -0.5,
+    -7.5,
+    3.5
+   ],
+   "size": [
+    1,
+    8,
+    1
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "beard_braid"
+  },
+  {
+   "part": "head",
+   "from": [
+    -0.5,
+    -8.5,
+    3.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    44,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "beard_braid_tie"
+  }
+ ]
+}

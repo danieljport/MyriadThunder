@@ -5,6 +5,101 @@
  "slim": false,
  "cubes": [
   {
+   "part": "body",
+   "from": [
+    -4.6,
+    -9.0,
+    -0.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.25,
+   "name": "wood_bead"
+  },
+  {
+   "part": "body",
+   "from": [
+    -4.6,
+    -10.6,
+    0.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    4,
+    0
+   ],
+   "inflate": 0.25,
+   "name": "wood_bead"
+  },
+  {
+   "part": "body",
+   "from": [
+    -4.6,
+    -12.2,
+    -0.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    8,
+    0
+   ],
+   "inflate": 0.25,
+   "name": "wood_bead"
+  },
+  {
+   "part": "body",
+   "from": [
+    -4.6,
+    -13.8,
+    0.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    12,
+    0
+   ],
+   "inflate": 0.25,
+   "name": "wood_bead"
+  },
+  {
+   "part": "body",
+   "from": [
+    -4.6,
+    -15.4,
+    -0.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    16,
+    0
+   ],
+   "inflate": 0.25,
+   "name": "wood_bead"
+  },
+  {
    "part": "head",
    "from": [
     -1.5,
@@ -79,6 +174,44 @@
    ],
    "inflate": 0.0,
    "name": "ribbon"
+  },
+  {
+   "part": "body",
+   "from": [
+    -3.0,
+    -10,
+    -3.0
+   ],
+   "size": [
+    6,
+    9,
+    1
+   ],
+   "uv": [
+    44,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hair_panel"
+  },
+  {
+   "part": "body",
+   "from": [
+    -2.0,
+    -13,
+    -3.0
+   ],
+   "size": [
+    4,
+    3,
+    1
+   ],
+   "uv": [
+    0,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "hair_panel_tip"
   },
   {
    "part": "head",

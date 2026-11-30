@@ -1,0 +1,218 @@
+{
+ "tex": "fam_tian_8",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "rarm",
+   "from": [
+    -3.5,
+    -9.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    5,
+    5
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "wide_sleeve"
+  },
+  {
+   "part": "rarm",
+   "from": [
+    -3.5,
+    -10.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "sleeve_edge"
+  },
+  {
+   "part": "larm",
+   "from": [
+    -1.5,
+    -9.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    5,
+    5
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "wide_sleeve"
+  },
+  {
+   "part": "larm",
+   "from": [
+    -1.5,
+    -10.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    0,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "sleeve_edge"
+  },
+  {
+   "part": "body",
+   "from": [
+    -4.6,
+    -9,
+    -0.5
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    20,
+    10
+   ],
+   "inflate": 0.1,
+   "name": "key_ring"
+  },
+  {
+   "part": "body",
+   "from": [
+    -4.8,
+    -11,
+    -0.6
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    26,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "key"
+  },
+  {
+   "part": "body",
+   "from": [
+    -4.8,
+    -11,
+    0.4
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    30,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "key"
+  },
+  {
+   "part": "body",
+   "from": [
+    -4.8,
+    -11,
+    1.0
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    34,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "key"
+  },
+  {
+   "part": "head",
+   "from": [
+    -2.5,
+    1,
+    -6
+   ],
+   "size": [
+    5,
+    4,
+    2
+   ],
+   "uv": [
+    38,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "chignon"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    2,
+    -6.6
+   ],
+   "size": [
+    3,
+    2,
+    1
+   ],
+   "uv": [
+    52,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "chignon_coil"
+  },
+  {
+   "part": "head",
+   "from": [
+    -2.5,
+    8.2,
+    2.0
+   ],
+   "size": [
+    5,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    16
+   ],
+   "inflate": 0.0,
+   "name": "comb",
+   "keep": 1
+  }
+ ]
+}
