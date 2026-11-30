@@ -5,7 +5,7 @@ public final class FallenText {
 	private FallenText() {}
 
 	public static final String P = Lang.NS + "fallen.";
-	public static final int N = 150;
+	public static final int N = 151;
 
 	public static void init() {
 		Lang.def(P + 0, "\"Three failed breakthroughs in a row, and on the fourth my qi refused to climb past my throat.\"");
@@ -158,5 +158,6 @@ public final class FallenText {
 		Lang.def(P + 147, "\"I was too frightened to speak at the council, and my silence was read as guilt by everyone present.\"");
 		Lang.def(P + 148, "\"The famine winter sent me to the lower city in rags, and the hall struck my name from the rolls.\"");
 		Lang.def(P + 149, "\"My qi stone cracked in my pouch during the rain, and the elders wrote me off as unlucky.\"");
+		Lang.def(P + 150, "\"I used to walk the immortal path like you, until I took an arrow to the knee.\"");
 	}
 }
