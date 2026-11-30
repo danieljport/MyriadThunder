@@ -71,7 +71,7 @@ Every version has its own notes in [docs/release-notes](docs/release-notes). Rel
 
 - Game text goes through `Lang` and the lang flow (see `docs/SETUP.md`); British English, no em dashes anywhere.
 - Never commit game or tool outputs (`build/`, `run/`, `.gradle/`), Minecraft files, release bundles or secrets; `.gitignore` covers them.
-- Work on a branch and open a pull request. CI builds the mod and runs the self test on every push.
+- Branch, commit, PR, tag and release flow: [docs/REPO.md](docs/REPO.md). Work on a branch and open a pull request. CI builds the mod and runs the self test on every push.
 
 ## Licence and credits
 
