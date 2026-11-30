@@ -1,0 +1,75 @@
+{
+ "tex": "sword_elder_1_drawn",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    8,
+    -2
+   ],
+   "size": [
+    3,
+    2,
+    3
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "crown"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4,
+    9,
+    -1
+   ],
+   "size": [
+    8,
+    1,
+    1
+   ],
+   "uv": [
+    12,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hairpin"
+  },
+  {
+   "part": "body",
+   "from": [
+    -0.5,
+    -14,
+    -3.4
+   ],
+   "size": [
+    1,
+    15,
+    1
+   ],
+   "uv": [
+    30,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "sword",
+   "rot": [
+    0,
+    0,
+    28
+   ],
+   "pivot": [
+    0.0,
+    -6.5,
+    -2.9
+   ]
+  }
+ ]
+}

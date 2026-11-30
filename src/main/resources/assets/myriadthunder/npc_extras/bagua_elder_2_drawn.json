@@ -1,0 +1,179 @@
+{
+ "tex": "bagua_elder_2_drawn",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -2.0,
+    8,
+    -2.5
+   ],
+   "size": [
+    4,
+    3,
+    3
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "bun"
+  },
+  {
+   "part": "head",
+   "from": [
+    -2.5,
+    10.5,
+    0
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    14,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "bead"
+  },
+  {
+   "part": "head",
+   "from": [
+    -0.5,
+    10.5,
+    0
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    18,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "bead"
+  },
+  {
+   "part": "head",
+   "from": [
+    1.5,
+    10.5,
+    0
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    22,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "bead"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    8,
+    -2
+   ],
+   "size": [
+    3,
+    2,
+    3
+   ],
+   "uv": [
+    26,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "crown"
+  },
+  {
+   "part": "head",
+   "from": [
+    -5,
+    8.5,
+    -1
+   ],
+   "size": [
+    10,
+    1,
+    1
+   ],
+   "uv": [
+    38,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hairpin"
+  },
+  {
+   "part": "head",
+   "from": [
+    -5.5,
+    4.5,
+    -1
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    60,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "tassel"
+  },
+  {
+   "part": "head",
+   "from": [
+    4.5,
+    4.5,
+    -1
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    0,
+    6
+   ],
+   "inflate": 0.0,
+   "name": "tassel"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -16,
+    -3.0
+   ],
+   "size": [
+    3,
+    16,
+    1
+   ],
+   "uv": [
+    4,
+    6
+   ],
+   "inflate": 0.0,
+   "name": "ribbon"
+  }
+ ]
+}

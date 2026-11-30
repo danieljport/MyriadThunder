@@ -1,0 +1,39 @@
+name: Draft release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build and self-test
+        run: ./gradlew build coretest --no-daemon
+      - name: Package the jar and a zip of it (some browsers refuse a bare jar)
+        run: |
+          set -e
+          jar=$(ls build/libs/myriad-thunder-*.jar | grep -v -e sources -e dev | head -1)
+          base=$(basename "$jar" .jar)
+          (cd build/libs && zip -q "${base}-jar.zip" "$(basename "$jar")")
+          echo "JAR=$jar" >> "$GITHUB_ENV"
+          echo "ZIP=build/libs/${base}-jar.zip" >> "$GITHUB_ENV"
+          echo "VERSION=${GITHUB_REF_NAME#v}" >> "$GITHUB_ENV"
+      - name: Create a draft release with the jar attached
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          notes="docs/release-notes/RELEASE_NOTES-${VERSION}.md"
+          if [ -f "$notes" ]; then extra=(--notes-file "$notes"); else extra=(--generate-notes); fi
+          gh release create "$GITHUB_REF_NAME" "$JAR" "$ZIP" --draft \
+            --title "Myriad Thunder ${VERSION}" "${extra[@]}"

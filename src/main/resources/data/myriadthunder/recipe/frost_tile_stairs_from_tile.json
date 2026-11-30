@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "myriadthunder:frost_tile",
+  "result": {
+    "id": "myriadthunder:frost_tile_stairs",
+    "count": 1
+  }
+}

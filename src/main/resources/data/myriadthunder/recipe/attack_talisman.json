@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:paper",
+    "minecraft:ink_sac",
+    "myriadthunder:cold_iron_ingot"
+  ],
+  "result": {
+    "id": "myriadthunder:attack_talisman",
+    "count": 4
+  }
+}

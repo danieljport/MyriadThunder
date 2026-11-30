@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "C": "minecraft:cauldron"
+  },
+  "pattern": [
+    "P P",
+    "PCP",
+    "PPP"
+  ],
+  "result": {
+    "id": "myriadthunder:herbal_bath"
+  }
+}

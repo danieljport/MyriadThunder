@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "myriadthunder:soul_tile",
+  "result": {
+    "id": "myriadthunder:soul_tile_slab",
+    "count": 2
+  }
+}

@@ -1,0 +1,454 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "thunder_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_thunder_0"
+        }
+      },
+      {
+        "when": "thunder_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_thunder_1"
+        }
+      },
+      {
+        "when": "thunder_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_thunder_2"
+        }
+      },
+      {
+        "when": "furnace_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_furnace_0"
+        }
+      },
+      {
+        "when": "furnace_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_furnace_1"
+        }
+      },
+      {
+        "when": "furnace_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_furnace_2"
+        }
+      },
+      {
+        "when": "sword_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_sword_0"
+        }
+      },
+      {
+        "when": "sword_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_sword_1"
+        }
+      },
+      {
+        "when": "sword_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_sword_2"
+        }
+      },
+      {
+        "when": "ironmountain_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_ironmountain_0"
+        }
+      },
+      {
+        "when": "ironmountain_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_ironmountain_1"
+        }
+      },
+      {
+        "when": "ironmountain_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_ironmountain_2"
+        }
+      },
+      {
+        "when": "tigercrane_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_tigercrane_0"
+        }
+      },
+      {
+        "when": "tigercrane_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_tigercrane_1"
+        }
+      },
+      {
+        "when": "tigercrane_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_tigercrane_2"
+        }
+      },
+      {
+        "when": "vajra_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_vajra_0"
+        }
+      },
+      {
+        "when": "vajra_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_vajra_1"
+        }
+      },
+      {
+        "when": "vajra_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_vajra_2"
+        }
+      },
+      {
+        "when": "cauldron_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_cauldron_0"
+        }
+      },
+      {
+        "when": "cauldron_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_cauldron_1"
+        }
+      },
+      {
+        "when": "cauldron_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_cauldron_2"
+        }
+      },
+      {
+        "when": "bagua_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_bagua_0"
+        }
+      },
+      {
+        "when": "bagua_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_bagua_1"
+        }
+      },
+      {
+        "when": "bagua_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_bagua_2"
+        }
+      },
+      {
+        "when": "evergreen_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_evergreen_0"
+        }
+      },
+      {
+        "when": "evergreen_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_evergreen_1"
+        }
+      },
+      {
+        "when": "evergreen_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_evergreen_2"
+        }
+      },
+      {
+        "when": "starpalace_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_starpalace_0"
+        }
+      },
+      {
+        "when": "starpalace_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_starpalace_1"
+        }
+      },
+      {
+        "when": "starpalace_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_starpalace_2"
+        }
+      },
+      {
+        "when": "bloodmoon_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_bloodmoon_0"
+        }
+      },
+      {
+        "when": "bloodmoon_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_bloodmoon_1"
+        }
+      },
+      {
+        "when": "bloodmoon_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_bloodmoon_2"
+        }
+      },
+      {
+        "when": "poison_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_poison_0"
+        }
+      },
+      {
+        "when": "poison_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_poison_1"
+        }
+      },
+      {
+        "when": "poison_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_poison_2"
+        }
+      },
+      {
+        "when": "soul_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_soul_0"
+        }
+      },
+      {
+        "when": "soul_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_soul_1"
+        }
+      },
+      {
+        "when": "soul_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_soul_2"
+        }
+      },
+      {
+        "when": "wind_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_wind_0"
+        }
+      },
+      {
+        "when": "wind_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_wind_1"
+        }
+      },
+      {
+        "when": "wind_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_wind_2"
+        }
+      },
+      {
+        "when": "frost_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_frost_0"
+        }
+      },
+      {
+        "when": "frost_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_frost_1"
+        }
+      },
+      {
+        "when": "frost_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_frost_2"
+        }
+      },
+      {
+        "when": "verdant_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_verdant_0"
+        }
+      },
+      {
+        "when": "verdant_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_verdant_1"
+        }
+      },
+      {
+        "when": "verdant_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_verdant_2"
+        }
+      },
+      {
+        "when": "taijisword_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_taijisword_0"
+        }
+      },
+      {
+        "when": "taijisword_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_taijisword_1"
+        }
+      },
+      {
+        "when": "taijisword_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_taijisword_2"
+        }
+      },
+      {
+        "when": "phoenix_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_phoenix_0"
+        }
+      },
+      {
+        "when": "phoenix_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_phoenix_1"
+        }
+      },
+      {
+        "when": "phoenix_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_phoenix_2"
+        }
+      },
+      {
+        "when": "dragon_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_dragon_0"
+        }
+      },
+      {
+        "when": "dragon_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_dragon_1"
+        }
+      },
+      {
+        "when": "dragon_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_dragon_2"
+        }
+      },
+      {
+        "when": "bagua_yang_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_bagua_yang_0"
+        }
+      },
+      {
+        "when": "bagua_yang_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_bagua_yang_1"
+        }
+      },
+      {
+        "when": "bagua_yang_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_bagua_yang_2"
+        }
+      },
+      {
+        "when": "bagua_yin_0",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_bagua_yin_0"
+        }
+      },
+      {
+        "when": "bagua_yin_1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_bagua_yin_1"
+        }
+      },
+      {
+        "when": "bagua_yin_2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/robe_bagua_yin_2"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "myriadthunder:item/robe_thunder_0"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "myriadthunder:phoenix_tile",
+  "result": {
+    "id": "myriadthunder:phoenix_tile_stairs",
+    "count": 1
+  }
+}

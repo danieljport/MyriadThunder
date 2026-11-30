@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "T": "myriadthunder:jade_tiles"
+  },
+  "pattern": [
+    "T",
+    "T"
+  ],
+  "result": {
+    "id": "myriadthunder:jade_pillar",
+    "count": 1
+  }
+}

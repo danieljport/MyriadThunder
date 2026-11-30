@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": "myriadthunder:jade_silk"
+  },
+  "pattern": [
+    "C C",
+    "   ",
+    "C C"
+  ],
+  "result": {
+    "id": "myriadthunder:jade_silk_robe",
+    "count": 1
+  }
+}

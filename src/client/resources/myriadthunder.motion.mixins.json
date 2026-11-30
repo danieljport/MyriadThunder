@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.myriadthunder.mixin.client.motion",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "HumanoidModelMotionMixin",
+    "LivingEntityRendererMotionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

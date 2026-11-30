@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:cache",
+  "input": {
+    "type": "myriadthunder:sect_land",
+    "what": "offset"
+  }
+}

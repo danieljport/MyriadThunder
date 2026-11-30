@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "myriadthunder:item/gold_essence_copper_ingot"
+  }
+}

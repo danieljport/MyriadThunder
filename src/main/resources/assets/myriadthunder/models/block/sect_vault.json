@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "myriadthunder:block/sect_vault_side",
+    "top": "myriadthunder:block/sect_vault_top",
+    "bottom": "myriadthunder:block/sect_vault_top"
+  }
+}

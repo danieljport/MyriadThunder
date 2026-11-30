@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "P": "myriadthunder:cauldron_paving"
+  },
+  "pattern": [
+    "PPP"
+  ],
+  "result": {
+    "id": "myriadthunder:cauldron_paving_slab",
+    "count": 6
+  }
+}

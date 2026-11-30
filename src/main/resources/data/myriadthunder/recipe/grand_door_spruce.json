@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "T": "myriadthunder:tall_door_spruce",
+    "I": "minecraft:iron_ingot"
+  },
+  "pattern": [
+    "TI",
+    "TI"
+  ],
+  "result": {
+    "id": "myriadthunder:grand_door_spruce",
+    "count": 1
+  }
+}

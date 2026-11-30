@@ -1,0 +1,179 @@
+{
+ "tex": "starpalace_core_m",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -5,
+    -0.5,
+    -5
+   ],
+   "size": [
+    10,
+    3,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "collar_back"
+  },
+  {
+   "part": "head",
+   "from": [
+    -5,
+    -0.5,
+    -4
+   ],
+   "size": [
+    1,
+    3,
+    7
+   ],
+   "uv": [
+    22,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "collar_side"
+  },
+  {
+   "part": "head",
+   "from": [
+    4,
+    -0.5,
+    -4
+   ],
+   "size": [
+    1,
+    3,
+    7
+   ],
+   "uv": [
+    38,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "collar_side"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    8,
+    -2.0
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "uv": [
+    0,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "bun"
+  },
+  {
+   "part": "head",
+   "from": [
+    -2.5,
+    9,
+    -1
+   ],
+   "size": [
+    5,
+    1,
+    1
+   ],
+   "uv": [
+    12,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "hairpin"
+  },
+  {
+   "part": "head",
+   "from": [
+    -2,
+    10,
+    -2
+   ],
+   "size": [
+    4,
+    1,
+    4
+   ],
+   "uv": [
+    24,
+    10
+   ],
+   "inflate": 0.2,
+   "name": "crown"
+  },
+  {
+   "part": "head",
+   "from": [
+    -0.5,
+    11,
+    -0.5
+   ],
+   "size": [
+    1,
+    3,
+    1
+   ],
+   "uv": [
+    40,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "crown_spire"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    12,
+    -0.5
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    44,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "crown_cross"
+  },
+  {
+   "part": "head",
+   "from": [
+    2,
+    2,
+    -3
+   ],
+   "size": [
+    1,
+    6,
+    1
+   ],
+   "uv": [
+    52,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "ribbon"
+  }
+ ]
+}

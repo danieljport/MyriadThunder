@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "T": "myriadthunder:verdant_tile"
+  },
+  "pattern": [
+    "T  ",
+    "TT ",
+    "TTT"
+  ],
+  "result": {
+    "id": "myriadthunder:verdant_tile_stairs",
+    "count": 4
+  }
+}

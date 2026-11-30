@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:paper",
+    "minecraft:ink_sac",
+    "minecraft:ender_pearl"
+  ],
+  "result": {
+    "id": "myriadthunder:sealing_talisman",
+    "count": 4
+  }
+}

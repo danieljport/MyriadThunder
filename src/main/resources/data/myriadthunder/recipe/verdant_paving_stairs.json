@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "P": "myriadthunder:verdant_paving"
+  },
+  "pattern": [
+    "P  ",
+    "PP ",
+    "PPP"
+  ],
+  "result": {
+    "id": "myriadthunder:verdant_paving_stairs",
+    "count": 4
+  }
+}

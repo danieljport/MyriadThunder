@@ -1,0 +1,22 @@
+{
+  "item.myriadthunder.residence_token": "Residence token",
+  "myriadthunder.residence.name.0": "%s bunk token",
+  "myriadthunder.residence.name.1": "%s room token",
+  "myriadthunder.residence.name.2": "%s courtyard seal",
+  "myriadthunder.residence.lore.where": "Your bed: %s",
+  "myriadthunder.residence.lore.point": "The needle always points to your bed.",
+  "myriadthunder.residence.lore.use": "Hold to set your respawn point back to this bed.",
+  "myriadthunder.residence.lore.stale": "Out of date: take it to the registrar in the token hall.",
+  "myriadthunder.residence.lore.withdrawn": "The bed was given up. The needle spins.",
+  "block.myriadthunder.notice_board": "Notice board",
+  "myriadthunder.notice.title": "Sect notices",
+  "myriadthunder.notice.1": "%s takes new outer disciples. Ask at the main gate.",
+  "myriadthunder.notice.2": "Word from the road: a trial is set on the back mountain. Bring your own rations.",
+  "myriadthunder.notice.3": "The market opens at sunrise and closes at the evening bell.",
+  "myriadthunder.notice.4": "No entry past the gate without a token. Trespassers will be sent down the mountain.",
+  "myriadthunder.notice.5": "A lost token is a token found by another. Report it to the registrar at once.",
+  "myriadthunder.notice.6": "The road to %s runs past three shrines, south of the river.",
+  "myriadthunder.office.name": "%s sect office",
+  "myriadthunder.hall.of.sects": "Hall of Sects",
+  "myriadthunder.alcove": "%s alcove"
+}

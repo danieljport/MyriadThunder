@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:bricks",
+  "result": {
+    "id": "myriadthunder:bagua_tile",
+    "count": 1
+  }
+}

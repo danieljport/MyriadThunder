@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "myriadthunder:block/thunder_tile_slab"
+    },
+    "type=top": {
+      "model": "myriadthunder:block/thunder_tile_slab_top"
+    },
+    "type=double": {
+      "model": "myriadthunder:block/thunder_tile"
+    }
+  }
+}

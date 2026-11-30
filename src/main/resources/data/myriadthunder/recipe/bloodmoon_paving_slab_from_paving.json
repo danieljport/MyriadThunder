@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "myriadthunder:bloodmoon_paving",
+  "result": {
+    "id": "myriadthunder:bloodmoon_paving_slab",
+    "count": 2
+  }
+}

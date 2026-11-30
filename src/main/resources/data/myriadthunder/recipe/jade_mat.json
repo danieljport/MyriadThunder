@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "minecraft:emerald",
+    "M": "myriadthunder:silk_mat",
+    "C": "myriadthunder:qi_crystal_high"
+  },
+  "pattern": [
+    "EEE",
+    "EME",
+    "ECE"
+  ],
+  "result": {
+    "id": "myriadthunder:jade_mat"
+  }
+}

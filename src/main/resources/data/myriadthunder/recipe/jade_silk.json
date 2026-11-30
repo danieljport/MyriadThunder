@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "myriadthunder:silk_cloth",
+    "myriadthunder:silk_cloth",
+    "myriadthunder:silk_cloth",
+    "myriadthunder:silk_cloth",
+    "myriadthunder:jade",
+    "myriadthunder:jade",
+    "myriadthunder:jade",
+    "myriadthunder:jade"
+  ],
+  "result": {
+    "id": "myriadthunder:jade_silk",
+    "count": 1
+  }
+}

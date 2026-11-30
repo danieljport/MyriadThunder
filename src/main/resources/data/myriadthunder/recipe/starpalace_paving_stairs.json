@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "P": "myriadthunder:starpalace_paving"
+  },
+  "pattern": [
+    "P  ",
+    "PP ",
+    "PPP"
+  ],
+  "result": {
+    "id": "myriadthunder:starpalace_paving_stairs",
+    "count": 4
+  }
+}

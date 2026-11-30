@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:lectern",
+    "minecraft:gold_ingot"
+  ],
+  "result": {
+    "id": "myriadthunder:lecture_podium",
+    "count": 1
+  }
+}

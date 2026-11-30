@@ -1,0 +1,103 @@
+{
+ "tex": "evergreen_elder_1_drawn",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -2.0,
+    -5,
+    3.5
+   ],
+   "size": [
+    4,
+    5,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "beard"
+  },
+  {
+   "part": "head",
+   "from": [
+    -2.0,
+    8,
+    -2.5
+   ],
+   "size": [
+    4,
+    3,
+    3
+   ],
+   "uv": [
+    10,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "bun"
+  },
+  {
+   "part": "head",
+   "from": [
+    -5.5,
+    9.5,
+    -1
+   ],
+   "size": [
+    11,
+    1,
+    1
+   ],
+   "uv": [
+    24,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hairpin"
+  },
+  {
+   "part": "head",
+   "from": [
+    -3,
+    10.5,
+    0
+   ],
+   "size": [
+    2,
+    1,
+    2
+   ],
+   "uv": [
+    48,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "leaf"
+  },
+  {
+   "part": "head",
+   "from": [
+    1.5,
+    10.5,
+    -1
+   ],
+   "size": [
+    2,
+    1,
+    2
+   ],
+   "uv": [
+    56,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "leaf"
+  }
+ ]
+}

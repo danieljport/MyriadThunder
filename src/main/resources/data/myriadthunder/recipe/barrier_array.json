@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "S": [
+      "minecraft:smooth_stone",
+      "minecraft:polished_andesite"
+    ],
+    "C": [
+      "myriadthunder:qi_crystal_low",
+      "myriadthunder:qi_crystal_medium",
+      "myriadthunder:qi_crystal_high",
+      "myriadthunder:qi_crystal_supreme",
+      "myriadthunder:qi_crystal_immortal"
+    ],
+    "I": "myriadthunder:jade"
+  },
+  "pattern": [
+    " I ",
+    "SCS",
+    "S S"
+  ],
+  "result": {
+    "id": "myriadthunder:barrier_array",
+    "count": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "myriadthunder:taijisword_paving",
+  "result": {
+    "id": "myriadthunder:taijisword_paving_slab",
+    "count": 2
+  }
+}

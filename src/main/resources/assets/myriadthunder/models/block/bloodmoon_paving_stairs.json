@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "myriadthunder:block/bloodmoon_paving",
+    "top": "myriadthunder:block/bloodmoon_paving",
+    "side": "myriadthunder:block/bloodmoon_paving"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": "myriadthunder:spirit_steel_ingot",
+    "Q": "myriadthunder:qi_crystal_medium",
+    "S": "minecraft:string"
+  },
+  "pattern": [
+    " S ",
+    "I I",
+    "IQI"
+  ],
+  "result": {
+    "id": "myriadthunder:spirit_steel_pendant",
+    "count": 1
+  }
+}

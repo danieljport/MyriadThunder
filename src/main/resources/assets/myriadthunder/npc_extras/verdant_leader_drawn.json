@@ -1,0 +1,46 @@
+{
+ "tex": "verdant_leader_drawn",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -3.0,
+    6,
+    -5.5
+   ],
+   "size": [
+    6,
+    4,
+    5
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "bun"
+  },
+  {
+   "part": "head",
+   "from": [
+    -3.5,
+    8,
+    -3.5
+   ],
+   "size": [
+    7,
+    1,
+    1
+   ],
+   "uv": [
+    22,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hairpin"
+  }
+ ]
+}

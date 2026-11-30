@@ -1,0 +1,4749 @@
+{
+ "abil_bark_ward": {
+  "arch": "shell",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "古木",
+  "hits": null,
+  "kind": "ward",
+  "ladder": [
+   "#a6e08a",
+   "#3fae4f",
+   "#2f8c6a",
+   "#f0b8d0",
+   "#d8e86a"
+  ],
+  "motif": "bark",
+  "move": null,
+  "pal": "wood",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#1f5a2a",
+   "#86d97f",
+   "#d4f7b0",
+   "#f7fff0"
+  ],
+  "range": null,
+  "rows": {
+   "area": "wood_area",
+   "impact": "wood_impact",
+   "status": null,
+   "strike": "wood_strike",
+   "ward": "wood_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "abil_blazing_lotus": {
+  "arch": "bloom",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "flame",
+  "han": "炎蓮",
+  "hits": null,
+  "kind": "strike",
+  "ladder": [
+   "#c8321e",
+   "#ff7a2c",
+   "#ffc23a",
+   "#fff4d0",
+   "#6cb8ff",
+   "#b06bff"
+  ],
+  "motif": "lotus",
+  "move": null,
+  "pal": "fire",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#7a1a0c",
+   "#ff7a55",
+   "#ffc56b",
+   "#fff6dc"
+  ],
+  "range": null,
+  "rows": {
+   "area": "fire_area",
+   "impact": "fire_impact",
+   "status": "fire_status",
+   "strike": "fire_strike",
+   "ward": "fire_ward"
+  },
+  "stages": 6,
+  "status": "burn",
+  "statusEl": "fire",
+  "ult": null
+ },
+ "abil_blood_surge": {
+  "arch": "mantle",
+  "buff": {
+   "body": [
+    "martial_buff_body",
+    2.6,
+    "b",
+    0,
+    false
+   ],
+   "ground": [
+    "martial_buff_ground",
+    3.2
+   ],
+   "once": false,
+   "oval": 1
+  },
+  "chain": null,
+  "dist": null,
+  "extra": "veins",
+  "han": "血湧",
+  "hits": null,
+  "kind": "buff",
+  "ladder": [
+   "#8c2a24",
+   "#d8483c",
+   "#f27a3c",
+   "#f2c76b",
+   "#fff0c8"
+  ],
+  "motif": "blooddrop",
+  "move": null,
+  "pal": "martial",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#5a0f12",
+   "#d8483c",
+   "#f2b36b",
+   "#fff0c8"
+  ],
+  "range": null,
+  "rows": {
+   "area": "martial_area",
+   "impact": "martial_impact",
+   "status": null,
+   "strike": "martial_strike",
+   "ward": "martial_ward"
+  },
+  "stages": 8,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "abil_boulder_fist": {
+  "arch": "imprint",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "boulder",
+  "han": "巨石拳",
+  "hits": null,
+  "kind": "strike",
+  "ladder": [
+   "#c89a5a",
+   "#9a6a3a",
+   "#e0b45a",
+   "#6ab48a",
+   "#f2d27a"
+  ],
+  "motif": "fist",
+  "move": null,
+  "pal": "earth",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#5a3a18",
+   "#d4a464",
+   "#f0d49a",
+   "#fff4dc"
+  ],
+  "range": null,
+  "rows": {
+   "area": "earth_area",
+   "impact": "earth_impact",
+   "status": "earth_status",
+   "strike": "earth_strike",
+   "ward": "earth_ward"
+  },
+  "stages": 6,
+  "status": "stagger",
+  "statusEl": "earth",
+  "ult": null
+ },
+ "abil_chain_lightning": {
+  "arch": "chain",
+  "buff": null,
+  "chain": 3,
+  "dist": null,
+  "extra": "dots",
+  "han": "連雷",
+  "hits": null,
+  "kind": "strike",
+  "ladder": [
+   "#cfd8ff",
+   "#a493ff",
+   "#7a3cff",
+   "#3a1078",
+   "#f2d27a"
+  ],
+  "motif": "chain",
+  "move": null,
+  "pal": "lightning",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#2c1a6e",
+   "#a493ff",
+   "#dcd4ff",
+   "#ffffff"
+  ],
+  "range": 12,
+  "rows": {
+   "area": "lightning_area",
+   "impact": "lightning_impact",
+   "status": "lightning_status",
+   "strike": "lightning_strike",
+   "ward": "lightning_ward"
+  },
+  "stages": 6,
+  "status": "paralyse",
+  "statusEl": "lightning",
+  "ult": null
+ },
+ "abil_cold_moon": {
+  "arch": "mantle",
+  "buff": {
+   "body": [
+    "ice_buff_body",
+    2.6,
+    "t",
+    2.4,
+    true
+   ],
+   "ground": [
+    "ice_buff_ground",
+    3.2
+   ],
+   "once": false,
+   "oval": 1
+  },
+  "chain": null,
+  "dist": null,
+  "extra": "snow",
+  "han": "寒月",
+  "hits": null,
+  "kind": "buff",
+  "ladder": [
+   "#d8f0ff",
+   "#ffffff",
+   "#a8e0ff",
+   "#e0d0ff",
+   "#f8ffff"
+  ],
+  "motif": "moon",
+  "move": null,
+  "pal": "ice",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#2c5c80",
+   "#bfe6ff",
+   "#e8f8ff",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "ice_area",
+   "impact": "ice_impact",
+   "status": "ice_status",
+   "strike": "ice_strike",
+   "ward": "ice_ward"
+  },
+  "stages": 6,
+  "status": "frost",
+  "statusEl": "ice",
+  "ult": null
+ },
+ "abil_crushing_palm": {
+  "arch": "imprint",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "mountain",
+  "han": "碎山掌",
+  "hits": null,
+  "kind": "strike",
+  "ladder": [
+   "#8c2a24",
+   "#d8483c",
+   "#f27a3c",
+   "#f2c76b",
+   "#fff0c8"
+  ],
+  "motif": "palm",
+  "move": null,
+  "pal": "martial",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#5a0f12",
+   "#d8483c",
+   "#f2b36b",
+   "#fff0c8"
+  ],
+  "range": null,
+  "rows": {
+   "area": "martial_area",
+   "impact": "martial_impact",
+   "status": null,
+   "strike": "martial_strike",
+   "ward": "martial_ward"
+  },
+  "stages": 8,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "abil_cyclone": {
+  "arch": "vortex",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "arrow",
+  "han": "旋風",
+  "hits": null,
+  "kind": "area",
+  "ladder": [
+   "#c8f5ea",
+   "#8fe3d2",
+   "#ffffff",
+   "#e8fffa",
+   "#f0f0ff"
+  ],
+  "motif": "tornado",
+  "move": null,
+  "pal": "wind",
+  "pierce": false,
+  "radius": 4,
+  "ramp": [
+   "#1d5a50",
+   "#8fe3d2",
+   "#d8fff6",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "wind_area",
+   "impact": "wind_impact",
+   "status": "wind_status",
+   "strike": "wind_strike",
+   "ward": "wind_ward"
+  },
+  "stages": 8,
+  "status": "gale",
+  "statusEl": "wind",
+  "ult": null
+ },
+ "abil_drifting_leaf": {
+  "arch": "dash",
+  "buff": null,
+  "chain": null,
+  "dist": 9,
+  "extra": "arc",
+  "han": "飄葉",
+  "hits": null,
+  "kind": "movement",
+  "ladder": [
+   "#c8f5ea",
+   "#8fe3d2",
+   "#ffffff",
+   "#e8fffa",
+   "#f0f0ff"
+  ],
+  "motif": "leaf",
+  "move": {
+   "element": "wind",
+   "end": null,
+   "start": "wind_move_start",
+   "trail": "wind_move_trail",
+   "trailY": 0.9
+  },
+  "pal": "wind",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#1d5a50",
+   "#8fe3d2",
+   "#d8fff6",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "wind_area",
+   "impact": "wind_impact",
+   "status": null,
+   "strike": "wind_strike",
+   "ward": "wind_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "abil_earth_heart": {
+  "arch": "mantle",
+  "buff": {
+   "body": [
+    "earth_buff_body",
+    2.6,
+    "b",
+    0,
+    false
+   ],
+   "ground": [
+    "earth_buff_ground",
+    3.2
+   ],
+   "once": false,
+   "oval": 1
+  },
+  "chain": null,
+  "dist": null,
+  "extra": "roots",
+  "han": "地心",
+  "hits": null,
+  "kind": "buff",
+  "ladder": [
+   "#c89a5a",
+   "#9a6a3a",
+   "#e0b45a",
+   "#6ab48a",
+   "#f2d27a"
+  ],
+  "motif": "heart",
+  "move": null,
+  "pal": "earth",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#5a3a18",
+   "#d4a464",
+   "#f0d49a",
+   "#fff4dc"
+  ],
+  "range": null,
+  "rows": {
+   "area": "earth_area",
+   "impact": "earth_impact",
+   "status": null,
+   "strike": "earth_strike",
+   "ward": "earth_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "abil_ember_dash": {
+  "arch": "dash",
+  "buff": null,
+  "chain": null,
+  "dist": 6,
+  "extra": "chevron",
+  "han": "燼衝",
+  "hits": null,
+  "kind": "movement",
+  "ladder": [
+   "#c8321e",
+   "#ff7a2c",
+   "#ffc23a",
+   "#fff4d0",
+   "#6cb8ff",
+   "#b06bff"
+  ],
+  "motif": "flame",
+  "move": {
+   "element": "fire",
+   "end": "fire_move_end",
+   "start": "fire_move_start",
+   "trail": "fire_move_trail",
+   "trailY": null
+  },
+  "pal": "fire",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#7a1a0c",
+   "#ff7a55",
+   "#ffc56b",
+   "#fff6dc"
+  ],
+  "range": null,
+  "rows": {
+   "area": "fire_area",
+   "impact": "fire_impact",
+   "status": "fire_status",
+   "strike": "fire_strike",
+   "ward": "fire_ward"
+  },
+  "stages": 6,
+  "status": "burn",
+  "statusEl": "fire",
+  "ult": null
+ },
+ "abil_eternal_winter": {
+  "arch": "descent",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "永冬",
+  "hits": null,
+  "kind": "ultimate",
+  "ladder": [
+   "#d8f0ff",
+   "#ffffff",
+   "#a8e0ff",
+   "#e0d0ff",
+   "#f8ffff"
+  ],
+  "motif": "snowflake",
+  "move": null,
+  "pal": "ice",
+  "pierce": false,
+  "radius": 6,
+  "ramp": [
+   "#2c5c80",
+   "#bfe6ff",
+   "#e8f8ff",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "ice_area",
+   "impact": "ice_impact",
+   "status": "ice_status",
+   "strike": "ice_strike",
+   "ward": "ice_ward"
+  },
+  "stages": 11,
+  "status": "frost",
+  "statusEl": "ice",
+  "ult": {
+   "alt": {
+    "decal": "decal_ult_eternal_winter_alt",
+    "fall": "ult_eternal_winter_alt_fall",
+    "gather": "ult_eternal_winter_alt_gather",
+    "impact": "ult_eternal_winter_alt_impact"
+   },
+   "decal": "decal_ult_eternal_winter",
+   "fall": "ult_eternal_winter_fall",
+   "gather": "ult_eternal_winter_gather",
+   "grounded": false,
+   "impact": "ult_eternal_winter_impact",
+   "key": "eternal_winter"
+  }
+ },
+ "abil_five_peaks": {
+  "arch": "descent",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "五嶽鎮",
+  "hits": null,
+  "kind": "ultimate",
+  "ladder": [
+   "#c89a5a",
+   "#9a6a3a",
+   "#e0b45a",
+   "#6ab48a",
+   "#f2d27a"
+  ],
+  "motif": "peaks",
+  "move": null,
+  "pal": "earth",
+  "pierce": false,
+  "radius": 6,
+  "ramp": [
+   "#5a3a18",
+   "#d4a464",
+   "#f0d49a",
+   "#fff4dc"
+  ],
+  "range": null,
+  "rows": {
+   "area": "earth_area",
+   "impact": "earth_impact",
+   "status": "earth_status",
+   "strike": "earth_strike",
+   "ward": "earth_ward"
+  },
+  "stages": 11,
+  "status": "stagger",
+  "statusEl": "earth",
+  "ult": {
+   "decal": "decal_ult_five_peaks",
+   "fall": "ult_five_peaks_fall",
+   "gather": "ult_five_peaks_gather",
+   "grounded": false,
+   "impact": "ult_five_peaks_impact",
+   "key": "five_peaks"
+  }
+ },
+ "abil_flame_ring": {
+  "arch": "ring",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "火環",
+  "hits": null,
+  "kind": "area",
+  "ladder": [
+   "#c8321e",
+   "#ff7a2c",
+   "#ffc23a",
+   "#fff4d0",
+   "#6cb8ff",
+   "#b06bff"
+  ],
+  "motif": "firering",
+  "move": null,
+  "pal": "fire",
+  "pierce": false,
+  "radius": 4,
+  "ramp": [
+   "#7a1a0c",
+   "#ff7a55",
+   "#ffc56b",
+   "#fff6dc"
+  ],
+  "range": null,
+  "rows": {
+   "area": "fire_area",
+   "impact": "fire_impact",
+   "status": "fire_status",
+   "strike": "fire_strike",
+   "ward": "fire_ward"
+  },
+  "stages": 8,
+  "status": "burn",
+  "statusEl": "fire",
+  "ult": null
+ },
+ "abil_flash_step": {
+  "arch": "dash",
+  "buff": null,
+  "chain": null,
+  "dist": 6,
+  "extra": "blade",
+  "han": "閃刃",
+  "hits": null,
+  "kind": "movement",
+  "ladder": [
+   "#9aa0a8",
+   "#dfe4ea",
+   "#e8d7a0",
+   "#ffd75a",
+   "#ffffff"
+  ],
+  "motif": "chevron",
+  "move": {
+   "element": "metal",
+   "end": "metal_move_end",
+   "start": "metal_move_start",
+   "trail": "metal_move_trail",
+   "trailY": 1.0
+  },
+  "pal": "metal",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#6b5a2c",
+   "#e8d7a0",
+   "#fff1c8",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "metal_area",
+   "impact": "metal_impact",
+   "status": "metal_status",
+   "strike": "metal_strike",
+   "ward": "metal_ward"
+  },
+  "stages": 6,
+  "status": "sunder",
+  "statusEl": "metal",
+  "ult": null
+ },
+ "abil_flowing_step": {
+  "arch": "dash",
+  "buff": null,
+  "chain": null,
+  "dist": 8,
+  "extra": null,
+  "han": "流步",
+  "hits": null,
+  "kind": "movement",
+  "ladder": [
+   "#8ccaff",
+   "#2f7fd8",
+   "#145a8c",
+   "#0b1c3a",
+   "#c8e0ff"
+  ],
+  "motif": "stream",
+  "move": {
+   "element": "water",
+   "end": "water_move_end",
+   "start": "water_move_start",
+   "trail": "water_move_trail",
+   "trailY": null
+  },
+  "pal": "water",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#123c78",
+   "#6cb8ff",
+   "#bfe3ff",
+   "#f2fbff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "water_area",
+   "impact": "water_impact",
+   "status": null,
+   "strike": "water_strike",
+   "ward": "water_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "abil_frost_lotus": {
+  "arch": "bloom",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "snow",
+  "han": "霜蓮",
+  "hits": null,
+  "kind": "strike",
+  "ladder": [
+   "#d8f0ff",
+   "#ffffff",
+   "#a8e0ff",
+   "#e0d0ff",
+   "#f8ffff"
+  ],
+  "motif": "lotus",
+  "move": null,
+  "pal": "ice",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#2c5c80",
+   "#bfe6ff",
+   "#e8f8ff",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "ice_area",
+   "impact": "ice_impact",
+   "status": "ice_status",
+   "strike": "ice_strike",
+   "ward": "ice_ward"
+  },
+  "stages": 6,
+  "status": "frost",
+  "statusEl": "ice",
+  "ult": null
+ },
+ "abil_frozen_lake_step": {
+  "arch": "dash",
+  "buff": null,
+  "chain": null,
+  "dist": 7,
+  "extra": null,
+  "han": "冰湖",
+  "hits": null,
+  "kind": "movement",
+  "ladder": [
+   "#d8f0ff",
+   "#ffffff",
+   "#a8e0ff",
+   "#e0d0ff",
+   "#f8ffff"
+  ],
+  "motif": "skate",
+  "move": {
+   "element": "ice",
+   "end": "ice_move_end",
+   "start": "ice_move_start",
+   "trail": "ice_move_trail",
+   "trailY": null
+  },
+  "pal": "ice",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#2c5c80",
+   "#bfe6ff",
+   "#e8f8ff",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "ice_area",
+   "impact": "ice_impact",
+   "status": "ice_status",
+   "strike": "ice_strike",
+   "ward": "ice_ward"
+  },
+  "stages": 6,
+  "status": "frost",
+  "statusEl": "ice",
+  "ult": null
+ },
+ "abil_gale_blades": {
+  "arch": "crescent",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "風刃",
+  "hits": 3,
+  "kind": "strike",
+  "ladder": [
+   "#c8f5ea",
+   "#8fe3d2",
+   "#ffffff",
+   "#e8fffa",
+   "#f0f0ff"
+  ],
+  "motif": "windblades",
+  "move": null,
+  "pal": "wind",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#1d5a50",
+   "#8fe3d2",
+   "#d8fff6",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "wind_area",
+   "impact": "wind_impact",
+   "status": "wind_status",
+   "strike": "wind_strike",
+   "ward": "wind_ward"
+  },
+  "stages": 6,
+  "status": "gale",
+  "statusEl": "wind",
+  "ult": null
+ },
+ "abil_glacier_ward": {
+  "arch": "shell",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "冰壁",
+  "hits": null,
+  "kind": "ward",
+  "ladder": [
+   "#d8f0ff",
+   "#ffffff",
+   "#a8e0ff",
+   "#e0d0ff",
+   "#f8ffff"
+  ],
+  "motif": "crystal",
+  "move": null,
+  "pal": "ice",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#2c5c80",
+   "#bfe6ff",
+   "#e8f8ff",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "ice_area",
+   "impact": "ice_impact",
+   "status": "ice_status",
+   "strike": "ice_strike",
+   "ward": "ice_ward"
+  },
+  "stages": 6,
+  "status": "frost",
+  "statusEl": "ice",
+  "ult": null
+ },
+ "abil_golden_body": {
+  "arch": "shell",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "glow",
+  "han": "金身",
+  "hits": null,
+  "kind": "ward",
+  "ladder": [
+   "#8c2a24",
+   "#d8483c",
+   "#f27a3c",
+   "#f2c76b",
+   "#fff0c8"
+  ],
+  "motif": "figure",
+  "move": null,
+  "pal": "martial",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#5a0f12",
+   "#d8483c",
+   "#f2b36b",
+   "#fff0c8"
+  ],
+  "range": null,
+  "rows": {
+   "area": "martial_area",
+   "impact": "martial_impact",
+   "status": null,
+   "strike": "martial_strike",
+   "ward": "martial_ward"
+  },
+  "stages": 8,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "abil_golden_edge": {
+  "arch": "crescent",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "金刃",
+  "hits": null,
+  "kind": "strike",
+  "ladder": [
+   "#9aa0a8",
+   "#dfe4ea",
+   "#e8d7a0",
+   "#ffd75a",
+   "#ffffff"
+  ],
+  "motif": "blade",
+  "move": null,
+  "pal": "metal",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#6b5a2c",
+   "#e8d7a0",
+   "#fff1c8",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "metal_area",
+   "impact": "metal_impact",
+   "status": "metal_status",
+   "strike": "metal_strike",
+   "ward": "metal_ward"
+  },
+  "stages": 6,
+  "status": "sunder",
+  "statusEl": "metal",
+  "ult": null
+ },
+ "abil_great_flood": {
+  "arch": "descent",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "大洪",
+  "hits": null,
+  "kind": "ultimate",
+  "ladder": [
+   "#8ccaff",
+   "#2f7fd8",
+   "#145a8c",
+   "#0b1c3a",
+   "#c8e0ff"
+  ],
+  "motif": "greatwave",
+  "move": null,
+  "pal": "water",
+  "pierce": false,
+  "radius": 7,
+  "ramp": [
+   "#123c78",
+   "#6cb8ff",
+   "#bfe3ff",
+   "#f2fbff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "water_area",
+   "impact": "water_impact",
+   "status": "water_status",
+   "strike": "water_strike",
+   "ward": "water_ward"
+  },
+  "stages": 11,
+  "status": "chill",
+  "statusEl": "water",
+  "ult": {
+   "decal": "decal_ult_great_flood",
+   "fall": "ult_great_flood_fall",
+   "gather": "ult_great_flood_gather",
+   "grounded": true,
+   "impact": "ult_great_flood_impact",
+   "key": "great_flood"
+  }
+ },
+ "abil_great_sun_descends": {
+  "arch": "descent",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "rays",
+  "han": "大日降",
+  "hits": null,
+  "kind": "ultimate",
+  "ladder": [
+   "#c8321e",
+   "#ff7a2c",
+   "#ffc23a",
+   "#fff4d0",
+   "#6cb8ff",
+   "#b06bff"
+  ],
+  "motif": "sun",
+  "move": null,
+  "pal": "fire",
+  "pierce": false,
+  "radius": 6,
+  "ramp": [
+   "#7a1a0c",
+   "#ff7a55",
+   "#ffc56b",
+   "#fff6dc"
+  ],
+  "range": null,
+  "rows": {
+   "area": "fire_area",
+   "impact": "fire_impact",
+   "status": "fire_status",
+   "strike": "fire_strike",
+   "ward": "fire_ward"
+  },
+  "stages": 11,
+  "status": "burn",
+  "statusEl": "fire",
+  "ult": {
+   "decal": "decal_ult_great_sun",
+   "fall": "ult_great_sun_fall",
+   "gather": "ult_great_sun_gather",
+   "grounded": false,
+   "impact": "ult_great_sun_impact",
+   "key": "great_sun"
+  }
+ },
+ "abil_ground_shift": {
+  "arch": "dash",
+  "buff": null,
+  "chain": null,
+  "dist": 5,
+  "extra": null,
+  "han": "移地",
+  "hits": null,
+  "kind": "movement",
+  "ladder": [
+   "#c89a5a",
+   "#9a6a3a",
+   "#e0b45a",
+   "#6ab48a",
+   "#f2d27a"
+  ],
+  "motif": "earthwave",
+  "move": {
+   "element": "earth",
+   "end": "earth_move_end",
+   "start": "earth_move_start",
+   "trail": "earth_move_trail",
+   "trailY": null
+  },
+  "pal": "earth",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#5a3a18",
+   "#d4a464",
+   "#f0d49a",
+   "#fff4dc"
+  ],
+  "range": null,
+  "rows": {
+   "area": "earth_area",
+   "impact": "earth_impact",
+   "status": "earth_status",
+   "strike": "earth_strike",
+   "ward": "earth_ward"
+  },
+  "stages": 6,
+  "status": "stagger",
+  "statusEl": "earth",
+  "ult": null
+ },
+ "abil_heaven_splitting_sword": {
+  "arch": "descent",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "cloud",
+  "han": "裂天劍",
+  "hits": null,
+  "kind": "ultimate",
+  "ladder": [
+   "#9aa0a8",
+   "#dfe4ea",
+   "#e8d7a0",
+   "#ffd75a",
+   "#ffffff"
+  ],
+  "motif": "greatsword",
+  "move": null,
+  "pal": "metal",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#6b5a2c",
+   "#e8d7a0",
+   "#fff1c8",
+   "#ffffff"
+  ],
+  "range": 10,
+  "rows": {
+   "area": "metal_area",
+   "impact": "metal_impact",
+   "status": "metal_status",
+   "strike": "metal_strike",
+   "ward": "metal_ward"
+  },
+  "stages": 11,
+  "status": "sunder",
+  "statusEl": "metal",
+  "ult": {
+   "decal": "decal_ult_heaven_splitting_sword",
+   "fall": "ult_heaven_splitting_sword_fall",
+   "gather": "ult_heaven_splitting_sword_gather",
+   "grounded": false,
+   "impact": "ult_heaven_splitting_sword_impact",
+   "key": "heaven_splitting_sword"
+  }
+ },
+ "abil_heavenly_tempest": {
+  "arch": "descent",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "天罡風",
+  "hits": null,
+  "kind": "ultimate",
+  "ladder": [
+   "#c8f5ea",
+   "#8fe3d2",
+   "#ffffff",
+   "#e8fffa",
+   "#f0f0ff"
+  ],
+  "motif": "storm",
+  "move": null,
+  "pal": "wind",
+  "pierce": false,
+  "radius": 6,
+  "ramp": [
+   "#1d5a50",
+   "#8fe3d2",
+   "#d8fff6",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "wind_area",
+   "impact": "wind_impact",
+   "status": "wind_status",
+   "strike": "wind_strike",
+   "ward": "wind_ward"
+  },
+  "stages": 11,
+  "status": "gale",
+  "statusEl": "wind",
+  "ult": {
+   "decal": "decal_ult_heavenly_tempest",
+   "fall": "ult_heavenly_tempest_fall",
+   "gather": "ult_heavenly_tempest_gather",
+   "grounded": false,
+   "impact": "ult_heavenly_tempest_impact",
+   "key": "heavenly_tempest"
+  }
+ },
+ "abil_hundred_steps": {
+  "arch": "bolt",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "lines",
+  "han": "百步神拳",
+  "hits": null,
+  "kind": "ultimate",
+  "ladder": [
+   "#8c2a24",
+   "#d8483c",
+   "#f27a3c",
+   "#f2c76b",
+   "#fff0c8"
+  ],
+  "motif": "fist",
+  "move": null,
+  "pal": "martial",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#5a0f12",
+   "#d8483c",
+   "#f2b36b",
+   "#fff0c8"
+  ],
+  "range": 16,
+  "rows": {
+   "area": "martial_area",
+   "impact": "martial_impact",
+   "status": null,
+   "strike": "martial_strike",
+   "ward": "martial_ward"
+  },
+  "stages": 11,
+  "status": null,
+  "statusEl": null,
+  "ult": {
+   "decal": "decal_ult_hundred_steps_fist",
+   "fall": "ult_hundred_steps_fist_fall",
+   "gather": "ult_hundred_steps_fist_gather",
+   "grounded": false,
+   "impact": "ult_hundred_steps_fist_impact",
+   "key": "hundred_steps_fist"
+  }
+ },
+ "abil_ice_shards": {
+  "arch": "rain",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "冰片",
+  "hits": null,
+  "kind": "area",
+  "ladder": [
+   "#d8f0ff",
+   "#ffffff",
+   "#a8e0ff",
+   "#e0d0ff",
+   "#f8ffff"
+  ],
+  "motif": "shards",
+  "move": null,
+  "pal": "ice",
+  "pierce": false,
+  "radius": 4,
+  "ramp": [
+   "#2c5c80",
+   "#bfe6ff",
+   "#e8f8ff",
+   "#ffffff"
+  ],
+  "range": 10,
+  "rows": {
+   "area": "ice_area",
+   "impact": "ice_impact",
+   "status": "ice_status",
+   "strike": "ice_strike",
+   "ward": "ice_ward"
+  },
+  "stages": 8,
+  "status": "frost",
+  "statusEl": "ice",
+  "ult": null
+ },
+ "abil_iron_fist": {
+  "arch": "imprint",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "鐵拳",
+  "hits": 4,
+  "kind": "strike",
+  "ladder": [
+   "#8c2a24",
+   "#d8483c",
+   "#f27a3c",
+   "#f2c76b",
+   "#fff0c8"
+  ],
+  "motif": "fists",
+  "move": null,
+  "pal": "martial",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#5a0f12",
+   "#d8483c",
+   "#f2b36b",
+   "#fff0c8"
+  ],
+  "range": null,
+  "rows": {
+   "area": "martial_area",
+   "impact": "martial_impact",
+   "status": null,
+   "strike": "martial_strike",
+   "ward": "martial_ward"
+  },
+  "stages": 8,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "abil_iron_skin": {
+  "arch": "shell",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "hex",
+  "han": "鐵膚",
+  "hits": null,
+  "kind": "ward",
+  "ladder": [
+   "#9aa0a8",
+   "#dfe4ea",
+   "#e8d7a0",
+   "#ffd75a",
+   "#ffffff"
+  ],
+  "motif": "armour",
+  "move": null,
+  "pal": "metal",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#6b5a2c",
+   "#e8d7a0",
+   "#fff1c8",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "metal_area",
+   "impact": "metal_impact",
+   "status": null,
+   "strike": "metal_strike",
+   "ward": "metal_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "abil_light_body": {
+  "arch": "dash",
+  "buff": null,
+  "chain": null,
+  "dist": 8,
+  "extra": "arc",
+  "han": "輕功",
+  "hits": null,
+  "kind": "movement",
+  "ladder": [
+   "#8c2a24",
+   "#d8483c",
+   "#f27a3c",
+   "#f2c76b",
+   "#fff0c8"
+  ],
+  "motif": "feather",
+  "move": {
+   "element": "martial",
+   "end": "martial_move_end",
+   "start": "martial_move_start",
+   "trail": "martial_move_trail",
+   "trailY": null
+  },
+  "pal": "martial",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#5a0f12",
+   "#d8483c",
+   "#f2b36b",
+   "#fff0c8"
+  ],
+  "range": null,
+  "rows": {
+   "area": "martial_area",
+   "impact": "martial_impact",
+   "status": null,
+   "strike": "martial_strike",
+   "ward": "martial_ward"
+  },
+  "stages": 8,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "abil_lightning_step": {
+  "arch": "dash",
+  "buff": null,
+  "chain": null,
+  "dist": 10,
+  "extra": "step",
+  "han": "雷步",
+  "hits": null,
+  "kind": "movement",
+  "ladder": [
+   "#cfd8ff",
+   "#a493ff",
+   "#7a3cff",
+   "#3a1078",
+   "#f2d27a"
+  ],
+  "motif": "bolt",
+  "move": {
+   "element": "lightning",
+   "end": "lightning_move_end",
+   "start": "lightning_move_start",
+   "trail": "lightning_move_trail",
+   "trailY": 1.0
+  },
+  "pal": "lightning",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#2c1a6e",
+   "#a493ff",
+   "#dcd4ff",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "lightning_area",
+   "impact": "lightning_impact",
+   "status": null,
+   "strike": "lightning_strike",
+   "ward": "lightning_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "abil_metal_resonance": {
+  "arch": "mantle",
+  "buff": {
+   "body": [
+    "metal_buff_body",
+    2.4,
+    "c",
+    1.15,
+    false
+   ],
+   "ground": [
+    "metal_buff_ground",
+    3.2
+   ],
+   "once": false,
+   "oval": 1.2
+  },
+  "chain": null,
+  "dist": null,
+  "extra": "rings",
+  "han": "金鳴",
+  "hits": null,
+  "kind": "buff",
+  "ladder": [
+   "#9aa0a8",
+   "#dfe4ea",
+   "#e8d7a0",
+   "#ffd75a",
+   "#ffffff"
+  ],
+  "motif": "tuning",
+  "move": null,
+  "pal": "metal",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#6b5a2c",
+   "#e8d7a0",
+   "#fff1c8",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "metal_area",
+   "impact": "metal_impact",
+   "status": null,
+   "strike": "metal_strike",
+   "ward": "metal_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "abil_mountain_seal": {
+  "arch": "imprint",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "mountain",
+  "han": "山印",
+  "hits": null,
+  "kind": "strike",
+  "ladder": [
+   "#c89a5a",
+   "#9a6a3a",
+   "#e0b45a",
+   "#6ab48a",
+   "#f2d27a"
+  ],
+  "motif": "seal",
+  "move": null,
+  "pal": "earth",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#5a3a18",
+   "#d4a464",
+   "#f0d49a",
+   "#fff4dc"
+  ],
+  "range": null,
+  "rows": {
+   "area": "earth_area",
+   "impact": "earth_impact",
+   "status": "earth_status",
+   "strike": "earth_strike",
+   "ward": "earth_ward"
+  },
+  "stages": 6,
+  "status": "stagger",
+  "statusEl": "earth",
+  "ult": null
+ },
+ "abil_overheat": {
+  "arch": "mantle",
+  "buff": {
+   "body": [
+    "fire_buff_body",
+    2.6,
+    "b",
+    0,
+    false
+   ],
+   "once": false
+  },
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "過熱",
+  "hits": null,
+  "kind": "buff",
+  "ladder": [
+   "#c8321e",
+   "#ff7a2c",
+   "#ffc23a",
+   "#fff4d0",
+   "#6cb8ff",
+   "#b06bff"
+  ],
+  "motif": "flameheart",
+  "move": null,
+  "pal": "fire",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#7a1a0c",
+   "#ff7a55",
+   "#ffc56b",
+   "#fff6dc"
+  ],
+  "range": null,
+  "rows": {
+   "area": "fire_area",
+   "impact": "fire_impact",
+   "status": null,
+   "strike": "fire_strike",
+   "ward": "fire_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "abil_qi_bolt": {
+  "arch": "bolt",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "氣彈",
+  "hits": null,
+  "kind": "strike",
+  "ladder": [
+   "#cfe8ff",
+   "#9fd0ff",
+   "#e8f4ff",
+   "#f2d27a"
+  ],
+  "motif": "orb",
+  "move": null,
+  "pal": "none",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#24405a",
+   "#a8d8ff",
+   "#e2f3ff",
+   "#ffffff"
+  ],
+  "range": 16,
+  "rows": {
+   "area": null,
+   "impact": "qi_bolt_impact",
+   "status": null,
+   "strike": "qi_bolt",
+   "ward": "qi_shield"
+  },
+  "stages": 4,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "abil_qi_shield": {
+  "arch": "shell",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "氣盾",
+  "hits": null,
+  "kind": "ward",
+  "ladder": [
+   "#cfe8ff",
+   "#9fd0ff",
+   "#e8f4ff",
+   "#f2d27a"
+  ],
+  "motif": "sphere",
+  "move": null,
+  "pal": "none",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#24405a",
+   "#a8d8ff",
+   "#e2f3ff",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": null,
+   "impact": "qi_bolt_impact",
+   "status": null,
+   "strike": "qi_bolt",
+   "ward": "qi_shield"
+  },
+  "stages": 4,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "abil_quake_stomp": {
+  "arch": "ring",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "cracks",
+  "han": "震地",
+  "hits": null,
+  "kind": "area",
+  "ladder": [
+   "#c89a5a",
+   "#9a6a3a",
+   "#e0b45a",
+   "#6ab48a",
+   "#f2d27a"
+  ],
+  "motif": "foot",
+  "move": null,
+  "pal": "earth",
+  "pierce": false,
+  "radius": 4,
+  "ramp": [
+   "#5a3a18",
+   "#d4a464",
+   "#f0d49a",
+   "#fff4dc"
+  ],
+  "range": null,
+  "rows": {
+   "area": "earth_area",
+   "impact": "earth_impact",
+   "status": "earth_status",
+   "strike": "earth_strike",
+   "ward": "earth_ward"
+  },
+  "stages": 8,
+  "status": "stagger",
+  "statusEl": "earth",
+  "ult": null
+ },
+ "abil_rain_needles": {
+  "arch": "rain",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "cloud",
+  "han": "雨針",
+  "hits": null,
+  "kind": "area",
+  "ladder": [
+   "#8ccaff",
+   "#2f7fd8",
+   "#145a8c",
+   "#0b1c3a",
+   "#c8e0ff"
+  ],
+  "motif": "needles",
+  "move": null,
+  "pal": "water",
+  "pierce": false,
+  "radius": 4,
+  "ramp": [
+   "#123c78",
+   "#6cb8ff",
+   "#bfe3ff",
+   "#f2fbff"
+  ],
+  "range": 12,
+  "rows": {
+   "area": "water_area",
+   "impact": "water_impact",
+   "status": "water_status",
+   "strike": "water_strike",
+   "ward": "water_ward"
+  },
+  "stages": 8,
+  "status": "chill",
+  "statusEl": "water",
+  "ult": null
+ },
+ "abil_root_step": {
+  "arch": "dash",
+  "buff": null,
+  "chain": null,
+  "dist": 7,
+  "extra": "step",
+  "han": "行根",
+  "hits": null,
+  "kind": "movement",
+  "ladder": [
+   "#a6e08a",
+   "#3fae4f",
+   "#2f8c6a",
+   "#f0b8d0",
+   "#d8e86a"
+  ],
+  "motif": "roots",
+  "move": {
+   "element": "wood",
+   "end": "wood_move_end",
+   "start": "wood_move_start",
+   "trail": "wood_move_trail",
+   "trailY": null
+  },
+  "pal": "wood",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#1f5a2a",
+   "#86d97f",
+   "#d4f7b0",
+   "#f7fff0"
+  ],
+  "range": null,
+  "rows": {
+   "area": "wood_area",
+   "impact": "wood_impact",
+   "status": "wood_status",
+   "strike": "wood_strike",
+   "ward": "wood_ward"
+  },
+  "stages": 6,
+  "status": "entangle",
+  "statusEl": "wood",
+  "ult": null
+ },
+ "abil_scorching_aura": {
+  "arch": "mantle",
+  "buff": {
+   "ground": [
+    "fire_buff_ground",
+    3.8
+   ],
+   "once": false,
+   "oval": 1
+  },
+  "chain": null,
+  "dist": null,
+  "extra": "ring",
+  "han": "灼氣",
+  "hits": null,
+  "kind": "buff",
+  "ladder": [
+   "#c8321e",
+   "#ff7a2c",
+   "#ffc23a",
+   "#fff4d0",
+   "#6cb8ff",
+   "#b06bff"
+  ],
+  "motif": "heatwaves",
+  "move": null,
+  "pal": "fire",
+  "pierce": false,
+  "radius": 4,
+  "ramp": [
+   "#7a1a0c",
+   "#ff7a55",
+   "#ffc56b",
+   "#fff6dc"
+  ],
+  "range": null,
+  "rows": {
+   "area": "fire_area",
+   "impact": "fire_impact",
+   "status": "fire_status",
+   "strike": "fire_strike",
+   "ward": "fire_ward"
+  },
+  "stages": 6,
+  "status": "burn",
+  "statusEl": "fire",
+  "ult": null
+ },
+ "abil_shattering_palm": {
+  "arch": "imprint",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "crack",
+  "han": "碎冰掌",
+  "hits": null,
+  "kind": "strike",
+  "ladder": [
+   "#d8f0ff",
+   "#ffffff",
+   "#a8e0ff",
+   "#e0d0ff",
+   "#f8ffff"
+  ],
+  "motif": "palm",
+  "move": null,
+  "pal": "ice",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#2c5c80",
+   "#bfe6ff",
+   "#e8f8ff",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "ice_area",
+   "impact": "ice_impact",
+   "status": "ice_status",
+   "strike": "ice_strike",
+   "ward": "ice_ward"
+  },
+  "stages": 6,
+  "status": "frost",
+  "statusEl": "ice",
+  "ult": null
+ },
+ "abil_slipstream": {
+  "arch": "mantle",
+  "buff": {
+   "body": [
+    "wind_buff_body",
+    2.6,
+    "c",
+    1.0,
+    false
+   ],
+   "ground": [
+    "wind_buff_ground",
+    3.2
+   ],
+   "once": false,
+   "oval": 1
+  },
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "順風",
+  "hits": null,
+  "kind": "buff",
+  "ladder": [
+   "#c8f5ea",
+   "#8fe3d2",
+   "#ffffff",
+   "#e8fffa",
+   "#f0f0ff"
+  ],
+  "motif": "streaks",
+  "move": null,
+  "pal": "wind",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#1d5a50",
+   "#8fe3d2",
+   "#d8fff6",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "wind_area",
+   "impact": "wind_impact",
+   "status": null,
+   "strike": "wind_strike",
+   "ward": "wind_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "abil_spirit_sense": {
+  "arch": "mantle",
+  "buff": {
+   "ground": [
+    "qi_sense",
+    6.5
+   ],
+   "once": true,
+   "oval": 1.5
+  },
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "神識",
+  "hits": null,
+  "kind": "buff",
+  "ladder": [
+   "#cfe8ff",
+   "#9fd0ff",
+   "#e8f4ff",
+   "#f2d27a"
+  ],
+  "motif": "eye",
+  "move": null,
+  "pal": "none",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#24405a",
+   "#a8d8ff",
+   "#e2f3ff",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": null,
+   "impact": "qi_bolt_impact",
+   "status": null,
+   "strike": "qi_bolt",
+   "ward": "qi_shield"
+  },
+  "stages": 4,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "abil_spring_renewal": {
+  "arch": "mantle",
+  "buff": {
+   "body": [
+    "wood_buff_body",
+    2.6,
+    "b",
+    0,
+    false
+   ],
+   "once": false
+  },
+  "chain": null,
+  "dist": null,
+  "extra": "drop",
+  "han": "回春",
+  "hits": null,
+  "kind": "buff",
+  "ladder": [
+   "#a6e08a",
+   "#3fae4f",
+   "#2f8c6a",
+   "#f0b8d0",
+   "#d8e86a"
+  ],
+  "motif": "sprout",
+  "move": null,
+  "pal": "wood",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#1f5a2a",
+   "#86d97f",
+   "#d4f7b0",
+   "#f7fff0"
+  ],
+  "range": null,
+  "rows": {
+   "area": "wood_area",
+   "impact": "wood_impact",
+   "status": null,
+   "strike": "wood_strike",
+   "ward": "wood_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "abil_still_heart": {
+  "arch": "mantle",
+  "buff": {
+   "body": [
+    "water_buff_body",
+    2.4,
+    "c",
+    1.2,
+    false
+   ],
+   "ground": [
+    "water_buff_ground",
+    3.2
+   ],
+   "once": false,
+   "oval": 1.25
+  },
+  "chain": null,
+  "dist": null,
+  "extra": "ripple",
+  "han": "靜心",
+  "hits": null,
+  "kind": "buff",
+  "ladder": [
+   "#8ccaff",
+   "#2f7fd8",
+   "#145a8c",
+   "#0b1c3a",
+   "#c8e0ff"
+  ],
+  "motif": "heart",
+  "move": null,
+  "pal": "water",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#123c78",
+   "#6cb8ff",
+   "#bfe3ff",
+   "#f2fbff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "water_area",
+   "impact": "water_impact",
+   "status": null,
+   "strike": "water_strike",
+   "ward": "water_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "abil_stone_bulwark": {
+  "arch": "shell",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "石壁",
+  "hits": null,
+  "kind": "ward",
+  "ladder": [
+   "#c89a5a",
+   "#9a6a3a",
+   "#e0b45a",
+   "#6ab48a",
+   "#f2d27a"
+  ],
+  "motif": "wall",
+  "move": null,
+  "pal": "earth",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#5a3a18",
+   "#d4a464",
+   "#f0d49a",
+   "#fff4dc"
+  ],
+  "range": null,
+  "rows": {
+   "area": "earth_area",
+   "impact": "earth_impact",
+   "status": null,
+   "strike": "earth_strike",
+   "ward": "earth_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "abil_storm_drum": {
+  "arch": "ring",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "rings",
+  "han": "雷鼓",
+  "hits": null,
+  "kind": "area",
+  "ladder": [
+   "#cfd8ff",
+   "#a493ff",
+   "#7a3cff",
+   "#3a1078",
+   "#f2d27a"
+  ],
+  "motif": "drum",
+  "move": null,
+  "pal": "lightning",
+  "pierce": false,
+  "radius": 5,
+  "ramp": [
+   "#2c1a6e",
+   "#a493ff",
+   "#dcd4ff",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "lightning_area",
+   "impact": "lightning_impact",
+   "status": "lightning_status",
+   "strike": "lightning_strike",
+   "ward": "lightning_ward"
+  },
+  "stages": 8,
+  "status": "paralyse",
+  "statusEl": "lightning",
+  "ult": null
+ },
+ "abil_sun_palm": {
+  "arch": "imprint",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "sun",
+  "han": "日掌",
+  "hits": null,
+  "kind": "strike",
+  "ladder": [
+   "#c8321e",
+   "#ff7a2c",
+   "#ffc23a",
+   "#fff4d0",
+   "#6cb8ff",
+   "#b06bff"
+  ],
+  "motif": "palm",
+  "move": null,
+  "pal": "fire",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#7a1a0c",
+   "#ff7a55",
+   "#ffc56b",
+   "#fff6dc"
+  ],
+  "range": null,
+  "rows": {
+   "area": "fire_area",
+   "impact": "fire_impact",
+   "status": "fire_status",
+   "strike": "fire_strike",
+   "ward": "fire_ward"
+  },
+  "stages": 6,
+  "status": "burn",
+  "statusEl": "fire",
+  "ult": null
+ },
+ "abil_supreme_ultimate": {
+  "arch": "descent",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "taiji",
+  "han": "太極拳",
+  "hits": null,
+  "kind": "ultimate",
+  "ladder": [
+   "#8a8794",
+   "#15131a",
+   "#f4f1ea",
+   "#f2c76b"
+  ],
+  "motif": "fist",
+  "move": null,
+  "pal": "taiji",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#15131a",
+   "#8a8794",
+   "#f4f1ea",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "taiji_area",
+   "impact": "taiji_impact",
+   "status": null,
+   "strike": "taiji_strike",
+   "ward": "taiji_ward"
+  },
+  "stages": 11,
+  "status": null,
+  "statusEl": null,
+  "ult": {
+   "decal": "decal_ult_supreme_ultimate_fist",
+   "fall": "ult_supreme_ultimate_fist_fall",
+   "gather": "ult_supreme_ultimate_fist_gather",
+   "grounded": false,
+   "impact": "ult_supreme_ultimate_fist_impact",
+   "key": "supreme_ultimate_fist"
+  }
+ },
+ "abil_sword_qi_arc": {
+  "arch": "crescent",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "blade",
+  "han": "劍氣",
+  "hits": null,
+  "kind": "strike",
+  "ladder": [
+   "#9aa0a8",
+   "#dfe4ea",
+   "#e8d7a0",
+   "#ffd75a",
+   "#ffffff"
+  ],
+  "motif": "crescent",
+  "move": null,
+  "pal": "metal",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#6b5a2c",
+   "#e8d7a0",
+   "#fff1c8",
+   "#ffffff"
+  ],
+  "range": 16,
+  "rows": {
+   "area": "metal_area",
+   "impact": "metal_impact",
+   "status": "metal_status",
+   "strike": "metal_strike",
+   "ward": "metal_ward"
+  },
+  "stages": 6,
+  "status": "sunder",
+  "statusEl": "metal",
+  "ult": null
+ },
+ "abil_taiji_palm": {
+  "arch": "imprint",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "taiji",
+  "han": "太極掌",
+  "hits": null,
+  "kind": "strike",
+  "ladder": [
+   "#8a8794",
+   "#15131a",
+   "#f4f1ea",
+   "#f2c76b"
+  ],
+  "motif": "palm",
+  "move": null,
+  "pal": "taiji",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#15131a",
+   "#8a8794",
+   "#f4f1ea",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "taiji_area",
+   "impact": "taiji_impact",
+   "status": null,
+   "strike": "taiji_strike",
+   "ward": "taiji_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "abil_thorn_bind": {
+  "arch": "lash",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "棘縛",
+  "hits": null,
+  "kind": "strike",
+  "ladder": [
+   "#a6e08a",
+   "#3fae4f",
+   "#2f8c6a",
+   "#f0b8d0",
+   "#d8e86a"
+  ],
+  "motif": "thorns",
+  "move": null,
+  "pal": "wood",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#1f5a2a",
+   "#86d97f",
+   "#d4f7b0",
+   "#f7fff0"
+  ],
+  "range": null,
+  "rows": {
+   "area": "wood_area",
+   "impact": "wood_impact",
+   "status": "wood_status",
+   "strike": "wood_strike",
+   "ward": "wood_ward"
+  },
+  "stages": 6,
+  "status": "entangle",
+  "statusEl": "wood",
+  "ult": null
+ },
+ "abil_thousand_blades": {
+  "arch": "rain",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "ring",
+  "han": "千刃",
+  "hits": null,
+  "kind": "area",
+  "ladder": [
+   "#9aa0a8",
+   "#dfe4ea",
+   "#e8d7a0",
+   "#ffd75a",
+   "#ffffff"
+  ],
+  "motif": "blades",
+  "move": null,
+  "pal": "metal",
+  "pierce": false,
+  "radius": 4,
+  "ramp": [
+   "#6b5a2c",
+   "#e8d7a0",
+   "#fff1c8",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "metal_area",
+   "impact": "metal_impact",
+   "status": "metal_status",
+   "strike": "metal_strike",
+   "ward": "metal_ward"
+  },
+  "stages": 8,
+  "status": "sunder",
+  "statusEl": "metal",
+  "ult": null
+ },
+ "abil_thunder_armour": {
+  "arch": "shell",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "bolt",
+  "han": "雷甲",
+  "hits": null,
+  "kind": "ward",
+  "ladder": [
+   "#cfd8ff",
+   "#a493ff",
+   "#7a3cff",
+   "#3a1078",
+   "#f2d27a"
+  ],
+  "motif": "armour",
+  "move": null,
+  "pal": "lightning",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#2c1a6e",
+   "#a493ff",
+   "#dcd4ff",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "lightning_area",
+   "impact": "lightning_impact",
+   "status": "lightning_status",
+   "strike": "lightning_strike",
+   "ward": "lightning_ward"
+  },
+  "stages": 6,
+  "status": "paralyse",
+  "statusEl": "lightning",
+  "ult": null
+ },
+ "abil_thunder_heart": {
+  "arch": "mantle",
+  "buff": {
+   "body": [
+    "lightning_buff_body",
+    2.4,
+    "c",
+    1.2,
+    false
+   ],
+   "ground": [
+    "lightning_buff_ground",
+    3.2
+   ],
+   "once": false,
+   "oval": 1
+  },
+  "chain": null,
+  "dist": null,
+  "extra": "bolt",
+  "han": "雷心",
+  "hits": null,
+  "kind": "buff",
+  "ladder": [
+   "#cfd8ff",
+   "#a493ff",
+   "#7a3cff",
+   "#3a1078",
+   "#f2d27a"
+  ],
+  "motif": "heart",
+  "move": null,
+  "pal": "lightning",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#2c1a6e",
+   "#a493ff",
+   "#dcd4ff",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "lightning_area",
+   "impact": "lightning_impact",
+   "status": null,
+   "strike": "lightning_strike",
+   "ward": "lightning_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "abil_thunder_spear": {
+  "arch": "bolt",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "bolt",
+  "han": "雷槍",
+  "hits": null,
+  "kind": "strike",
+  "ladder": [
+   "#cfd8ff",
+   "#a493ff",
+   "#7a3cff",
+   "#3a1078",
+   "#f2d27a"
+  ],
+  "motif": "spear",
+  "move": null,
+  "pal": "lightning",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#2c1a6e",
+   "#a493ff",
+   "#dcd4ff",
+   "#ffffff"
+  ],
+  "range": 16,
+  "rows": {
+   "area": "lightning_area",
+   "impact": "lightning_impact",
+   "status": "lightning_status",
+   "strike": "lightning_strike",
+   "ward": "lightning_ward"
+  },
+  "stages": 6,
+  "status": "paralyse",
+  "statusEl": "lightning",
+  "ult": null
+ },
+ "abil_tidal_palm": {
+  "arch": "imprint",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "wave",
+  "han": "潮掌",
+  "hits": null,
+  "kind": "strike",
+  "ladder": [
+   "#8ccaff",
+   "#2f7fd8",
+   "#145a8c",
+   "#0b1c3a",
+   "#c8e0ff"
+  ],
+  "motif": "palm",
+  "move": null,
+  "pal": "water",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#123c78",
+   "#6cb8ff",
+   "#bfe3ff",
+   "#f2fbff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "water_area",
+   "impact": "water_impact",
+   "status": "water_status",
+   "strike": "water_strike",
+   "ward": "water_ward"
+  },
+  "stages": 6,
+  "status": "chill",
+  "statusEl": "water",
+  "ult": null
+ },
+ "abil_tiger_roar": {
+  "arch": "ring",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "rings",
+  "han": "虎嘯",
+  "hits": null,
+  "kind": "area",
+  "ladder": [
+   "#8c2a24",
+   "#d8483c",
+   "#f27a3c",
+   "#f2c76b",
+   "#fff0c8"
+  ],
+  "motif": "tiger",
+  "move": null,
+  "pal": "martial",
+  "pierce": false,
+  "radius": 5,
+  "ramp": [
+   "#5a0f12",
+   "#d8483c",
+   "#f2b36b",
+   "#fff0c8"
+  ],
+  "range": null,
+  "rows": {
+   "area": "martial_area",
+   "impact": "martial_impact",
+   "status": "earth_status",
+   "strike": "martial_strike",
+   "ward": "martial_ward"
+  },
+  "stages": 8,
+  "status": "stagger",
+  "statusEl": "earth",
+  "ult": null
+ },
+ "abil_two_forms": {
+  "arch": "mantle",
+  "buff": {
+   "body": [
+    "taiji_buff_rise",
+    3.0,
+    "b",
+    0.9,
+    false
+   ],
+   "once": false,
+   "then": [
+    "taiji_buff_circle",
+    1.8,
+    "c",
+    2.6,
+    false
+   ]
+  },
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "兩儀",
+  "hits": null,
+  "kind": "buff",
+  "ladder": [
+   "#8a8794",
+   "#15131a",
+   "#f4f1ea",
+   "#f2c76b"
+  ],
+  "motif": "halves",
+  "move": null,
+  "pal": "taiji",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#15131a",
+   "#8a8794",
+   "#f4f1ea",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "taiji_area",
+   "impact": "taiji_impact",
+   "status": null,
+   "strike": "taiji_strike",
+   "ward": "taiji_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "abil_verdant_burst": {
+  "arch": "ring",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "青爆",
+  "hits": null,
+  "kind": "area",
+  "ladder": [
+   "#a6e08a",
+   "#3fae4f",
+   "#2f8c6a",
+   "#f0b8d0",
+   "#d8e86a"
+  ],
+  "motif": "sprouts",
+  "move": null,
+  "pal": "wood",
+  "pierce": false,
+  "radius": 4,
+  "ramp": [
+   "#1f5a2a",
+   "#86d97f",
+   "#d4f7b0",
+   "#f7fff0"
+  ],
+  "range": null,
+  "rows": {
+   "area": "wood_area",
+   "impact": "wood_impact",
+   "status": "wood_status",
+   "strike": "wood_strike",
+   "ward": "wood_ward"
+  },
+  "stages": 8,
+  "status": "entangle",
+  "statusEl": "wood",
+  "ult": null
+ },
+ "abil_vine_lash": {
+  "arch": "lash",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "arrow",
+  "han": "藤鞭",
+  "hits": null,
+  "kind": "strike",
+  "ladder": [
+   "#a6e08a",
+   "#3fae4f",
+   "#2f8c6a",
+   "#f0b8d0",
+   "#d8e86a"
+  ],
+  "motif": "vine",
+  "move": null,
+  "pal": "wood",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#1f5a2a",
+   "#86d97f",
+   "#d4f7b0",
+   "#f7fff0"
+  ],
+  "range": 12,
+  "rows": {
+   "area": "wood_area",
+   "impact": "wood_impact",
+   "status": "wood_status",
+   "strike": "wood_strike",
+   "ward": "wood_ward"
+  },
+  "stages": 6,
+  "status": "entangle",
+  "statusEl": "wood",
+  "ult": null
+ },
+ "abil_water_mirror": {
+  "arch": "shell",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "水鏡",
+  "hits": null,
+  "kind": "ward",
+  "ladder": [
+   "#8ccaff",
+   "#2f7fd8",
+   "#145a8c",
+   "#0b1c3a",
+   "#c8e0ff"
+  ],
+  "motif": "mirror",
+  "move": null,
+  "pal": "water",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#123c78",
+   "#6cb8ff",
+   "#bfe3ff",
+   "#f2fbff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "water_area",
+   "impact": "water_impact",
+   "status": null,
+   "strike": "water_strike",
+   "ward": "water_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "abil_whirlpool": {
+  "arch": "vortex",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "漩渦",
+  "hits": null,
+  "kind": "area",
+  "ladder": [
+   "#8ccaff",
+   "#2f7fd8",
+   "#145a8c",
+   "#0b1c3a",
+   "#c8e0ff"
+  ],
+  "motif": "spiral",
+  "move": null,
+  "pal": "water",
+  "pierce": false,
+  "radius": 5,
+  "ramp": [
+   "#123c78",
+   "#6cb8ff",
+   "#bfe3ff",
+   "#f2fbff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "water_area",
+   "impact": "water_impact",
+   "status": "water_status",
+   "strike": "water_strike",
+   "ward": "water_ward"
+  },
+  "stages": 8,
+  "status": "chill",
+  "statusEl": "water",
+  "ult": null
+ },
+ "abil_wind_lance": {
+  "arch": "bolt",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "spiral",
+  "han": "風槍",
+  "hits": null,
+  "kind": "strike",
+  "ladder": [
+   "#c8f5ea",
+   "#8fe3d2",
+   "#ffffff",
+   "#e8fffa",
+   "#f0f0ff"
+  ],
+  "motif": "lance",
+  "move": null,
+  "pal": "wind",
+  "pierce": true,
+  "radius": null,
+  "ramp": [
+   "#1d5a50",
+   "#8fe3d2",
+   "#d8fff6",
+   "#ffffff"
+  ],
+  "range": 16,
+  "rows": {
+   "area": "wind_area",
+   "impact": "wind_impact",
+   "status": "wind_status",
+   "strike": "wind_strike",
+   "ward": "wind_ward"
+  },
+  "stages": 6,
+  "status": "gale",
+  "statusEl": "wind",
+  "ult": null
+ },
+ "abil_wind_veil": {
+  "arch": "shell",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "風幕",
+  "hits": null,
+  "kind": "ward",
+  "ladder": [
+   "#c8f5ea",
+   "#8fe3d2",
+   "#ffffff",
+   "#e8fffa",
+   "#f0f0ff"
+  ],
+  "motif": "veil",
+  "move": null,
+  "pal": "wind",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#1d5a50",
+   "#8fe3d2",
+   "#d8fff6",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "wind_area",
+   "impact": "wind_impact",
+   "status": null,
+   "strike": "wind_strike",
+   "ward": "wind_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "abil_world_tree": {
+  "arch": "descent",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "世界樹",
+  "hits": null,
+  "kind": "ultimate",
+  "ladder": [
+   "#a6e08a",
+   "#3fae4f",
+   "#2f8c6a",
+   "#f0b8d0",
+   "#d8e86a"
+  ],
+  "motif": "tree",
+  "move": null,
+  "pal": "wood",
+  "pierce": false,
+  "radius": 6,
+  "ramp": [
+   "#1f5a2a",
+   "#86d97f",
+   "#d4f7b0",
+   "#f7fff0"
+  ],
+  "range": null,
+  "rows": {
+   "area": "wood_area",
+   "impact": "wood_impact",
+   "status": "wood_status",
+   "strike": "wood_strike",
+   "ward": "wood_ward"
+  },
+  "stages": 11,
+  "status": "entangle",
+  "statusEl": "wood",
+  "ult": {
+   "decal": "decal_ult_world_tree",
+   "fall": "ult_world_tree_fall",
+   "gather": "ult_world_tree_gather",
+   "grounded": false,
+   "impact": "ult_world_tree_impact",
+   "key": "world_tree"
+  }
+ },
+ "abil_yin_yang_turn": {
+  "arch": "shell",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "陰陽轉",
+  "hits": null,
+  "kind": "ward",
+  "ladder": [
+   "#8a8794",
+   "#15131a",
+   "#f4f1ea",
+   "#f2c76b"
+  ],
+  "motif": "taiji",
+  "move": null,
+  "pal": "taiji",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#15131a",
+   "#8a8794",
+   "#f4f1ea",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "taiji_area",
+   "impact": "taiji_impact",
+   "status": null,
+   "strike": "taiji_strike",
+   "ward": "taiji_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "art": {
+  "arch": "art",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "術",
+  "hits": null,
+  "kind": "strike",
+  "ladder": [
+   "#cfe8ff",
+   "#9fd0ff",
+   "#e8f4ff",
+   "#f2d27a"
+  ],
+  "motif": "element",
+  "move": null,
+  "pal": "root",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#24405a",
+   "#a8d8ff",
+   "#e2f3ff",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": null,
+   "impact": null,
+   "status": null,
+   "strike": null,
+   "ward": null
+  },
+  "stages": 6,
+  "status": "art",
+  "statusEl": null,
+  "ult": null
+ },
+ "bell": {
+  "arch": "shell",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "鐘",
+  "hits": null,
+  "kind": "ward",
+  "ladder": [
+   "#9aa0a8",
+   "#dfe4ea",
+   "#e8d7a0",
+   "#ffd75a",
+   "#ffffff"
+  ],
+  "motif": "bell",
+  "move": null,
+  "pal": "metal",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#6b5a2c",
+   "#e8d7a0",
+   "#fff1c8",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "metal_area",
+   "impact": "metal_impact",
+   "status": null,
+   "strike": "metal_strike",
+   "ward": "metal_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "palm": {
+  "arch": "imprint",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "掌",
+  "hits": null,
+  "kind": "strike",
+  "ladder": [
+   "#cfe8ff",
+   "#9fd0ff",
+   "#e8f4ff",
+   "#f2d27a"
+  ],
+  "motif": "palm",
+  "move": null,
+  "pal": "none",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#24405a",
+   "#a8d8ff",
+   "#e2f3ff",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": null,
+   "impact": "qi_bolt_impact",
+   "status": null,
+   "strike": "qi_palm",
+   "ward": "qi_shield"
+  },
+  "stages": 4,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "sig_bagua": {
+  "arch": "shell",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "八卦陣",
+  "hits": null,
+  "kind": "ward",
+  "ladder": [
+   "#8a8794",
+   "#15131a",
+   "#f4f1ea",
+   "#f2c76b"
+  ],
+  "motif": "bagua",
+  "move": null,
+  "pal": "taiji",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#15131a",
+   "#8a8794",
+   "#f4f1ea",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "taiji_area",
+   "impact": "taiji_impact",
+   "status": null,
+   "strike": "taiji_strike",
+   "ward": "taiji_ward"
+  },
+  "stages": 11,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "sig_bloodmoon": {
+  "arch": "ring",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "血月收",
+  "hits": null,
+  "kind": "area",
+  "ladder": [
+   "#8ccaff",
+   "#2f7fd8",
+   "#145a8c",
+   "#0b1c3a",
+   "#c8e0ff"
+  ],
+  "motif": "bloodmoon",
+  "move": null,
+  "pal": "water",
+  "pierce": false,
+  "radius": 5,
+  "ramp": [
+   "#123c78",
+   "#6cb8ff",
+   "#bfe3ff",
+   "#f2fbff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "water_area",
+   "impact": "water_impact",
+   "status": "water_status",
+   "strike": "water_strike",
+   "ward": "water_ward"
+  },
+  "stages": 11,
+  "status": "chill",
+  "statusEl": "water",
+  "ult": null
+ },
+ "sig_cauldron": {
+  "arch": "descent",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "鼎鎮",
+  "hits": null,
+  "kind": "ultimate",
+  "ladder": [
+   "#c8321e",
+   "#ff7a2c",
+   "#ffc23a",
+   "#fff4d0",
+   "#6cb8ff",
+   "#b06bff"
+  ],
+  "motif": "cauldron",
+  "move": null,
+  "pal": "fire",
+  "pierce": false,
+  "radius": 6,
+  "ramp": [
+   "#7a1a0c",
+   "#ff7a55",
+   "#ffc56b",
+   "#fff6dc"
+  ],
+  "range": null,
+  "rows": {
+   "area": "fire_area",
+   "impact": "fire_impact",
+   "status": "fire_status",
+   "strike": "fire_strike",
+   "ward": "fire_ward"
+  },
+  "stages": 11,
+  "status": "burn",
+  "statusEl": "fire",
+  "ult": {
+   "decal": "decal_ult_cauldron_suppression",
+   "fall": "ult_cauldron_suppression_fall",
+   "gather": "ult_cauldron_suppression_gather",
+   "grounded": false,
+   "impact": "ult_cauldron_suppression_impact",
+   "key": "cauldron_suppression"
+  }
+ },
+ "sig_dragon": {
+  "arch": "ring",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "rings",
+  "han": "龍象踏",
+  "hits": null,
+  "kind": "area",
+  "ladder": [
+   "#8ccaff",
+   "#2f7fd8",
+   "#145a8c",
+   "#0b1c3a",
+   "#c8e0ff"
+  ],
+  "motif": "stomp",
+  "move": null,
+  "pal": "water",
+  "pierce": false,
+  "radius": 5,
+  "ramp": [
+   "#123c78",
+   "#6cb8ff",
+   "#bfe3ff",
+   "#f2fbff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "water_area",
+   "impact": "water_impact",
+   "status": "earth_status",
+   "strike": "water_strike",
+   "ward": "water_ward"
+  },
+  "stages": 11,
+  "status": "stagger",
+  "statusEl": "earth",
+  "ult": null
+ },
+ "sig_evergreen": {
+  "arch": "ring",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "枯春",
+  "hits": null,
+  "kind": "area",
+  "ladder": [
+   "#a6e08a",
+   "#3fae4f",
+   "#2f8c6a",
+   "#f0b8d0",
+   "#d8e86a"
+  ],
+  "motif": "wither",
+  "move": null,
+  "pal": "wood",
+  "pierce": false,
+  "radius": 6,
+  "ramp": [
+   "#1f5a2a",
+   "#86d97f",
+   "#d4f7b0",
+   "#f7fff0"
+  ],
+  "range": null,
+  "rows": {
+   "area": "wood_area",
+   "impact": "wood_impact",
+   "status": "wood_status",
+   "strike": "wood_strike",
+   "ward": "wood_ward"
+  },
+  "stages": 11,
+  "status": "entangle",
+  "statusEl": "wood",
+  "ult": null
+ },
+ "sig_frost": {
+  "arch": "ring",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "snow",
+  "han": "冰獄",
+  "hits": null,
+  "kind": "area",
+  "ladder": [
+   "#d8f0ff",
+   "#ffffff",
+   "#a8e0ff",
+   "#e0d0ff",
+   "#f8ffff"
+  ],
+  "motif": "cage",
+  "move": null,
+  "pal": "ice",
+  "pierce": false,
+  "radius": 5,
+  "ramp": [
+   "#2c5c80",
+   "#bfe6ff",
+   "#e8f8ff",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "ice_area",
+   "impact": "ice_impact",
+   "status": "ice_status",
+   "strike": "ice_strike",
+   "ward": "ice_ward"
+  },
+  "stages": 11,
+  "status": "frost",
+  "statusEl": "ice",
+  "ult": null
+ },
+ "sig_furnace": {
+  "arch": "ring",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "丹焰爆",
+  "hits": null,
+  "kind": "area",
+  "ladder": [
+   "#c8321e",
+   "#ff7a2c",
+   "#ffc23a",
+   "#fff4d0",
+   "#6cb8ff",
+   "#b06bff"
+  ],
+  "motif": "cauldronflame",
+  "move": null,
+  "pal": "fire",
+  "pierce": false,
+  "radius": 5,
+  "ramp": [
+   "#7a1a0c",
+   "#ff7a55",
+   "#ffc56b",
+   "#fff6dc"
+  ],
+  "range": null,
+  "rows": {
+   "area": "fire_area",
+   "impact": "fire_impact",
+   "status": "fire_status",
+   "strike": "fire_strike",
+   "ward": "fire_ward"
+  },
+  "stages": 11,
+  "status": "burn",
+  "statusEl": "fire",
+  "ult": null
+ },
+ "sig_ironmountain": {
+  "arch": "imprint",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "mountain",
+  "han": "崩山拳",
+  "hits": null,
+  "kind": "strike",
+  "ladder": [
+   "#c89a5a",
+   "#9a6a3a",
+   "#e0b45a",
+   "#6ab48a",
+   "#f2d27a"
+  ],
+  "motif": "fist",
+  "move": null,
+  "pal": "earth",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#5a3a18",
+   "#d4a464",
+   "#f0d49a",
+   "#fff4dc"
+  ],
+  "range": null,
+  "rows": {
+   "area": "earth_area",
+   "impact": "earth_impact",
+   "status": "earth_status",
+   "strike": "earth_strike",
+   "ward": "earth_ward"
+  },
+  "stages": 11,
+  "status": "stagger",
+  "statusEl": "earth",
+  "ult": null
+ },
+ "sig_phoenix": {
+  "arch": "descent",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "鳳凰升",
+  "hits": null,
+  "kind": "ultimate",
+  "ladder": [
+   "#c8321e",
+   "#ff7a2c",
+   "#ffc23a",
+   "#fff4d0",
+   "#6cb8ff",
+   "#b06bff"
+  ],
+  "motif": "phoenix",
+  "move": null,
+  "pal": "fire",
+  "pierce": false,
+  "radius": 6,
+  "ramp": [
+   "#7a1a0c",
+   "#ff7a55",
+   "#ffc56b",
+   "#fff6dc"
+  ],
+  "range": null,
+  "rows": {
+   "area": "fire_area",
+   "impact": "fire_impact",
+   "status": "fire_status",
+   "strike": "fire_strike",
+   "ward": "fire_ward"
+  },
+  "stages": 11,
+  "status": "burn",
+  "statusEl": "fire",
+  "ult": {
+   "decal": "decal_ult_phoenix_ascends",
+   "fall": "ult_phoenix_ascends_fall",
+   "gather": "ult_phoenix_ascends_gather",
+   "grounded": true,
+   "impact": "ult_phoenix_ascends_impact",
+   "key": "phoenix_ascends"
+  }
+ },
+ "sig_poison": {
+  "arch": "mist",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "drop",
+  "han": "百毒霧",
+  "hits": null,
+  "kind": "area",
+  "ladder": [
+   "#a6e08a",
+   "#3fae4f",
+   "#2f8c6a",
+   "#f0b8d0",
+   "#d8e86a"
+  ],
+  "motif": "mist",
+  "move": null,
+  "pal": "wood",
+  "pierce": false,
+  "radius": 5,
+  "ramp": [
+   "#1f5a2a",
+   "#86d97f",
+   "#d4f7b0",
+   "#f7fff0"
+  ],
+  "range": null,
+  "rows": {
+   "area": "wood_area",
+   "impact": "wood_impact",
+   "status": null,
+   "strike": "wood_strike",
+   "ward": "wood_ward"
+  },
+  "stages": 11,
+  "status": "poison",
+  "statusEl": null,
+  "ult": null
+ },
+ "sig_soul": {
+  "arch": "imprint",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "wisp",
+  "han": "攝魂鐘",
+  "hits": null,
+  "kind": "strike",
+  "ladder": [
+   "#9aa0a8",
+   "#dfe4ea",
+   "#e8d7a0",
+   "#ffd75a",
+   "#ffffff"
+  ],
+  "motif": "bell",
+  "move": null,
+  "pal": "metal",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#6b5a2c",
+   "#e8d7a0",
+   "#fff1c8",
+   "#ffffff"
+  ],
+  "range": 12,
+  "rows": {
+   "area": "metal_area",
+   "impact": "metal_impact",
+   "status": "metal_status",
+   "strike": "metal_strike",
+   "ward": "metal_ward"
+  },
+  "stages": 11,
+  "status": "sunder",
+  "statusEl": "metal",
+  "ult": null
+ },
+ "sig_starpalace": {
+  "arch": "descent",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "seal",
+  "han": "隕星印",
+  "hits": null,
+  "kind": "ultimate",
+  "ladder": [
+   "#9aa0a8",
+   "#dfe4ea",
+   "#e8d7a0",
+   "#ffd75a",
+   "#ffffff"
+  ],
+  "motif": "star",
+  "move": null,
+  "pal": "metal",
+  "pierce": false,
+  "radius": 5,
+  "ramp": [
+   "#6b5a2c",
+   "#e8d7a0",
+   "#fff1c8",
+   "#ffffff"
+  ],
+  "range": 16,
+  "rows": {
+   "area": "metal_area",
+   "impact": "metal_impact",
+   "status": "metal_status",
+   "strike": "metal_strike",
+   "ward": "metal_ward"
+  },
+  "stages": 11,
+  "status": "sunder",
+  "statusEl": "metal",
+  "ult": {
+   "decal": "decal_ult_falling_star_seal",
+   "fall": "ult_falling_star_seal_fall",
+   "gather": "ult_falling_star_seal_gather",
+   "grounded": false,
+   "impact": "ult_falling_star_seal_impact",
+   "key": "falling_star_seal"
+  }
+ },
+ "sig_sword": {
+  "arch": "descent",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "萬劍雨",
+  "hits": null,
+  "kind": "ultimate",
+  "ladder": [
+   "#9aa0a8",
+   "#dfe4ea",
+   "#e8d7a0",
+   "#ffd75a",
+   "#ffffff"
+  ],
+  "motif": "swords",
+  "move": null,
+  "pal": "metal",
+  "pierce": false,
+  "radius": 6,
+  "ramp": [
+   "#6b5a2c",
+   "#e8d7a0",
+   "#fff1c8",
+   "#ffffff"
+  ],
+  "range": 12,
+  "rows": {
+   "area": "metal_area",
+   "impact": "metal_impact",
+   "status": "metal_status",
+   "strike": "metal_strike",
+   "ward": "metal_ward"
+  },
+  "stages": 11,
+  "status": "sunder",
+  "statusEl": "metal",
+  "ult": {
+   "decal": "decal_ult_ten_thousand_swords",
+   "fall": "ult_ten_thousand_swords_fall",
+   "gather": "ult_ten_thousand_swords_gather",
+   "grounded": false,
+   "impact": "ult_ten_thousand_swords_impact",
+   "key": "ten_thousand_swords"
+  }
+ },
+ "sig_taijisword": {
+  "arch": "descent",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "taiji",
+  "han": "陰陽劍圈",
+  "hits": null,
+  "kind": "ultimate",
+  "ladder": [
+   "#8a8794",
+   "#15131a",
+   "#f4f1ea",
+   "#f2c76b"
+  ],
+  "motif": "swordpair",
+  "move": null,
+  "pal": "taiji",
+  "pierce": false,
+  "radius": 5,
+  "ramp": [
+   "#15131a",
+   "#8a8794",
+   "#f4f1ea",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "taiji_area",
+   "impact": "taiji_impact",
+   "status": null,
+   "strike": "taiji_strike",
+   "ward": "taiji_ward"
+  },
+  "stages": 11,
+  "status": null,
+  "statusEl": null,
+  "ult": {
+   "decal": "decal_ult_yin_yang_sword_circle",
+   "fall": "ult_yin_yang_sword_circle_fall",
+   "gather": "ult_yin_yang_sword_circle_gather",
+   "grounded": true,
+   "impact": "ult_yin_yang_sword_circle_impact",
+   "key": "yin_yang_sword_circle"
+  }
+ },
+ "sig_thunder": {
+  "arch": "descent",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "bolt",
+  "han": "天罰雷",
+  "hits": null,
+  "kind": "ultimate",
+  "ladder": [
+   "#cfd8ff",
+   "#a493ff",
+   "#7a3cff",
+   "#3a1078",
+   "#f2d27a"
+  ],
+  "motif": "eyeofheaven",
+  "move": null,
+  "pal": "lightning",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#2c1a6e",
+   "#a493ff",
+   "#dcd4ff",
+   "#ffffff"
+  ],
+  "range": 16,
+  "rows": {
+   "area": "lightning_area",
+   "impact": "lightning_impact",
+   "status": "lightning_status",
+   "strike": "lightning_strike",
+   "ward": "lightning_ward"
+  },
+  "stages": 11,
+  "status": "paralyse",
+  "statusEl": "lightning",
+  "ult": {
+   "decal": "decal_ult_judgement_bolt",
+   "fall": "ult_judgement_bolt_fall",
+   "gather": "ult_judgement_bolt_gather",
+   "grounded": false,
+   "impact": "ult_judgement_bolt_impact",
+   "key": "judgement_bolt"
+  }
+ },
+ "sig_vajra": {
+  "arch": "imprint",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "wheel",
+  "han": "降魔掌",
+  "hits": null,
+  "kind": "strike",
+  "ladder": [
+   "#c89a5a",
+   "#9a6a3a",
+   "#e0b45a",
+   "#6ab48a",
+   "#f2d27a"
+  ],
+  "motif": "palm",
+  "move": null,
+  "pal": "earth",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#5a3a18",
+   "#d4a464",
+   "#f0d49a",
+   "#fff4dc"
+  ],
+  "range": null,
+  "rows": {
+   "area": "earth_area",
+   "impact": "earth_impact",
+   "status": "earth_status",
+   "strike": "earth_strike",
+   "ward": "earth_ward"
+  },
+  "stages": 11,
+  "status": "stagger",
+  "statusEl": "earth",
+  "ult": null
+ },
+ "sig_verdant": {
+  "arch": "mantle",
+  "buff": {
+   "ground": [
+    "wood_buff_ground",
+    3.8
+   ],
+   "once": false,
+   "oval": 1
+  },
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "春生花",
+  "hits": null,
+  "kind": "buff",
+  "ladder": [
+   "#a6e08a",
+   "#3fae4f",
+   "#2f8c6a",
+   "#f0b8d0",
+   "#d8e86a"
+  ],
+  "motif": "blossom",
+  "move": null,
+  "pal": "wood",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#1f5a2a",
+   "#86d97f",
+   "#d4f7b0",
+   "#f7fff0"
+  ],
+  "range": null,
+  "rows": {
+   "area": "wood_area",
+   "impact": "wood_impact",
+   "status": null,
+   "strike": "wood_strike",
+   "ward": "wood_ward"
+  },
+  "stages": 11,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "sig_wind": {
+  "arch": "dash",
+  "buff": null,
+  "chain": null,
+  "dist": 14,
+  "extra": "streaks",
+  "han": "千里風",
+  "hits": null,
+  "kind": "movement",
+  "ladder": [
+   "#c8f5ea",
+   "#8fe3d2",
+   "#ffffff",
+   "#e8fffa",
+   "#f0f0ff"
+  ],
+  "motif": "cloud",
+  "move": {
+   "element": "wind",
+   "end": null,
+   "start": "wind_move_start",
+   "trail": "wind_move_trail",
+   "trailY": 0.9
+  },
+  "pal": "wind",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#1d5a50",
+   "#8fe3d2",
+   "#d8fff6",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "wind_area",
+   "impact": "wind_impact",
+   "status": "wind_status",
+   "strike": "wind_strike",
+   "ward": "wind_ward"
+  },
+  "stages": 11,
+  "status": "gale",
+  "statusEl": "wind",
+  "ult": null
+ },
+ "story_bagua": {
+  "arch": "shell",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "逆命",
+  "hits": null,
+  "inferred": true,
+  "kind": "ward",
+  "ladder": [
+   "#cfe8ff",
+   "#9fd0ff",
+   "#e8f4ff",
+   "#f2d27a"
+  ],
+  "motif": null,
+  "move": null,
+  "pal": "none",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#24405a",
+   "#a8d8ff",
+   "#e2f3ff",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": null,
+   "impact": "qi_bolt_impact",
+   "status": null,
+   "strike": "qi_bolt",
+   "ward": "qi_shield"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "story_bloodmoon": {
+  "arch": "mantle",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "血蝕",
+  "hits": null,
+  "inferred": true,
+  "kind": "buff",
+  "ladder": [
+   "#cfe8ff",
+   "#9fd0ff",
+   "#e8f4ff",
+   "#f2d27a"
+  ],
+  "motif": null,
+  "move": null,
+  "pal": "none",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#24405a",
+   "#a8d8ff",
+   "#e2f3ff",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": null,
+   "impact": "qi_bolt_impact",
+   "status": null,
+   "strike": "qi_bolt",
+   "ward": "qi_shield"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "story_cauldron": {
+  "arch": "mantle",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "採根丹法",
+  "hits": null,
+  "inferred": true,
+  "kind": "buff",
+  "ladder": [
+   "#c8321e",
+   "#ff7a2c",
+   "#ffc23a",
+   "#fff4d0",
+   "#6cb8ff",
+   "#b06bff"
+  ],
+  "motif": null,
+  "move": null,
+  "pal": "fire",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#7a1a0c",
+   "#ff7a55",
+   "#ffc56b",
+   "#fff6dc"
+  ],
+  "range": null,
+  "rows": {
+   "area": "fire_area",
+   "impact": "fire_impact",
+   "status": null,
+   "strike": "fire_strike",
+   "ward": "fire_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "story_dragon": {
+  "arch": "ring",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "龍怒",
+  "hits": null,
+  "inferred": true,
+  "kind": "area",
+  "ladder": [
+   "#8ccaff",
+   "#2f7fd8",
+   "#145a8c",
+   "#0b1c3a",
+   "#c8e0ff"
+  ],
+  "motif": null,
+  "move": null,
+  "pal": "water",
+  "pierce": false,
+  "radius": 5,
+  "ramp": [
+   "#123c78",
+   "#6cb8ff",
+   "#bfe3ff",
+   "#f2fbff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "water_area",
+   "impact": "water_impact",
+   "status": "earth_status",
+   "strike": "water_strike",
+   "ward": "water_ward"
+  },
+  "stages": 8,
+  "status": "stagger",
+  "statusEl": "earth",
+  "ult": null
+ },
+ "story_evergreen": {
+  "arch": "mantle",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "心木接",
+  "hits": null,
+  "inferred": true,
+  "kind": "buff",
+  "ladder": [
+   "#a6e08a",
+   "#3fae4f",
+   "#2f8c6a",
+   "#f0b8d0",
+   "#d8e86a"
+  ],
+  "motif": null,
+  "move": null,
+  "pal": "wood",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#1f5a2a",
+   "#86d97f",
+   "#d4f7b0",
+   "#f7fff0"
+  ],
+  "range": null,
+  "rows": {
+   "area": "wood_area",
+   "impact": "wood_impact",
+   "status": null,
+   "strike": "wood_strike",
+   "ward": "wood_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "story_frost": {
+  "arch": "bolt",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "絕零心",
+  "hits": null,
+  "inferred": true,
+  "kind": "strike",
+  "ladder": [
+   "#d8f0ff",
+   "#ffffff",
+   "#a8e0ff",
+   "#e0d0ff",
+   "#f8ffff"
+  ],
+  "motif": null,
+  "move": null,
+  "pal": "ice",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#2c5c80",
+   "#bfe6ff",
+   "#e8f8ff",
+   "#ffffff"
+  ],
+  "range": 12,
+  "rows": {
+   "area": "ice_area",
+   "impact": "ice_impact",
+   "status": "ice_status",
+   "strike": "ice_strike",
+   "ward": "ice_ward"
+  },
+  "stages": 6,
+  "status": "frost",
+  "statusEl": "ice",
+  "ult": null
+ },
+ "story_furnace": {
+  "arch": "mantle",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "熔心",
+  "hits": null,
+  "inferred": true,
+  "kind": "buff",
+  "ladder": [
+   "#c8321e",
+   "#ff7a2c",
+   "#ffc23a",
+   "#fff4d0",
+   "#6cb8ff",
+   "#b06bff"
+  ],
+  "motif": null,
+  "move": null,
+  "pal": "fire",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#7a1a0c",
+   "#ff7a55",
+   "#ffc56b",
+   "#fff6dc"
+  ],
+  "range": null,
+  "rows": {
+   "area": "fire_area",
+   "impact": "fire_impact",
+   "status": null,
+   "strike": "fire_strike",
+   "ward": "fire_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "story_ironmountain": {
+  "arch": "mantle",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "吞山身",
+  "hits": null,
+  "inferred": true,
+  "kind": "buff",
+  "ladder": [
+   "#c89a5a",
+   "#9a6a3a",
+   "#e0b45a",
+   "#6ab48a",
+   "#f2d27a"
+  ],
+  "motif": null,
+  "move": null,
+  "pal": "earth",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#5a3a18",
+   "#d4a464",
+   "#f0d49a",
+   "#fff4dc"
+  ],
+  "range": null,
+  "rows": {
+   "area": "earth_area",
+   "impact": "earth_impact",
+   "status": null,
+   "strike": "earth_strike",
+   "ward": "earth_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "story_phoenix": {
+  "arch": "shell",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "涅槃重生",
+  "hits": null,
+  "inferred": true,
+  "kind": "ward",
+  "ladder": [
+   "#c8321e",
+   "#ff7a2c",
+   "#ffc23a",
+   "#fff4d0",
+   "#6cb8ff",
+   "#b06bff"
+  ],
+  "motif": null,
+  "move": null,
+  "pal": "fire",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#7a1a0c",
+   "#ff7a55",
+   "#ffc56b",
+   "#fff6dc"
+  ],
+  "range": null,
+  "rows": {
+   "area": "fire_area",
+   "impact": "fire_impact",
+   "status": null,
+   "strike": "fire_strike",
+   "ward": "fire_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "story_poison": {
+  "arch": "mantle",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "蠱王契",
+  "hits": null,
+  "inferred": true,
+  "kind": "buff",
+  "ladder": [
+   "#a6e08a",
+   "#3fae4f",
+   "#2f8c6a",
+   "#f0b8d0",
+   "#d8e86a"
+  ],
+  "motif": null,
+  "move": null,
+  "pal": "wood",
+  "pierce": false,
+  "radius": 5,
+  "ramp": [
+   "#1f5a2a",
+   "#86d97f",
+   "#d4f7b0",
+   "#f7fff0"
+  ],
+  "range": null,
+  "rows": {
+   "area": "wood_area",
+   "impact": "wood_impact",
+   "status": null,
+   "strike": "wood_strike",
+   "ward": "wood_ward"
+  },
+  "stages": 6,
+  "status": "poison",
+  "statusEl": null,
+  "ult": null
+ },
+ "story_soul": {
+  "arch": "bolt",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "噬魂",
+  "hits": null,
+  "inferred": true,
+  "kind": "strike",
+  "ladder": [
+   "#cfe8ff",
+   "#9fd0ff",
+   "#e8f4ff",
+   "#f2d27a"
+  ],
+  "motif": null,
+  "move": null,
+  "pal": "none",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#24405a",
+   "#a8d8ff",
+   "#e2f3ff",
+   "#ffffff"
+  ],
+  "range": 10,
+  "rows": {
+   "area": null,
+   "impact": "qi_bolt_impact",
+   "status": "metal_status",
+   "strike": "qi_bolt",
+   "ward": "qi_shield"
+  },
+  "stages": 6,
+  "status": "sunder",
+  "statusEl": "metal",
+  "ult": null
+ },
+ "story_starpalace": {
+  "arch": "mantle",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "噬星",
+  "hits": null,
+  "inferred": true,
+  "kind": "buff",
+  "ladder": [
+   "#cfe8ff",
+   "#9fd0ff",
+   "#e8f4ff",
+   "#f2d27a"
+  ],
+  "motif": null,
+  "move": null,
+  "pal": "none",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#24405a",
+   "#a8d8ff",
+   "#e2f3ff",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": null,
+   "impact": "qi_bolt_impact",
+   "status": null,
+   "strike": "qi_bolt",
+   "ward": "qi_shield"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "story_sword": {
+  "arch": "ring",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "萬劍歸宗",
+  "hits": null,
+  "inferred": true,
+  "kind": "area",
+  "ladder": [
+   "#9aa0a8",
+   "#dfe4ea",
+   "#e8d7a0",
+   "#ffd75a",
+   "#ffffff"
+  ],
+  "motif": null,
+  "move": null,
+  "pal": "metal",
+  "pierce": false,
+  "radius": 6,
+  "ramp": [
+   "#6b5a2c",
+   "#e8d7a0",
+   "#fff1c8",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "metal_area",
+   "impact": "metal_impact",
+   "status": "metal_status",
+   "strike": "metal_strike",
+   "ward": "metal_ward"
+  },
+  "stages": 8,
+  "status": "sunder",
+  "statusEl": "metal",
+  "ult": null
+ },
+ "story_taijisword": {
+  "arch": "bolt",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "無極",
+  "hits": null,
+  "inferred": true,
+  "kind": "strike",
+  "ladder": [
+   "#cfe8ff",
+   "#9fd0ff",
+   "#e8f4ff",
+   "#f2d27a"
+  ],
+  "motif": null,
+  "move": null,
+  "pal": "none",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#24405a",
+   "#a8d8ff",
+   "#e2f3ff",
+   "#ffffff"
+  ],
+  "range": 8,
+  "rows": {
+   "area": null,
+   "impact": "qi_bolt_impact",
+   "status": "metal_status",
+   "strike": "qi_bolt",
+   "ward": "qi_shield"
+  },
+  "stages": 6,
+  "status": "sunder",
+  "statusEl": "metal",
+  "ult": null
+ },
+ "story_thunder": {
+  "arch": "ring",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "解縛天劫",
+  "hits": null,
+  "inferred": true,
+  "kind": "area",
+  "ladder": [
+   "#cfd8ff",
+   "#a493ff",
+   "#7a3cff",
+   "#3a1078",
+   "#f2d27a"
+  ],
+  "motif": null,
+  "move": null,
+  "pal": "lightning",
+  "pierce": false,
+  "radius": 6,
+  "ramp": [
+   "#2c1a6e",
+   "#a493ff",
+   "#dcd4ff",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "lightning_area",
+   "impact": "lightning_impact",
+   "status": "lightning_status",
+   "strike": "lightning_strike",
+   "ward": "lightning_ward"
+  },
+  "stages": 8,
+  "status": "paralyse",
+  "statusEl": "lightning",
+  "ult": null
+ },
+ "story_tigercrane": {
+  "arch": "bolt",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "虎鶴合一",
+  "hits": null,
+  "inferred": true,
+  "kind": "strike",
+  "ladder": [
+   "#8c2a24",
+   "#d8483c",
+   "#f27a3c",
+   "#f2c76b",
+   "#fff0c8"
+  ],
+  "motif": null,
+  "move": null,
+  "pal": "martial",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#5a0f12",
+   "#d8483c",
+   "#f2b36b",
+   "#fff0c8"
+  ],
+  "range": null,
+  "rows": {
+   "area": "martial_area",
+   "impact": "martial_impact",
+   "status": "earth_status",
+   "strike": "martial_strike",
+   "ward": "martial_ward"
+  },
+  "stages": 6,
+  "status": "stagger",
+  "statusEl": "earth",
+  "ult": null
+ },
+ "story_vajra": {
+  "arch": "mantle",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "忿怒金剛身",
+  "hits": null,
+  "inferred": true,
+  "kind": "buff",
+  "ladder": [
+   "#c89a5a",
+   "#9a6a3a",
+   "#e0b45a",
+   "#6ab48a",
+   "#f2d27a"
+  ],
+  "motif": null,
+  "move": null,
+  "pal": "earth",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#5a3a18",
+   "#d4a464",
+   "#f0d49a",
+   "#fff4dc"
+  ],
+  "range": null,
+  "rows": {
+   "area": "earth_area",
+   "impact": "earth_impact",
+   "status": null,
+   "strike": "earth_strike",
+   "ward": "earth_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "story_verdant": {
+  "arch": "mantle",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "春擁",
+  "hits": null,
+  "inferred": true,
+  "kind": "buff",
+  "ladder": [
+   "#a6e08a",
+   "#3fae4f",
+   "#2f8c6a",
+   "#f0b8d0",
+   "#d8e86a"
+  ],
+  "motif": null,
+  "move": null,
+  "pal": "wood",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#1f5a2a",
+   "#86d97f",
+   "#d4f7b0",
+   "#f7fff0"
+  ],
+  "range": null,
+  "rows": {
+   "area": "wood_area",
+   "impact": "wood_impact",
+   "status": null,
+   "strike": "wood_strike",
+   "ward": "wood_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "story_wind": {
+  "arch": "mantle",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": null,
+  "han": "無根風",
+  "hits": null,
+  "inferred": true,
+  "kind": "buff",
+  "ladder": [
+   "#c8f5ea",
+   "#8fe3d2",
+   "#ffffff",
+   "#e8fffa",
+   "#f0f0ff"
+  ],
+  "motif": null,
+  "move": null,
+  "pal": "wind",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#1d5a50",
+   "#8fe3d2",
+   "#d8fff6",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "wind_area",
+   "impact": "wind_impact",
+   "status": null,
+   "strike": "wind_strike",
+   "ward": "wind_ward"
+  },
+  "stages": 6,
+  "status": null,
+  "statusEl": null,
+  "ult": null
+ },
+ "wrath": {
+  "arch": "descent",
+  "buff": null,
+  "chain": null,
+  "dist": null,
+  "extra": "cloud",
+  "han": "雷",
+  "hits": null,
+  "kind": "ultimate",
+  "ladder": [
+   "#cfd8ff",
+   "#a493ff",
+   "#7a3cff",
+   "#3a1078",
+   "#f2d27a"
+  ],
+  "motif": "bolt",
+  "move": null,
+  "pal": "lightning",
+  "pierce": false,
+  "radius": null,
+  "ramp": [
+   "#2c1a6e",
+   "#a493ff",
+   "#dcd4ff",
+   "#ffffff"
+  ],
+  "range": null,
+  "rows": {
+   "area": "lightning_area",
+   "impact": "lightning_impact",
+   "status": "lightning_status",
+   "strike": "lightning_strike",
+   "ward": "lightning_ward"
+  },
+  "stages": 11,
+  "status": "paralyse",
+  "statusEl": "lightning",
+  "ult": {
+   "decal": "decal_ult_thunder_wrath",
+   "fall": "ult_thunder_wrath_fall",
+   "gather": "ult_thunder_wrath_gather",
+   "grounded": false,
+   "impact": "ult_thunder_wrath_impact",
+   "key": "thunder_wrath"
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "ironmountain": {
+  "decal": "decal_iron_mountain",
+  "from": "earth",
+  "hanFrom": "土",
+  "hanTo": "金",
+  "n": 12,
+  "strip": "combo_iron_mountain",
+  "to": "metal"
+ },
+ "magma": {
+  "decal": "decal_magma_seal",
+  "from": "fire",
+  "hanFrom": "火",
+  "hanTo": "土",
+  "n": 12,
+  "strip": "combo_magma_seal",
+  "to": "earth"
+ },
+ "mercury": {
+  "decal": "decal_mercury_tide",
+  "from": "metal",
+  "hanFrom": "金",
+  "hanTo": "水",
+  "n": 12,
+  "strip": "combo_mercury_tide",
+  "to": "water"
+ },
+ "springrain": {
+  "decal": "decal_spring_rain",
+  "from": "water",
+  "hanFrom": "水",
+  "hanTo": "木",
+  "n": 12,
+  "strip": "combo_spring_rain",
+  "to": "wood"
+ },
+ "wildfire": {
+  "decal": "decal_wildfire",
+  "from": "wood",
+  "hanFrom": "木",
+  "hanTo": "火",
+  "n": 12,
+  "strip": "combo_wildfire",
+  "to": "fire"
+ }
+}

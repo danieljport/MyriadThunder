@@ -1,0 +1,122 @@
+{
+ "tex": "soul_second_drawn",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "body",
+   "from": [
+    -4,
+    -12,
+    -3.0
+   ],
+   "size": [
+    8,
+    12,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "veil_drape"
+  },
+  {
+   "part": "head",
+   "from": [
+    -5.5,
+    2,
+    -0.5
+   ],
+   "size": [
+    1,
+    3,
+    1
+   ],
+   "uv": [
+    18,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "tassel"
+  },
+  {
+   "part": "head",
+   "from": [
+    4.5,
+    2,
+    -0.5
+   ],
+   "size": [
+    1,
+    3,
+    1
+   ],
+   "uv": [
+    22,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "tassel"
+  },
+  {
+   "part": "body",
+   "from": [
+    -3.5,
+    -7,
+    2
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    26,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "bell"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1,
+    -8,
+    2
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    34,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "bell"
+  },
+  {
+   "part": "body",
+   "from": [
+    1.5,
+    -7,
+    2
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    42,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "bell"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "myriadthunder:ability_scroll",
+          "weight": 50,
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "myriadthunder:grade": 0,
+                "minecraft:rarity": "common"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "myriadthunder:ability_scroll",
+          "weight": 30,
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "myriadthunder:grade": 1,
+                "minecraft:rarity": "uncommon"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "myriadthunder:ability_scroll",
+          "weight": 14,
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "myriadthunder:grade": 2,
+                "minecraft:rarity": "rare"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "myriadthunder:ability_scroll",
+          "weight": 5,
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "myriadthunder:grade": 3,
+                "minecraft:rarity": "epic"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "myriadthunder:ability_scroll",
+          "weight": 1,
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "myriadthunder:grade": 4,
+                "minecraft:rarity": "epic"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "random_sequence": "myriadthunder:chests/jade_slip_den"
+}

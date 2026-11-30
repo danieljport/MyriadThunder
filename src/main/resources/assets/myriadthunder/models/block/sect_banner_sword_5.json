@@ -1,0 +1,41 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "tex": "myriadthunder:block/sect_banner_sword_5",
+    "particle": "myriadthunder:block/sect_banner_sword_5"
+  },
+  "elements": [
+    {
+      "from": [
+        0.0,
+        -16,
+        15.4
+      ],
+      "to": [
+        16.0,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#tex",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#tex",
+          "uv": [
+            16,
+            0,
+            0,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

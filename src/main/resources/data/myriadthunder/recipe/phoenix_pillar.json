@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "#minecraft:logs",
+  "result": {
+    "id": "myriadthunder:phoenix_pillar",
+    "count": 1
+  }
+}

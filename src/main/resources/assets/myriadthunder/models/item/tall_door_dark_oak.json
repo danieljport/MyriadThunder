@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "myriadthunder:item/tall_door_dark_oak"
+  }
+}

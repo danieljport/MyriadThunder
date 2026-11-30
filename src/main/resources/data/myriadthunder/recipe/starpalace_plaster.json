@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:smooth_sandstone",
+  "result": {
+    "id": "myriadthunder:starpalace_plaster",
+    "count": 1
+  }
+}

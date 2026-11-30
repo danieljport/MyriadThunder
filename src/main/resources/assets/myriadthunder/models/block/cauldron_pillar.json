@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "myriadthunder:block/cauldron_pillar_top",
+    "side": "myriadthunder:block/cauldron_pillar_side"
+  }
+}

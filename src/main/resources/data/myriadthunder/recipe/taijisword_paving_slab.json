@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "P": "myriadthunder:taijisword_paving"
+  },
+  "pattern": [
+    "PPP"
+  ],
+  "result": {
+    "id": "myriadthunder:taijisword_paving_slab",
+    "count": 6
+  }
+}

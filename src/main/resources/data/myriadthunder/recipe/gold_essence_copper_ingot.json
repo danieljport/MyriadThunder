@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:copper_ingot",
+    "minecraft:gold_ingot",
+    "myriadthunder:spirit_herb"
+  ],
+  "result": {
+    "id": "myriadthunder:gold_essence_copper_ingot",
+    "count": 1
+  }
+}

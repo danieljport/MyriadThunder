@@ -1,0 +1,488 @@
+{
+ "about": "Family looks (2.5.1.7): part masks over the player skin UV, one per entry of the trees look vocabulary (tools/v6/looks.py).",
+ "keys": [
+  "skin",
+  "hair",
+  "style",
+  "face",
+  "eyes",
+  "eye_colour",
+  "brows",
+  "mark",
+  "beard",
+  "build",
+  "height",
+  "cut",
+  "shade",
+  "trim",
+  "accessory",
+  "role_mark"
+ ],
+ "vocab": {
+  "skin": [
+   "porcelain",
+   "fair",
+   "ivory",
+   "wheat",
+   "tan",
+   "bronze"
+  ],
+  "hair": [
+   "black",
+   "blue-black",
+   "dark brown",
+   "chestnut",
+   "auburn",
+   "silver",
+   "grey",
+   "white",
+   "black streaked with grey",
+   "blue-black streaked with grey",
+   "dark brown streaked with grey",
+   "chestnut streaked with grey",
+   "auburn streaked with grey"
+  ],
+  "style": [
+   "high bun",
+   "twin buns",
+   "low knot",
+   "long and loose",
+   "half up with a ribbon",
+   "single braid",
+   "crown braid",
+   "coiled chignon",
+   "side plait",
+   "high ponytail",
+   "topknot",
+   "half up and long",
+   "low tail",
+   "cropped short",
+   "crown knot",
+   "braided tail",
+   "swept back and tied",
+   "twin tufts",
+   "short with a fringe",
+   "two braids",
+   "small bun",
+   "small topknot",
+   "shaved with a forelock"
+  ],
+  "face": [
+   "oval",
+   "round",
+   "square",
+   "long",
+   "heart-shaped"
+  ],
+  "eyes": [
+   "almond",
+   "round",
+   "narrow",
+   "hooded",
+   "upturned",
+   "deep-set"
+  ],
+  "eye_colour": [
+   "dark brown",
+   "black",
+   "amber",
+   "grey",
+   "hazel"
+  ],
+  "brows": [
+   "straight",
+   "arched",
+   "heavy",
+   "thin",
+   "slanting"
+  ],
+  "mark": [
+   "none",
+   "a mole by the lip",
+   "a mole under one eye",
+   "a scar through one brow",
+   "a scar on the cheek",
+   "freckles",
+   "a beauty mark on the cheek",
+   "a chipped front tooth",
+   "a burn scar on one hand"
+  ],
+  "beard": [
+   "clean-shaven",
+   "a thin moustache",
+   "a goatee",
+   "a short beard",
+   "a long beard",
+   "side whiskers"
+  ],
+  "build": [
+   "slender",
+   "lean",
+   "average",
+   "sturdy",
+   "broad",
+   "stout",
+   "small"
+  ],
+  "height": [
+   "very short",
+   "short",
+   "average",
+   "tall",
+   "very tall",
+   "child"
+  ],
+  "cut": [
+   "cross-collar wrap",
+   "straight collar",
+   "wide sleeves",
+   "fitted sleeves with bracers",
+   "half-sleeve jacket over a robe",
+   "layered robes",
+   "the inner uniform"
+  ],
+  "shade": [
+   "lighter",
+   "standard",
+   "darker"
+  ],
+  "trim": [
+   "plain hem",
+   "embroidered hem",
+   "cloud-pattern border",
+   "contrasting collar",
+   "double band at the cuffs"
+  ],
+  "accessory": [
+   "a jade hairpin",
+   "a silver hairpin",
+   "a wooden hairpin",
+   "a flower hairpin",
+   "a hair ribbon",
+   "jade earrings",
+   "a jade pendant",
+   "a beaded bracelet",
+   "a folding fan",
+   "a sash of a deeper colour",
+   "a headband",
+   "prayer beads",
+   "a leather belt pouch",
+   "a jade thumb ring",
+   "a pipe at the belt"
+  ],
+  "role_mark": [
+   "the inner uniform and a crown of office",
+   "the heir's knotted jade cord",
+   "a ring of keys at the belt",
+   "a badge of office at the breast",
+   "lacquered bracers and a short cape",
+   "a plain apron over the robe"
+  ]
+ },
+ "order": [
+  "face",
+  "eyes",
+  "brows",
+  "mark",
+  "style",
+  "beard",
+  "cut",
+  "build",
+  "trim",
+  "accessory",
+  "role_mark"
+ ],
+ "tint": {
+  "face": "skin",
+  "eyes": "eye",
+  "brows": "hair",
+  "mark": "skin",
+  "style": "hair",
+  "beard": "hair",
+  "cut": "robe",
+  "build": "robe",
+  "trim": "trim",
+  "accessory": "robe",
+  "role_mark": "robe"
+ },
+ "files": {
+  "face": [
+   "face_0",
+   "face_1",
+   "face_2",
+   "face_3",
+   "face_4"
+  ],
+  "eyes": [
+   "eyes_0",
+   "eyes_1",
+   "eyes_2",
+   "eyes_3",
+   "eyes_4",
+   "eyes_5"
+  ],
+  "brows": [
+   "brows_0",
+   "brows_1",
+   "brows_2",
+   "brows_3",
+   "brows_4"
+  ],
+  "mark": [
+   null,
+   "mark_1",
+   "mark_2",
+   "mark_3",
+   "mark_4",
+   "mark_5",
+   "mark_6",
+   "mark_7",
+   "mark_8"
+  ],
+  "style": [
+   "style_0",
+   "style_1",
+   "style_2",
+   "style_3",
+   "style_4",
+   "style_5",
+   "style_6",
+   "style_7",
+   "style_8",
+   "style_9",
+   "style_10",
+   "style_11",
+   "style_12",
+   "style_13",
+   "style_14",
+   "style_15",
+   "style_16",
+   "style_17",
+   "style_18",
+   "style_19",
+   "style_20",
+   "style_21",
+   "style_22"
+  ],
+  "beard": [
+   null,
+   "beard_1",
+   "beard_2",
+   "beard_3",
+   "beard_4",
+   "beard_5"
+  ],
+  "cut": [
+   "cut_0",
+   "cut_1",
+   "cut_2",
+   "cut_3",
+   "cut_4",
+   "cut_5",
+   null
+  ],
+  "build": [
+   "build_0",
+   "build_1",
+   null,
+   "build_3",
+   "build_4",
+   "build_5",
+   null
+  ],
+  "trim": [
+   null,
+   "trim_1",
+   "trim_2",
+   "trim_3",
+   "trim_4"
+  ],
+  "accessory": [
+   "accessory_0",
+   "accessory_1",
+   "accessory_2",
+   "accessory_3",
+   "accessory_4",
+   "accessory_5",
+   "accessory_6",
+   "accessory_7",
+   "accessory_8",
+   "accessory_9",
+   "accessory_10",
+   "accessory_11",
+   "accessory_12",
+   "accessory_13",
+   "accessory_14"
+  ],
+  "role_mark": [
+   "role_mark_0",
+   "role_mark_1",
+   "role_mark_2",
+   "role_mark_3",
+   "role_mark_4",
+   "role_mark_5"
+  ]
+ },
+ "slim": [
+  "mark_8",
+  "cut_0",
+  "cut_2",
+  "cut_3",
+  "cut_4",
+  "build_4",
+  "trim_4",
+  "accessory_7",
+  "role_mark_4"
+ ],
+ "skin": [
+  [
+   246,
+   224,
+   208
+  ],
+  [
+   238,
+   206,
+   178
+  ],
+  [
+   240,
+   216,
+   186
+  ],
+  [
+   224,
+   186,
+   142
+  ],
+  [
+   198,
+   150,
+   108
+  ],
+  [
+   164,
+   114,
+   76
+  ]
+ ],
+ "hair": [
+  [
+   26,
+   24,
+   28
+  ],
+  [
+   28,
+   32,
+   56
+  ],
+  [
+   60,
+   42,
+   32
+  ],
+  [
+   106,
+   64,
+   40
+  ],
+  [
+   124,
+   54,
+   36
+  ],
+  [
+   204,
+   208,
+   218
+  ],
+  [
+   148,
+   148,
+   154
+  ],
+  [
+   234,
+   234,
+   240
+  ],
+  [
+   26,
+   24,
+   28
+  ],
+  [
+   28,
+   32,
+   56
+  ],
+  [
+   60,
+   42,
+   32
+  ],
+  [
+   106,
+   64,
+   40
+  ],
+  [
+   124,
+   54,
+   36
+  ]
+ ],
+ "streak": [
+  164,
+  164,
+  170
+ ],
+ "streaked": [
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "eye_colour": [
+  [
+   62,
+   38,
+   26
+  ],
+  [
+   22,
+   20,
+   22
+  ],
+  [
+   178,
+   120,
+   40
+  ],
+  [
+   118,
+   124,
+   134
+  ],
+  [
+   118,
+   94,
+   50
+  ]
+ ],
+ "shade": [
+  1.05,
+  1.0,
+  0.95
+ ],
+ "height": [
+  0.96,
+  0.98,
+  1.0,
+  1.02,
+  1.04,
+  0.86
+ ]
+}

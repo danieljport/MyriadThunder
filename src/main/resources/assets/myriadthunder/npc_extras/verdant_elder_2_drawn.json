@@ -1,0 +1,65 @@
+{
+ "tex": "verdant_elder_2_drawn",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -2.0,
+    8,
+    -2.5
+   ],
+   "size": [
+    4,
+    3,
+    3
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "bun"
+  },
+  {
+   "part": "head",
+   "from": [
+    -3,
+    9,
+    -3
+   ],
+   "size": [
+    6,
+    2,
+    1
+   ],
+   "uv": [
+    14,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "bow"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    3,
+    -5.5
+   ],
+   "size": [
+    1,
+    6,
+    1
+   ],
+   "uv": [
+    28,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "ribbon"
+  }
+ ]
+}

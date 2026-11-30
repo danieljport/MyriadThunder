@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "myriadthunder:verdant_paving",
+  "result": {
+    "id": "myriadthunder:verdant_paving_slab",
+    "count": 2
+  }
+}

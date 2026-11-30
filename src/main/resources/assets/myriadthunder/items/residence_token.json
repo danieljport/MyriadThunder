@@ -1,0 +1,522 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "myriadthunder:residence_rank",
+    "cases": [
+      {
+        "when": 0,
+        "model": {
+          "type": "minecraft:range_dispatch",
+          "property": "minecraft:compass",
+          "target": "lodestone",
+          "entries": [
+            {
+              "threshold": 0.0,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_0_0"
+              }
+            },
+            {
+              "threshold": 0.03125,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_0_1"
+              }
+            },
+            {
+              "threshold": 0.09375,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_0_2"
+              }
+            },
+            {
+              "threshold": 0.15625,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_0_3"
+              }
+            },
+            {
+              "threshold": 0.21875,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_0_4"
+              }
+            },
+            {
+              "threshold": 0.28125,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_0_5"
+              }
+            },
+            {
+              "threshold": 0.34375,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_0_6"
+              }
+            },
+            {
+              "threshold": 0.40625,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_0_7"
+              }
+            },
+            {
+              "threshold": 0.46875,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_0_8"
+              }
+            },
+            {
+              "threshold": 0.53125,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_0_9"
+              }
+            },
+            {
+              "threshold": 0.59375,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_0_10"
+              }
+            },
+            {
+              "threshold": 0.65625,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_0_11"
+              }
+            },
+            {
+              "threshold": 0.71875,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_0_12"
+              }
+            },
+            {
+              "threshold": 0.78125,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_0_13"
+              }
+            },
+            {
+              "threshold": 0.84375,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_0_14"
+              }
+            },
+            {
+              "threshold": 0.90625,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_0_15"
+              }
+            },
+            {
+              "threshold": 0.96875,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_0_0"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "when": 1,
+        "model": {
+          "type": "minecraft:range_dispatch",
+          "property": "minecraft:compass",
+          "target": "lodestone",
+          "entries": [
+            {
+              "threshold": 0.0,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_1_0"
+              }
+            },
+            {
+              "threshold": 0.03125,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_1_1"
+              }
+            },
+            {
+              "threshold": 0.09375,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_1_2"
+              }
+            },
+            {
+              "threshold": 0.15625,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_1_3"
+              }
+            },
+            {
+              "threshold": 0.21875,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_1_4"
+              }
+            },
+            {
+              "threshold": 0.28125,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_1_5"
+              }
+            },
+            {
+              "threshold": 0.34375,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_1_6"
+              }
+            },
+            {
+              "threshold": 0.40625,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_1_7"
+              }
+            },
+            {
+              "threshold": 0.46875,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_1_8"
+              }
+            },
+            {
+              "threshold": 0.53125,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_1_9"
+              }
+            },
+            {
+              "threshold": 0.59375,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_1_10"
+              }
+            },
+            {
+              "threshold": 0.65625,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_1_11"
+              }
+            },
+            {
+              "threshold": 0.71875,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_1_12"
+              }
+            },
+            {
+              "threshold": 0.78125,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_1_13"
+              }
+            },
+            {
+              "threshold": 0.84375,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_1_14"
+              }
+            },
+            {
+              "threshold": 0.90625,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_1_15"
+              }
+            },
+            {
+              "threshold": 0.96875,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_1_0"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "when": 2,
+        "model": {
+          "type": "minecraft:range_dispatch",
+          "property": "minecraft:compass",
+          "target": "lodestone",
+          "entries": [
+            {
+              "threshold": 0.0,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_2_0"
+              }
+            },
+            {
+              "threshold": 0.03125,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_2_1"
+              }
+            },
+            {
+              "threshold": 0.09375,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_2_2"
+              }
+            },
+            {
+              "threshold": 0.15625,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_2_3"
+              }
+            },
+            {
+              "threshold": 0.21875,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_2_4"
+              }
+            },
+            {
+              "threshold": 0.28125,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_2_5"
+              }
+            },
+            {
+              "threshold": 0.34375,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_2_6"
+              }
+            },
+            {
+              "threshold": 0.40625,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_2_7"
+              }
+            },
+            {
+              "threshold": 0.46875,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_2_8"
+              }
+            },
+            {
+              "threshold": 0.53125,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_2_9"
+              }
+            },
+            {
+              "threshold": 0.59375,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_2_10"
+              }
+            },
+            {
+              "threshold": 0.65625,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_2_11"
+              }
+            },
+            {
+              "threshold": 0.71875,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_2_12"
+              }
+            },
+            {
+              "threshold": 0.78125,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_2_13"
+              }
+            },
+            {
+              "threshold": 0.84375,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_2_14"
+              }
+            },
+            {
+              "threshold": 0.90625,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_2_15"
+              }
+            },
+            {
+              "threshold": 0.96875,
+              "model": {
+                "type": "minecraft:model",
+                "model": "myriadthunder:item/residence_token_2_0"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:range_dispatch",
+      "property": "minecraft:compass",
+      "target": "lodestone",
+      "entries": [
+        {
+          "threshold": 0.0,
+          "model": {
+            "type": "minecraft:model",
+            "model": "myriadthunder:item/residence_token_0_0"
+          }
+        },
+        {
+          "threshold": 0.03125,
+          "model": {
+            "type": "minecraft:model",
+            "model": "myriadthunder:item/residence_token_0_1"
+          }
+        },
+        {
+          "threshold": 0.09375,
+          "model": {
+            "type": "minecraft:model",
+            "model": "myriadthunder:item/residence_token_0_2"
+          }
+        },
+        {
+          "threshold": 0.15625,
+          "model": {
+            "type": "minecraft:model",
+            "model": "myriadthunder:item/residence_token_0_3"
+          }
+        },
+        {
+          "threshold": 0.21875,
+          "model": {
+            "type": "minecraft:model",
+            "model": "myriadthunder:item/residence_token_0_4"
+          }
+        },
+        {
+          "threshold": 0.28125,
+          "model": {
+            "type": "minecraft:model",
+            "model": "myriadthunder:item/residence_token_0_5"
+          }
+        },
+        {
+          "threshold": 0.34375,
+          "model": {
+            "type": "minecraft:model",
+            "model": "myriadthunder:item/residence_token_0_6"
+          }
+        },
+        {
+          "threshold": 0.40625,
+          "model": {
+            "type": "minecraft:model",
+            "model": "myriadthunder:item/residence_token_0_7"
+          }
+        },
+        {
+          "threshold": 0.46875,
+          "model": {
+            "type": "minecraft:model",
+            "model": "myriadthunder:item/residence_token_0_8"
+          }
+        },
+        {
+          "threshold": 0.53125,
+          "model": {
+            "type": "minecraft:model",
+            "model": "myriadthunder:item/residence_token_0_9"
+          }
+        },
+        {
+          "threshold": 0.59375,
+          "model": {
+            "type": "minecraft:model",
+            "model": "myriadthunder:item/residence_token_0_10"
+          }
+        },
+        {
+          "threshold": 0.65625,
+          "model": {
+            "type": "minecraft:model",
+            "model": "myriadthunder:item/residence_token_0_11"
+          }
+        },
+        {
+          "threshold": 0.71875,
+          "model": {
+            "type": "minecraft:model",
+            "model": "myriadthunder:item/residence_token_0_12"
+          }
+        },
+        {
+          "threshold": 0.78125,
+          "model": {
+            "type": "minecraft:model",
+            "model": "myriadthunder:item/residence_token_0_13"
+          }
+        },
+        {
+          "threshold": 0.84375,
+          "model": {
+            "type": "minecraft:model",
+            "model": "myriadthunder:item/residence_token_0_14"
+          }
+        },
+        {
+          "threshold": 0.90625,
+          "model": {
+            "type": "minecraft:model",
+            "model": "myriadthunder:item/residence_token_0_15"
+          }
+        },
+        {
+          "threshold": 0.96875,
+          "model": {
+            "type": "minecraft:model",
+            "model": "myriadthunder:item/residence_token_0_0"
+          }
+        }
+      ]
+    }
+  }
+}

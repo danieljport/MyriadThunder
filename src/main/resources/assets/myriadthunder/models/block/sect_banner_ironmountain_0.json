@@ -1,0 +1,41 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "tex": "myriadthunder:block/sect_banner_ironmountain_0",
+    "particle": "myriadthunder:block/sect_banner_ironmountain_0"
+  },
+  "elements": [
+    {
+      "from": [
+        4.0,
+        0,
+        15.4
+      ],
+      "to": [
+        12.0,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#tex",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#tex",
+          "uv": [
+            16,
+            0,
+            0,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

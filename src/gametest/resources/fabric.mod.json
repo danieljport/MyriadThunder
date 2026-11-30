@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "myriadthunder-gametest",
+  "version": "1.0.0",
+  "name": "Myriad Thunder in-game tests",
+  "environment": "*",
+  "entrypoints": { "fabric-client-gametest": ["com.myriadthunder.test.ClientTests", "com.myriadthunder.test.V6AssetTour"] },
+  "depends": { "myriadthunder": "*" }
+}

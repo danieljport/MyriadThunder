@@ -1,0 +1,27 @@
+{
+ "tex": "ironmountain_leader_drawn",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -3.0,
+    -2.5,
+    2.5
+   ],
+   "size": [
+    6,
+    3,
+    2
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "beard"
+  }
+ ]
+}

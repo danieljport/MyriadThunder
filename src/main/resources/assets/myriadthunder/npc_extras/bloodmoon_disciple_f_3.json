@@ -1,0 +1,65 @@
+{
+ "tex": "bloodmoon_disciple_f",
+ "w": 64,
+ "h": 128,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "rarm",
+   "from": [
+    -3.5,
+    0.5,
+    -3.0
+   ],
+   "size": [
+    5,
+    2,
+    6
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "pad"
+  },
+  {
+   "part": "larm",
+   "from": [
+    -1.5,
+    0.5,
+    -3.0
+   ],
+   "size": [
+    5,
+    2,
+    6
+   ],
+   "uv": [
+    22,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "pad"
+  },
+  {
+   "part": "head",
+   "from": [
+    -3,
+    8.5,
+    -4.5
+   ],
+   "size": [
+    6,
+    1,
+    6
+   ],
+   "uv": [
+    0,
+    64
+   ],
+   "inflate": 0.0,
+   "name": "hood_peak"
+  }
+ ]
+}

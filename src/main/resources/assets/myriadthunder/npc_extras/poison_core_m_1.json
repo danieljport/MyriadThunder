@@ -1,0 +1,122 @@
+{
+ "tex": "poison_core_m",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -5,
+    -0.5,
+    -5
+   ],
+   "size": [
+    10,
+    3,
+    1
+   ],
+   "uv": [
+    28,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "collar_back"
+  },
+  {
+   "part": "head",
+   "from": [
+    -5,
+    -0.5,
+    -4
+   ],
+   "size": [
+    1,
+    3,
+    7
+   ],
+   "uv": [
+    0,
+    6
+   ],
+   "inflate": 0.0,
+   "name": "collar_side"
+  },
+  {
+   "part": "head",
+   "from": [
+    4,
+    -0.5,
+    -4
+   ],
+   "size": [
+    1,
+    3,
+    7
+   ],
+   "uv": [
+    16,
+    6
+   ],
+   "inflate": 0.0,
+   "name": "collar_side"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    8,
+    -2.0
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "uv": [
+    32,
+    6
+   ],
+   "inflate": 0.0,
+   "name": "bun"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.75,
+    8,
+    -2.25
+   ],
+   "size": [
+    3,
+    1,
+    3
+   ],
+   "uv": [
+    44,
+    6
+   ],
+   "inflate": 0.25,
+   "name": "knot_band"
+  },
+  {
+   "part": "head",
+   "from": [
+    -3,
+    9.5,
+    -0.5
+   ],
+   "size": [
+    6,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    16
+   ],
+   "inflate": 0.0,
+   "name": "hairpin"
+  }
+ ]
+}

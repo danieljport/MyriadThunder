@@ -1,0 +1,13 @@
+{
+  "myriadthunder.ui.options.fx": "Qi effects: %s",
+  "myriadthunder.ui.options.fx.full": "full",
+  "myriadthunder.ui.options.fx.low": "light",
+  "myriadthunder.ui.options.fx.off": "off",
+  "myriadthunder.ui.options.fx.btn": "Change",
+  "myriadthunder.ui.options.fx.tip": "How much of the qi pictures to draw: every technique, aura and strike in full, a lighter set for slower computers, or none. The fight itself is the same either way.",
+  "myriadthunder.ui.options.ring": "Foundation ring: %s",
+  "myriadthunder.ui.options.ring.release": "while releasing qi",
+  "myriadthunder.ui.options.ring.always": "always",
+  "myriadthunder.ui.options.ring.off": "hidden",
+  "myriadthunder.ui.options.ring.tip": "The ring of your Foundation at your waist: shown only while you release qi, at all times, or never."
+}

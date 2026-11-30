@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "myriadthunder:evergreen_tile",
+  "result": {
+    "id": "myriadthunder:evergreen_tile_stairs",
+    "count": 1
+  }
+}

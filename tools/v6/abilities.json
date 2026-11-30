@@ -1,0 +1,367 @@
+{
+ "palm": {
+  "kind": "strike",
+  "element": "none",
+  "phase_rule": "root"
+ },
+ "art": {
+  "kind": "strike",
+  "element": "none",
+  "phase_rule": "art"
+ },
+ "bell": {
+  "kind": "ward",
+  "element": "metal",
+  "phase_rule": "el"
+ },
+ "wrath": {
+  "kind": "ultimate",
+  "element": "lightning",
+  "phase_rule": "el"
+ },
+ "abil_golden_edge": {
+  "kind": "strike",
+  "element": "metal",
+  "phase_rule": "el"
+ },
+ "abil_thousand_blades": {
+  "kind": "area",
+  "element": "metal",
+  "phase_rule": "el"
+ },
+ "abil_iron_skin": {
+  "kind": "ward",
+  "element": "metal",
+  "phase_rule": "el"
+ },
+ "abil_sword_qi_arc": {
+  "kind": "strike",
+  "element": "metal",
+  "phase_rule": "el"
+ },
+ "abil_metal_resonance": {
+  "kind": "buff",
+  "element": "metal",
+  "phase_rule": "el"
+ },
+ "abil_flash_step": {
+  "kind": "movement",
+  "element": "metal",
+  "phase_rule": "el"
+ },
+ "abil_heaven_splitting_sword": {
+  "kind": "ultimate",
+  "element": "metal",
+  "phase_rule": "el"
+ },
+ "abil_thorn_bind": {
+  "kind": "strike",
+  "element": "wood",
+  "phase_rule": "el"
+ },
+ "abil_verdant_burst": {
+  "kind": "area",
+  "element": "wood",
+  "phase_rule": "el"
+ },
+ "abil_bark_ward": {
+  "kind": "ward",
+  "element": "wood",
+  "phase_rule": "el"
+ },
+ "abil_vine_lash": {
+  "kind": "strike",
+  "element": "wood",
+  "phase_rule": "el"
+ },
+ "abil_spring_renewal": {
+  "kind": "buff",
+  "element": "wood",
+  "phase_rule": "el"
+ },
+ "abil_root_step": {
+  "kind": "movement",
+  "element": "wood",
+  "phase_rule": "el"
+ },
+ "abil_world_tree": {
+  "kind": "ultimate",
+  "element": "wood",
+  "phase_rule": "el"
+ },
+ "abil_tidal_palm": {
+  "kind": "strike",
+  "element": "water",
+  "phase_rule": "el"
+ },
+ "abil_whirlpool": {
+  "kind": "area",
+  "element": "water",
+  "phase_rule": "el"
+ },
+ "abil_water_mirror": {
+  "kind": "ward",
+  "element": "water",
+  "phase_rule": "el"
+ },
+ "abil_rain_needles": {
+  "kind": "area",
+  "element": "water",
+  "phase_rule": "el"
+ },
+ "abil_still_heart": {
+  "kind": "buff",
+  "element": "water",
+  "phase_rule": "el"
+ },
+ "abil_flowing_step": {
+  "kind": "movement",
+  "element": "water",
+  "phase_rule": "el"
+ },
+ "abil_great_flood": {
+  "kind": "ultimate",
+  "element": "water",
+  "phase_rule": "el"
+ },
+ "abil_blazing_lotus": {
+  "kind": "strike",
+  "element": "fire",
+  "phase_rule": "el"
+ },
+ "abil_sun_palm": {
+  "kind": "strike",
+  "element": "fire",
+  "phase_rule": "el"
+ },
+ "abil_flame_ring": {
+  "kind": "area",
+  "element": "fire",
+  "phase_rule": "el"
+ },
+ "abil_overheat": {
+  "kind": "buff",
+  "element": "fire",
+  "phase_rule": "el"
+ },
+ "abil_scorching_aura": {
+  "kind": "buff",
+  "element": "fire",
+  "phase_rule": "el"
+ },
+ "abil_ember_dash": {
+  "kind": "movement",
+  "element": "fire",
+  "phase_rule": "el"
+ },
+ "abil_great_sun_descends": {
+  "kind": "ultimate",
+  "element": "fire",
+  "phase_rule": "el"
+ },
+ "abil_mountain_seal": {
+  "kind": "strike",
+  "element": "earth",
+  "phase_rule": "el"
+ },
+ "abil_quake_stomp": {
+  "kind": "area",
+  "element": "earth",
+  "phase_rule": "el"
+ },
+ "abil_stone_bulwark": {
+  "kind": "ward",
+  "element": "earth",
+  "phase_rule": "el"
+ },
+ "abil_boulder_fist": {
+  "kind": "strike",
+  "element": "earth",
+  "phase_rule": "el"
+ },
+ "abil_earth_heart": {
+  "kind": "buff",
+  "element": "earth",
+  "phase_rule": "el"
+ },
+ "abil_ground_shift": {
+  "kind": "movement",
+  "element": "earth",
+  "phase_rule": "el"
+ },
+ "abil_five_peaks": {
+  "kind": "ultimate",
+  "element": "earth",
+  "phase_rule": "el"
+ },
+ "abil_thunder_spear": {
+  "kind": "strike",
+  "element": "lightning",
+  "phase_rule": "el"
+ },
+ "abil_chain_lightning": {
+  "kind": "strike",
+  "element": "lightning",
+  "phase_rule": "el"
+ },
+ "abil_thunder_armour": {
+  "kind": "ward",
+  "element": "lightning",
+  "phase_rule": "el"
+ },
+ "abil_lightning_step": {
+  "kind": "movement",
+  "element": "lightning",
+  "phase_rule": "el"
+ },
+ "abil_storm_drum": {
+  "kind": "area",
+  "element": "lightning",
+  "phase_rule": "el"
+ },
+ "abil_thunder_heart": {
+  "kind": "buff",
+  "element": "lightning",
+  "phase_rule": "el"
+ },
+ "abil_gale_blades": {
+  "kind": "strike",
+  "element": "wind",
+  "phase_rule": "el"
+ },
+ "abil_cyclone": {
+  "kind": "area",
+  "element": "wind",
+  "phase_rule": "el"
+ },
+ "abil_wind_veil": {
+  "kind": "ward",
+  "element": "wind",
+  "phase_rule": "el"
+ },
+ "abil_drifting_leaf": {
+  "kind": "movement",
+  "element": "wind",
+  "phase_rule": "el"
+ },
+ "abil_slipstream": {
+  "kind": "buff",
+  "element": "wind",
+  "phase_rule": "el"
+ },
+ "abil_wind_lance": {
+  "kind": "strike",
+  "element": "wind",
+  "phase_rule": "el"
+ },
+ "abil_heavenly_tempest": {
+  "kind": "ultimate",
+  "element": "wind",
+  "phase_rule": "el"
+ },
+ "abil_frost_lotus": {
+  "kind": "strike",
+  "element": "ice",
+  "phase_rule": "el"
+ },
+ "abil_ice_shards": {
+  "kind": "area",
+  "element": "ice",
+  "phase_rule": "el"
+ },
+ "abil_glacier_ward": {
+  "kind": "ward",
+  "element": "ice",
+  "phase_rule": "el"
+ },
+ "abil_frozen_lake_step": {
+  "kind": "movement",
+  "element": "ice",
+  "phase_rule": "el"
+ },
+ "abil_cold_moon": {
+  "kind": "buff",
+  "element": "ice",
+  "phase_rule": "el"
+ },
+ "abil_shattering_palm": {
+  "kind": "strike",
+  "element": "ice",
+  "phase_rule": "el"
+ },
+ "abil_eternal_winter": {
+  "kind": "ultimate",
+  "element": "ice",
+  "phase_rule": "el"
+ },
+ "abil_taiji_palm": {
+  "kind": "strike",
+  "element": "taiji",
+  "phase_rule": "taiji"
+ },
+ "abil_yin_yang_turn": {
+  "kind": "ward",
+  "element": "taiji",
+  "phase_rule": "taiji"
+ },
+ "abil_two_forms": {
+  "kind": "buff",
+  "element": "taiji",
+  "phase_rule": "taiji"
+ },
+ "abil_supreme_ultimate": {
+  "kind": "ultimate",
+  "element": "taiji",
+  "phase_rule": "taiji"
+ },
+ "abil_iron_fist": {
+  "kind": "strike",
+  "element": "none",
+  "phase_rule": "root"
+ },
+ "abil_tiger_roar": {
+  "kind": "area",
+  "element": "none",
+  "phase_rule": "root"
+ },
+ "abil_golden_body": {
+  "kind": "ward",
+  "element": "none",
+  "phase_rule": "root"
+ },
+ "abil_crushing_palm": {
+  "kind": "strike",
+  "element": "none",
+  "phase_rule": "root"
+ },
+ "abil_light_body": {
+  "kind": "movement",
+  "element": "none",
+  "phase_rule": "none"
+ },
+ "abil_blood_surge": {
+  "kind": "buff",
+  "element": "none",
+  "phase_rule": "none"
+ },
+ "abil_hundred_steps": {
+  "kind": "ultimate",
+  "element": "none",
+  "phase_rule": "root"
+ },
+ "abil_qi_bolt": {
+  "kind": "strike",
+  "element": "none",
+  "phase_rule": "root"
+ },
+ "abil_qi_shield": {
+  "kind": "ward",
+  "element": "none",
+  "phase_rule": "none"
+ },
+ "abil_spirit_sense": {
+  "kind": "buff",
+  "element": "none",
+  "phase_rule": "none"
+ }
+}

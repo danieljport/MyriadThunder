@@ -1,0 +1,132 @@
+{
+ "tex": "sword_leader_drawn",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    8,
+    -2
+   ],
+   "size": [
+    3,
+    2,
+    3
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "crown"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1,
+    8,
+    -5.5
+   ],
+   "size": [
+    2,
+    1,
+    4
+   ],
+   "uv": [
+    12,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "ponytail_root"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1,
+    -1,
+    -5.5
+   ],
+   "size": [
+    2,
+    9,
+    1
+   ],
+   "uv": [
+    24,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "ponytail"
+  },
+  {
+   "part": "body",
+   "from": [
+    -2.0,
+    -10,
+    -3.0
+   ],
+   "size": [
+    4,
+    9,
+    1
+   ],
+   "uv": [
+    30,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hair_panel"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -13,
+    -3.0
+   ],
+   "size": [
+    2,
+    3,
+    1
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hair_panel_tip"
+  },
+  {
+   "part": "body",
+   "from": [
+    -0.5,
+    -14,
+    -4.4
+   ],
+   "size": [
+    1,
+    15,
+    1
+   ],
+   "uv": [
+    46,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "sword",
+   "rot": [
+    0,
+    0,
+    28
+   ],
+   "pivot": [
+    0.0,
+    -6.5,
+    -3.9000000000000004
+   ]
+  }
+ ]
+}

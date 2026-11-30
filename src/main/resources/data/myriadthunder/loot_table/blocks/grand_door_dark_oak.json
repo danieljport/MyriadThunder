@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "myriadthunder:blocks/grand_door_dark_oak",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "myriadthunder:grand_door_dark_oak"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:survives_explosion"
+          },
+          {
+            "type": "minecraft:match_block",
+            "blocks": "myriadthunder:grand_door_dark_oak",
+            "state": {
+              "px": "0",
+              "py": "0"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "myriadthunder:block/taijisword_tile",
+    "top": "myriadthunder:block/taijisword_tile",
+    "side": "myriadthunder:block/taijisword_tile"
+  }
+}

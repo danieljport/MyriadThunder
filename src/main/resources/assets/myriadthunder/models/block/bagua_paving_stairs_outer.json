@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "myriadthunder:block/bagua_paving",
+    "top": "myriadthunder:block/bagua_paving",
+    "side": "myriadthunder:block/bagua_paving"
+  }
+}

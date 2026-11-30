@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "myriadthunder:item/martial_pill_7",
+    "layer1": "myriadthunder:item/tier_pip",
+    "layer2": "myriadthunder:item/grade_pip"
+  }
+}

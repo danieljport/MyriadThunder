@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "myriadthunder:block/poison_tile",
+    "top": "myriadthunder:block/poison_tile",
+    "side": "myriadthunder:block/poison_tile"
+  }
+}

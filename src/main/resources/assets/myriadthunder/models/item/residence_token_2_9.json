@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "myriadthunder:item/residence_base_2",
+    "layer1": "myriadthunder:item/residence_needle_9"
+  }
+}

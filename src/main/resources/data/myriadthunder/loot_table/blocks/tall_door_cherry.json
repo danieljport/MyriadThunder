@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "myriadthunder:blocks/tall_door_cherry",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "myriadthunder:tall_door_cherry"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:survives_explosion"
+          },
+          {
+            "type": "minecraft:match_block",
+            "blocks": "myriadthunder:tall_door_cherry",
+            "state": {
+              "py": "0"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

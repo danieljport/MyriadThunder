@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "E": "minecraft:ender_pearl",
+    "M": "myriadthunder:meteorite_steel_ingot",
+    "R": "myriadthunder:jade_ring",
+    "Q": "myriadthunder:qi_crystal_medium"
+  },
+  "pattern": [
+    " E ",
+    "MRM",
+    " Q "
+  ],
+  "result": {
+    "id": "myriadthunder:spatial_ring",
+    "count": 1
+  }
+}

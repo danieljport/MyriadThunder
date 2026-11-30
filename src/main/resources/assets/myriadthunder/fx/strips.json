@@ -1,0 +1,2928 @@
+{
+ "ascension_mote": {
+  "blend": "add",
+  "box": [
+   0.31,
+   0.06,
+   0.69,
+   0.94
+  ],
+  "n": 6,
+  "px": 16
+ },
+ "blood_haze": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "blood_haze_grey": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "breakthrough_ring": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 6,
+  "px": 16
+ },
+ "breakthrough_ring_grey": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 6,
+  "px": 16
+ },
+ "combo_iron_mountain": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 12,
+  "px": 32
+ },
+ "combo_magma_seal": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 12,
+  "px": 32
+ },
+ "combo_mercury_tide": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 12,
+  "px": 32
+ },
+ "combo_spring_rain": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 12,
+  "px": 32
+ },
+ "combo_wildfire": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.0,
+   0.97,
+   1.0
+  ],
+  "n": 12,
+  "px": 32
+ },
+ "core_cracked": {
+  "blend": "alpha",
+  "box": [
+   0.03,
+   0.03,
+   0.97,
+   0.97
+  ],
+  "n": 4,
+  "px": 32
+ },
+ "core_cracked_flow": {
+  "blend": "alpha",
+  "box": [
+   0.03,
+   0.03,
+   0.97,
+   0.97
+  ],
+  "n": 16,
+  "px": 32
+ },
+ "core_golden": {
+  "blend": "alpha",
+  "box": [
+   0.0,
+   0.03,
+   1.0,
+   0.97
+  ],
+  "n": 4,
+  "px": 32
+ },
+ "core_golden_flow": {
+  "blend": "alpha",
+  "box": [
+   0.0,
+   0.03,
+   1.0,
+   0.97
+  ],
+  "n": 16,
+  "px": 32
+ },
+ "core_jade": {
+  "blend": "alpha",
+  "box": [
+   0.03,
+   0.03,
+   0.97,
+   0.97
+  ],
+  "n": 4,
+  "px": 32
+ },
+ "core_jade_flow": {
+  "blend": "alpha",
+  "box": [
+   0.03,
+   0.03,
+   0.97,
+   0.97
+  ],
+  "n": 16,
+  "px": 32
+ },
+ "core_mortal": {
+  "blend": "alpha",
+  "box": [
+   0.03,
+   0.06,
+   0.97,
+   0.97
+  ],
+  "n": 4,
+  "px": 32
+ },
+ "core_mortal_flow": {
+  "blend": "alpha",
+  "box": [
+   0.03,
+   0.06,
+   0.97,
+   0.97
+  ],
+  "n": 16,
+  "px": 32
+ },
+ "core_nineturn": {
+  "blend": "alpha",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 4,
+  "px": 32
+ },
+ "core_nineturn_flow": {
+  "blend": "alpha",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 16,
+  "px": 32
+ },
+ "core_purple": {
+  "blend": "alpha",
+  "box": [
+   0.03,
+   0.03,
+   1.0,
+   1.0
+  ],
+  "n": 4,
+  "px": 32
+ },
+ "core_purple_flow": {
+  "blend": "alpha",
+  "box": [
+   0.03,
+   0.03,
+   1.0,
+   1.0
+  ],
+  "n": 16,
+  "px": 32
+ },
+ "decal_iron_mountain": {
+  "blend": "alpha",
+  "box": [
+   0.0,
+   0.03,
+   1.0,
+   0.98
+  ],
+  "n": 1,
+  "px": 64
+ },
+ "decal_magma_seal": {
+  "blend": "alpha",
+  "box": [
+   0.02,
+   0.05,
+   0.97,
+   0.97
+  ],
+  "n": 1,
+  "px": 64
+ },
+ "decal_mercury_tide": {
+  "blend": "alpha",
+  "box": [
+   0.02,
+   0.03,
+   0.97,
+   0.97
+  ],
+  "n": 1,
+  "px": 64
+ },
+ "decal_spring_rain": {
+  "blend": "alpha",
+  "box": [
+   0.03,
+   0.05,
+   0.98,
+   0.97
+  ],
+  "n": 1,
+  "px": 64
+ },
+ "decal_ult_cauldron_suppression": {
+  "blend": "alpha",
+  "box": [
+   0.03,
+   0.03,
+   0.97,
+   0.97
+  ],
+  "n": 1,
+  "px": 64
+ },
+ "decal_ult_eternal_winter": {
+  "blend": "alpha",
+  "box": [
+   0.03,
+   0.03,
+   0.98,
+   0.97
+  ],
+  "n": 1,
+  "px": 64
+ },
+ "decal_ult_eternal_winter_alt": {
+  "blend": "alpha",
+  "box": [
+   0.03,
+   0.05,
+   0.98,
+   0.97
+  ],
+  "n": 1,
+  "px": 64
+ },
+ "decal_ult_falling_star_seal": {
+  "blend": "alpha",
+  "box": [
+   0.05,
+   0.03,
+   0.95,
+   0.98
+  ],
+  "n": 1,
+  "px": 64
+ },
+ "decal_ult_five_peaks": {
+  "blend": "alpha",
+  "box": [
+   0.05,
+   0.03,
+   0.97,
+   0.98
+  ],
+  "n": 1,
+  "px": 64
+ },
+ "decal_ult_great_flood": {
+  "blend": "alpha",
+  "box": [
+   0.03,
+   0.06,
+   0.98,
+   0.95
+  ],
+  "n": 1,
+  "px": 64
+ },
+ "decal_ult_great_sun": {
+  "blend": "alpha",
+  "box": [
+   0.03,
+   0.03,
+   0.97,
+   0.98
+  ],
+  "n": 1,
+  "px": 64
+ },
+ "decal_ult_heaven_splitting_sword": {
+  "blend": "alpha",
+  "box": [
+   0.16,
+   0.03,
+   0.84,
+   0.98
+  ],
+  "n": 1,
+  "px": 64
+ },
+ "decal_ult_heavenly_tempest": {
+  "blend": "alpha",
+  "box": [
+   0.03,
+   0.05,
+   0.98,
+   0.95
+  ],
+  "n": 1,
+  "px": 64
+ },
+ "decal_ult_hundred_steps_fist": {
+  "blend": "alpha",
+  "box": [
+   0.06,
+   0.03,
+   0.95,
+   0.97
+  ],
+  "n": 1,
+  "px": 64
+ },
+ "decal_ult_judgement_bolt": {
+  "blend": "alpha",
+  "box": [
+   0.05,
+   0.03,
+   0.97,
+   0.98
+  ],
+  "n": 1,
+  "px": 64
+ },
+ "decal_ult_phoenix_ascends": {
+  "blend": "alpha",
+  "box": [
+   0.03,
+   0.05,
+   0.98,
+   0.95
+  ],
+  "n": 1,
+  "px": 64
+ },
+ "decal_ult_supreme_ultimate_fist": {
+  "blend": "alpha",
+  "box": [
+   0.03,
+   0.03,
+   0.98,
+   0.97
+  ],
+  "n": 1,
+  "px": 64
+ },
+ "decal_ult_ten_thousand_swords": {
+  "blend": "alpha",
+  "box": [
+   0.05,
+   0.03,
+   0.97,
+   0.98
+  ],
+  "n": 1,
+  "px": 64
+ },
+ "decal_ult_thunder_wrath": {
+  "blend": "alpha",
+  "box": [
+   0.02,
+   0.05,
+   0.98,
+   0.97
+  ],
+  "n": 1,
+  "px": 64
+ },
+ "decal_ult_world_tree": {
+  "blend": "alpha",
+  "box": [
+   0.03,
+   0.03,
+   0.98,
+   0.97
+  ],
+  "n": 1,
+  "px": 64
+ },
+ "decal_ult_yin_yang_sword_circle": {
+  "blend": "alpha",
+  "box": [
+   0.03,
+   0.03,
+   0.97,
+   0.98
+  ],
+  "n": 1,
+  "px": 64
+ },
+ "decal_wildfire": {
+  "blend": "alpha",
+  "box": [
+   0.0,
+   0.02,
+   1.0,
+   0.97
+  ],
+  "n": 1,
+  "px": 64
+ },
+ "earth_area": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.09,
+   1.0,
+   0.97
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "earth_buff_body": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.03,
+   0.88,
+   0.75
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "earth_buff_ground": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.12,
+   0.91,
+   0.81
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "earth_impact": {
+  "blend": "add",
+  "box": [
+   0.09,
+   0.03,
+   0.94,
+   0.94
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "earth_move_end": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.16,
+   0.88,
+   0.69
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "earth_move_start": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.12,
+   0.88,
+   0.75
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "earth_move_trail": {
+  "blend": "add",
+  "box": [
+   0.09,
+   0.22,
+   0.91,
+   0.5
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "earth_status": {
+  "blend": "add",
+  "box": [
+   0.09,
+   0.12,
+   0.94,
+   0.94
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "earth_strike": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.12,
+   0.97,
+   1.0
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "earth_ward": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.12,
+   1.0,
+   0.94
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "f1_side": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 3,
+  "px": 16
+ },
+ "f1_stud": {
+  "blend": "alpha",
+  "box": [
+   0.0,
+   0.12,
+   0.94,
+   0.94
+  ],
+  "n": 1,
+  "px": 16
+ },
+ "f1_top": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 1,
+  "px": 32
+ },
+ "f2_side": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 3,
+  "px": 16
+ },
+ "f2_stud": {
+  "blend": "alpha",
+  "box": [
+   0.12,
+   0.06,
+   0.88,
+   1.0
+  ],
+  "n": 1,
+  "px": 16
+ },
+ "f2_top": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 1,
+  "px": 32
+ },
+ "f3_side": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 3,
+  "px": 16
+ },
+ "f3_stud": {
+  "blend": "alpha",
+  "box": [
+   0.12,
+   0.06,
+   0.88,
+   1.0
+  ],
+  "n": 1,
+  "px": 16
+ },
+ "f3_top": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 1,
+  "px": 32
+ },
+ "f4_side": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 3,
+  "px": 16
+ },
+ "f4_stud": {
+  "blend": "alpha",
+  "box": [
+   0.12,
+   0.06,
+   0.88,
+   1.0
+  ],
+  "n": 1,
+  "px": 16
+ },
+ "f4_top": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 1,
+  "px": 32
+ },
+ "f5_side": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 3,
+  "px": 16
+ },
+ "f5_stud": {
+  "blend": "alpha",
+  "box": [
+   0.12,
+   0.0,
+   0.81,
+   1.0
+  ],
+  "n": 1,
+  "px": 16
+ },
+ "f5_top": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 1,
+  "px": 32
+ },
+ "f6_side": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 3,
+  "px": 16
+ },
+ "f6_stud": {
+  "blend": "alpha",
+  "box": [
+   0.12,
+   0.0,
+   0.88,
+   1.0
+  ],
+  "n": 1,
+  "px": 16
+ },
+ "f6_top": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 1,
+  "px": 32
+ },
+ "f7_side": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 3,
+  "px": 16
+ },
+ "f7_stud": {
+  "blend": "alpha",
+  "box": [
+   0.12,
+   0.0,
+   0.88,
+   1.0
+  ],
+  "n": 1,
+  "px": 16
+ },
+ "f7_top": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 1,
+  "px": 32
+ },
+ "f8_side": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 3,
+  "px": 16
+ },
+ "f8_stud": {
+  "blend": "alpha",
+  "box": [
+   0.12,
+   0.0,
+   0.88,
+   1.0
+  ],
+  "n": 1,
+  "px": 16
+ },
+ "f8_top": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 1,
+  "px": 32
+ },
+ "f9_side": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 3,
+  "px": 16
+ },
+ "f9_stud": {
+  "blend": "alpha",
+  "box": [
+   0.06,
+   0.0,
+   0.94,
+   1.0
+  ],
+  "n": 1,
+  "px": 16
+ },
+ "f9_top": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 1,
+  "px": 32
+ },
+ "fire_area": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.03,
+   1.0,
+   0.97
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "fire_buff_body": {
+  "blend": "add",
+  "box": [
+   0.16,
+   0.0,
+   0.84,
+   0.78
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "fire_buff_ground": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.16,
+   0.91,
+   0.81
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "fire_impact": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.0,
+   0.97,
+   0.94
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "fire_move_end": {
+  "blend": "add",
+  "box": [
+   0.16,
+   0.12,
+   0.84,
+   0.72
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "fire_move_start": {
+  "blend": "add",
+  "box": [
+   0.16,
+   0.12,
+   0.88,
+   0.78
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "fire_move_trail": {
+  "blend": "add",
+  "box": [
+   0.09,
+   0.25,
+   0.88,
+   0.53
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "fire_status": {
+  "blend": "add",
+  "box": [
+   0.09,
+   0.03,
+   0.94,
+   0.94
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "fire_strike": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.12,
+   1.0,
+   1.0
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "fire_ward": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.06,
+   1.0,
+   0.97
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "five_energies": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.03,
+   1.0,
+   1.0
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "gangqi_facet": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.03,
+   1.0,
+   1.0
+  ],
+  "n": 4,
+  "px": 32
+ },
+ "gold_shimmer": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.03,
+   1.0,
+   0.97
+  ],
+  "n": 4,
+  "px": 32
+ },
+ "heat_shimmer": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "heat_shimmer_grey": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "husk_cracks": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "husk_crumble": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.0,
+   0.97,
+   1.0
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "ice_area": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "ice_buff_body": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.06,
+   0.88,
+   0.84
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "ice_buff_ground": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.06,
+   0.88,
+   0.81
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "ice_impact": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.03,
+   0.94,
+   0.97
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "ice_move_end": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.12,
+   0.91,
+   0.66
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "ice_move_start": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.12,
+   0.84,
+   0.75
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "ice_move_trail": {
+  "blend": "add",
+  "box": [
+   0.09,
+   0.22,
+   0.88,
+   0.56
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "ice_status": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.09,
+   0.94,
+   0.94
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "ice_strike": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.06,
+   1.0,
+   1.0
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "ice_ward": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.09,
+   1.0,
+   0.97
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "integration_shell": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 1,
+  "px": 32
+ },
+ "integration_shell_grey": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 1,
+  "px": 32
+ },
+ "lightning_area": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.06,
+   1.0,
+   0.97
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "lightning_buff_body": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.06,
+   0.84,
+   0.81
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "lightning_buff_ground": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.09,
+   0.88,
+   0.81
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "lightning_impact": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.0,
+   0.97,
+   1.0
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "lightning_move_end": {
+  "blend": "add",
+  "box": [
+   0.19,
+   0.09,
+   0.84,
+   0.69
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "lightning_move_start": {
+  "blend": "add",
+  "box": [
+   0.19,
+   0.09,
+   0.81,
+   0.84
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "lightning_move_trail": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.16,
+   0.91,
+   0.59
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "lightning_status": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.03,
+   0.94,
+   0.94
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "lightning_strike": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.06,
+   1.0,
+   1.0
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "lightning_ward": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.03,
+   1.0,
+   0.97
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "martial_area": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.03,
+   1.0,
+   1.0
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "martial_buff_body": {
+  "blend": "add",
+  "box": [
+   0.16,
+   0.0,
+   0.84,
+   0.75
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "martial_buff_ground": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.12,
+   0.91,
+   0.81
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "martial_impact": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.0,
+   0.97,
+   1.0
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "martial_move_end": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.16,
+   0.88,
+   0.62
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "martial_move_start": {
+  "blend": "add",
+  "box": [
+   0.09,
+   0.12,
+   0.88,
+   0.75
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "martial_move_trail": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.19,
+   0.91,
+   0.62
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "martial_soul": {
+  "blend": "alpha",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "martial_soul_alt": {
+  "blend": "alpha",
+  "box": [
+   0.0,
+   0.0,
+   0.97,
+   1.0
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "martial_status": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.03,
+   0.97,
+   0.94
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "martial_strike": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.06,
+   1.0,
+   1.0
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "martial_ward": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.06,
+   1.0,
+   0.97
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "metal_area": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.03,
+   1.0,
+   0.97
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "metal_buff_body": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.06,
+   0.91,
+   0.88
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "metal_buff_ground": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.09,
+   0.91,
+   0.84
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "metal_impact": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.03,
+   1.0,
+   1.0
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "metal_move_end": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.09,
+   0.88,
+   0.91
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "metal_move_start": {
+  "blend": "add",
+  "box": [
+   0.19,
+   0.06,
+   0.81,
+   0.88
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "metal_move_trail": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.28,
+   0.88,
+   0.59
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "metal_status": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.09,
+   0.97,
+   0.91
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "metal_strike": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.12,
+   1.0,
+   1.0
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "metal_ward": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.03,
+   1.0,
+   0.97
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "mote_earth": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.06,
+   0.88,
+   0.81
+  ],
+  "n": 6,
+  "px": 16
+ },
+ "mote_fire": {
+  "blend": "add",
+  "box": [
+   0.19,
+   0.12,
+   0.88,
+   0.88
+  ],
+  "n": 6,
+  "px": 16
+ },
+ "mote_ice": {
+  "blend": "add",
+  "box": [
+   0.19,
+   0.06,
+   0.88,
+   0.81
+  ],
+  "n": 6,
+  "px": 16
+ },
+ "mote_lightning": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.12,
+   0.94,
+   0.88
+  ],
+  "n": 6,
+  "px": 16
+ },
+ "mote_metal": {
+  "blend": "add",
+  "box": [
+   0.19,
+   0.06,
+   0.81,
+   0.81
+  ],
+  "n": 6,
+  "px": 16
+ },
+ "mote_water": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.12,
+   0.88,
+   0.88
+  ],
+  "n": 6,
+  "px": 16
+ },
+ "mote_wind": {
+  "blend": "add",
+  "box": [
+   0.19,
+   0.12,
+   0.88,
+   0.81
+  ],
+  "n": 6,
+  "px": 16
+ },
+ "mote_wood": {
+  "blend": "add",
+  "box": [
+   0.19,
+   0.12,
+   0.88,
+   0.88
+  ],
+  "n": 6,
+  "px": 16
+ },
+ "nascent_soul": {
+  "blend": "alpha",
+  "box": [
+   0.03,
+   0.0,
+   0.97,
+   1.0
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "nascent_soul_alt": {
+  "blend": "alpha",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "qi_bolt": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.28,
+   0.91,
+   0.66
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "qi_bolt_impact": {
+  "blend": "add",
+  "box": [
+   0.16,
+   0.19,
+   0.84,
+   0.75
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "qi_palm": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.19,
+   0.91,
+   0.84
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "qi_sense": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.19,
+   0.91,
+   0.72
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "qi_shield": {
+  "blend": "add",
+  "box": [
+   0.19,
+   0.12,
+   0.88,
+   0.75
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "razor_edge": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.16,
+   1.0,
+   0.88
+  ],
+  "n": 4,
+  "px": 32
+ },
+ "refining_star": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.06,
+   0.81,
+   0.81
+  ],
+  "n": 6,
+  "px": 16
+ },
+ "refining_star_grey": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.06,
+   0.81,
+   0.81
+  ],
+  "n": 6,
+  "px": 16
+ },
+ "rising_light": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.0,
+   0.97,
+   1.0
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "severing_heaven": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 4,
+  "px": 32
+ },
+ "sky_dome": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 1,
+  "px": 32
+ },
+ "star_shard": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.06,
+   0.94,
+   1.0
+  ],
+  "n": 6,
+  "px": 16
+ },
+ "star_shard_grey": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.06,
+   0.94,
+   1.0
+  ],
+  "n": 6,
+  "px": 16
+ },
+ "stud_flare": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.12,
+   0.81,
+   0.81
+  ],
+  "n": 6,
+  "px": 16
+ },
+ "taiji_area": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.06,
+   1.0,
+   0.97
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "taiji_buff_circle": {
+  "blend": "add",
+  "box": [
+   0.16,
+   0.09,
+   0.84,
+   0.81
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "taiji_buff_rise": {
+  "blend": "add",
+  "box": [
+   0.09,
+   0.06,
+   0.88,
+   0.75
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "taiji_impact": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.09,
+   0.97,
+   1.0
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "taiji_status": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.03,
+   0.94,
+   0.94
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "taiji_strike": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.03,
+   1.0,
+   1.0
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "taiji_ward": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.16,
+   1.0,
+   0.97
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "three_flowers": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.03,
+   1.0,
+   0.91
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "ult_cauldron_suppression_fall": {
+  "blend": "add",
+  "box": [
+   0.09,
+   0.06,
+   0.94,
+   0.88
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_cauldron_suppression_gather": {
+  "blend": "add",
+  "box": [
+   0.05,
+   0.06,
+   0.95,
+   0.83
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_cauldron_suppression_impact": {
+  "blend": "add",
+  "box": [
+   0.05,
+   0.16,
+   0.95,
+   0.78
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_eternal_winter_alt_fall": {
+  "blend": "add",
+  "box": [
+   0.11,
+   0.09,
+   0.88,
+   0.89
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_eternal_winter_alt_gather": {
+  "blend": "add",
+  "box": [
+   0.09,
+   0.11,
+   0.89,
+   0.78
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_eternal_winter_alt_impact": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.16,
+   0.94,
+   0.81
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_eternal_winter_fall": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.11,
+   0.88,
+   0.84
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_eternal_winter_gather": {
+  "blend": "add",
+  "box": [
+   0.08,
+   0.06,
+   0.91,
+   0.81
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_eternal_winter_impact": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.14,
+   0.91,
+   0.78
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_falling_star_seal_fall": {
+  "blend": "add",
+  "box": [
+   0.2,
+   0.09,
+   0.8,
+   0.89
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_falling_star_seal_gather": {
+  "blend": "add",
+  "box": [
+   0.05,
+   0.05,
+   0.92,
+   0.84
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_falling_star_seal_impact": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.12,
+   0.95,
+   0.84
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_five_peaks_fall": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.09,
+   0.92,
+   0.81
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_five_peaks_gather": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.08,
+   0.92,
+   0.73
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_five_peaks_impact": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.17,
+   0.94,
+   0.7
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_great_flood_fall": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.09,
+   0.92,
+   0.78
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_great_flood_gather": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.08,
+   0.91,
+   0.77
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_great_flood_impact": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.14,
+   0.92,
+   0.75
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_great_sun_fall": {
+  "blend": "add",
+  "box": [
+   0.17,
+   0.09,
+   0.84,
+   0.83
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_great_sun_gather": {
+  "blend": "add",
+  "box": [
+   0.09,
+   0.05,
+   0.92,
+   0.73
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_great_sun_impact": {
+  "blend": "add",
+  "box": [
+   0.05,
+   0.11,
+   0.95,
+   0.69
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_heaven_splitting_sword_fall": {
+  "blend": "add",
+  "box": [
+   0.25,
+   0.11,
+   0.75,
+   0.84
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_heaven_splitting_sword_gather": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.11,
+   0.92,
+   0.72
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_heaven_splitting_sword_impact": {
+  "blend": "add",
+  "box": [
+   0.09,
+   0.14,
+   0.92,
+   0.7
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_heavenly_tempest_fall": {
+  "blend": "add",
+  "box": [
+   0.05,
+   0.09,
+   0.94,
+   0.78
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_heavenly_tempest_gather": {
+  "blend": "add",
+  "box": [
+   0.05,
+   0.11,
+   0.94,
+   0.67
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_heavenly_tempest_impact": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.09,
+   0.91,
+   0.75
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_hundred_steps_fist_fall": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.14,
+   0.94,
+   0.81
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_hundred_steps_fist_gather": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.03,
+   0.91,
+   0.84
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_hundred_steps_fist_impact": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.09,
+   0.94,
+   0.75
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_judgement_bolt_fall": {
+  "blend": "add",
+  "box": [
+   0.08,
+   0.11,
+   0.92,
+   0.84
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_judgement_bolt_gather": {
+  "blend": "add",
+  "box": [
+   0.05,
+   0.09,
+   0.95,
+   0.78
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_judgement_bolt_impact": {
+  "blend": "add",
+  "box": [
+   0.05,
+   0.11,
+   0.94,
+   0.81
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_phoenix_ascends_fall": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.12,
+   0.91,
+   0.78
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_phoenix_ascends_gather": {
+  "blend": "add",
+  "box": [
+   0.02,
+   0.05,
+   0.92,
+   0.83
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_phoenix_ascends_impact": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.08,
+   0.92,
+   0.73
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_supreme_ultimate_fist_fall": {
+  "blend": "add",
+  "box": [
+   0.05,
+   0.09,
+   0.94,
+   0.88
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_supreme_ultimate_fist_gather": {
+  "blend": "add",
+  "box": [
+   0.08,
+   0.11,
+   0.91,
+   0.77
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_supreme_ultimate_fist_impact": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.14,
+   0.92,
+   0.77
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_ten_thousand_swords_fall": {
+  "blend": "add",
+  "box": [
+   0.09,
+   0.09,
+   0.91,
+   0.88
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_ten_thousand_swords_gather": {
+  "blend": "add",
+  "box": [
+   0.09,
+   0.09,
+   0.95,
+   0.88
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_ten_thousand_swords_impact": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.11,
+   0.94,
+   0.81
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_thunder_wrath_fall": {
+  "blend": "add",
+  "box": [
+   0.09,
+   0.09,
+   0.92,
+   0.8
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_thunder_wrath_gather": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.11,
+   0.92,
+   0.69
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_thunder_wrath_impact": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.11,
+   0.92,
+   0.81
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_world_tree_fall": {
+  "blend": "add",
+  "box": [
+   0.05,
+   0.09,
+   0.94,
+   0.86
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_world_tree_gather": {
+  "blend": "add",
+  "box": [
+   0.05,
+   0.11,
+   0.94,
+   0.7
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_world_tree_impact": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.12,
+   0.94,
+   0.83
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_yin_yang_sword_circle_fall": {
+  "blend": "add",
+  "box": [
+   0.17,
+   0.17,
+   0.88,
+   0.78
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_yin_yang_sword_circle_gather": {
+  "blend": "add",
+  "box": [
+   0.05,
+   0.09,
+   0.94,
+   0.86
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "ult_yin_yang_sword_circle_impact": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.12,
+   0.95,
+   0.91
+  ],
+  "n": 6,
+  "px": 64
+ },
+ "vein_pulse": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   0.97
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "vein_pulse_grey": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   0.97
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "vessel_runes": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 4,
+  "px": 16
+ },
+ "vessel_runes_grey": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 4,
+  "px": 16
+ },
+ "void_rift": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 4,
+  "px": 32
+ },
+ "water_area": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.06,
+   1.0,
+   0.94
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "water_buff_body": {
+  "blend": "add",
+  "box": [
+   0.16,
+   0.06,
+   0.81,
+   0.78
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "water_buff_ground": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.12,
+   0.94,
+   0.81
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "water_impact": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.03,
+   1.0,
+   0.97
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "water_move_end": {
+  "blend": "add",
+  "box": [
+   0.09,
+   0.09,
+   0.91,
+   0.69
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "water_move_start": {
+  "blend": "add",
+  "box": [
+   0.16,
+   0.12,
+   0.84,
+   0.75
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "water_move_trail": {
+  "blend": "add",
+  "box": [
+   0.09,
+   0.25,
+   0.91,
+   0.59
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "water_status": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.12,
+   0.94,
+   0.94
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "water_strike": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.12,
+   1.0,
+   0.97
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "water_ward": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.06,
+   1.0,
+   0.94
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "wind_alt_area": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.09,
+   1.0,
+   0.94
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "wind_alt_impact": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.03,
+   0.97,
+   0.97
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "wind_alt_status": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.03,
+   0.97,
+   0.94
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "wind_alt_strike": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.09,
+   1.0,
+   0.97
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "wind_alt_ward": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.06,
+   1.0,
+   0.94
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "wind_area": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.06,
+   1.0,
+   0.97
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "wind_buff_body": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.09,
+   0.94,
+   0.81
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "wind_buff_ground": {
+  "blend": "add",
+  "box": [
+   0.09,
+   0.16,
+   0.91,
+   0.81
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "wind_gust_ride": {
+  "blend": "add",
+  "box": [
+   0.06,
+   0.25,
+   0.94,
+   0.72
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "wind_impact": {
+  "blend": "add",
+  "box": [
+   0.09,
+   0.0,
+   0.97,
+   0.97
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "wind_move_start": {
+  "blend": "add",
+  "box": [
+   0.16,
+   0.09,
+   0.84,
+   0.78
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "wind_move_trail": {
+  "blend": "add",
+  "box": [
+   0.09,
+   0.19,
+   0.91,
+   0.59
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "wind_status": {
+  "blend": "add",
+  "box": [
+   0.09,
+   0.03,
+   0.91,
+   0.97
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "wind_strike": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.09,
+   1.0,
+   0.94
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "wind_ward": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.09,
+   1.0,
+   0.97
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "wood_area": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.03,
+   1.0,
+   0.97
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "wood_buff_body": {
+  "blend": "add",
+  "box": [
+   0.09,
+   0.06,
+   0.88,
+   0.84
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "wood_buff_ground": {
+  "blend": "add",
+  "box": [
+   0.09,
+   0.12,
+   0.88,
+   0.81
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "wood_impact": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.0,
+   1.0,
+   0.94
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "wood_move_end": {
+  "blend": "add",
+  "box": [
+   0.12,
+   0.09,
+   0.88,
+   0.72
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "wood_move_start": {
+  "blend": "add",
+  "box": [
+   0.16,
+   0.12,
+   0.88,
+   0.81
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "wood_move_trail": {
+  "blend": "add",
+  "box": [
+   0.09,
+   0.19,
+   0.91,
+   0.53
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "wood_status": {
+  "blend": "add",
+  "box": [
+   0.16,
+   0.19,
+   0.91,
+   0.94
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "wood_strike": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.12,
+   1.0,
+   1.0
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "wood_ward": {
+  "blend": "add",
+  "box": [
+   0.03,
+   0.06,
+   1.0,
+   0.94
+  ],
+  "n": 6,
+  "px": 32
+ },
+ "world_sphere": {
+  "blend": "add",
+  "box": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "n": 2,
+  "px": 32
+ }
+}

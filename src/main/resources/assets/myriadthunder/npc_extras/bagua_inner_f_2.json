@@ -1,0 +1,160 @@
+{
+ "tex": "bagua_inner_f",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    1,
+    -5
+   ],
+   "size": [
+    3,
+    6,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "tail_lock"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    6,
+    -5
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    8,
+    0
+   ],
+   "inflate": 0.3,
+   "name": "hair_tie"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.8,
+    1,
+    -5.8
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    16,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "ribbon"
+  },
+  {
+   "part": "head",
+   "from": [
+    0.8,
+    2,
+    -5.8
+   ],
+   "size": [
+    1,
+    4,
+    1
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "ribbon"
+  },
+  {
+   "part": "body",
+   "from": [
+    -3.0,
+    -10,
+    -3.0
+   ],
+   "size": [
+    6,
+    9,
+    1
+   ],
+   "uv": [
+    24,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hair_panel"
+  },
+  {
+   "part": "body",
+   "from": [
+    -2.0,
+    -13,
+    -3.0
+   ],
+   "size": [
+    4,
+    3,
+    1
+   ],
+   "uv": [
+    38,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hair_panel_tip"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    8,
+    -2
+   ],
+   "size": [
+    3,
+    2,
+    3
+   ],
+   "uv": [
+    48,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "crown_knot"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    3.5,
+    -5.3
+   ],
+   "size": [
+    3,
+    3,
+    1
+   ],
+   "uv": [
+    0,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "ring_ornament"
+  }
+ ]
+}

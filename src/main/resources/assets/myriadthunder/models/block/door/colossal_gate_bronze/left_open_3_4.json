@@ -1,0 +1,77 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "leaf": "myriadthunder:block/colossal_gate_bronze",
+    "particle": "myriadthunder:block/colossal_gate_bronze"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        3,
+        16,
+        16
+      ],
+      "faces": {
+        "east": {
+          "texture": "#leaf",
+          "uv": [
+            9.6,
+            4.571428571428571,
+            12.8,
+            6.857142857142857
+          ]
+        },
+        "west": {
+          "texture": "#leaf",
+          "uv": [
+            12.8,
+            4.571428571428571,
+            9.6,
+            6.857142857142857
+          ]
+        },
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            4.571428571428571,
+            0.6,
+            6.857142857142857
+          ]
+        },
+        "north": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            4.571428571428571,
+            0.6,
+            6.857142857142857
+          ]
+        },
+        "up": {
+          "texture": "#leaf",
+          "uv": [
+            9.6,
+            0,
+            12.8,
+            0.6
+          ]
+        },
+        "down": {
+          "texture": "#leaf",
+          "uv": [
+            9.6,
+            15.4,
+            12.8,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

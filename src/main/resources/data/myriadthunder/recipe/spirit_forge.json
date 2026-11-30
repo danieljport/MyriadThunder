@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "C": "myriadthunder:qi_crystal_low",
+    "B": "minecraft:blast_furnace",
+    "S": "minecraft:stone_bricks"
+  },
+  "pattern": [
+    "III",
+    "CBC",
+    "SSS"
+  ],
+  "result": {
+    "id": "myriadthunder:spirit_forge"
+  }
+}
