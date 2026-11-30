@@ -1,0 +1,184 @@
+{
+ "tex": "fam_yue_88",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "body",
+   "from": [
+    1.5,
+    -10.5,
+    2
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "jade_cord"
+  },
+  {
+   "part": "body",
+   "from": [
+    1,
+    -13,
+    2
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    4,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "jade_knot"
+  },
+  {
+   "part": "head",
+   "from": [
+    -2.5,
+    1,
+    -6
+   ],
+   "size": [
+    5,
+    4,
+    2
+   ],
+   "uv": [
+    10,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "chignon"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    2,
+    -6.6
+   ],
+   "size": [
+    3,
+    2,
+    1
+   ],
+   "uv": [
+    24,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "chignon_coil"
+  },
+  {
+   "part": "head",
+   "from": [
+    -3.5,
+    9.5,
+    -1.5
+   ],
+   "size": [
+    7,
+    1,
+    1
+   ],
+   "uv": [
+    32,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hairpin",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.9,
+    4.0,
+    1.5
+   ],
+   "size": [
+    1,
+    4,
+    1
+   ],
+   "uv": [
+    48,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "tassel",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    -5.4,
+    3.0,
+    1.5
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    52,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "tassel",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    -5.9,
+    2.0,
+    1.5
+   ],
+   "size": [
+    1,
+    6,
+    1
+   ],
+   "uv": [
+    56,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "tassel",
+   "keep": 1
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -4.5,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    7
+   ],
+   "inflate": 0.0,
+   "name": "pendant",
+   "keep": 1
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "tex": "fam_shangguan_117",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    2,
+    0.5
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "earring"
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    2,
+    0.5
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    4,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "earring"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    7,
+    -1.5
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "uv": [
+    8,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "twin_bun"
+  },
+  {
+   "part": "head",
+   "from": [
+    1.5,
+    7,
+    -1.5
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "twin_bun"
+  }
+ ]
+}

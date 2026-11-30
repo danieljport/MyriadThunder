@@ -1,7 +1,7 @@
 {
- "tex": "bloodmoon_core_f",
+ "tex": "bloodmoon_core_f_2",
  "w": 64,
- "h": 128,
+ "h": 192,
  "slim": false,
  "cubes": [
   {
@@ -60,6 +60,120 @@
    ],
    "inflate": 0.0,
    "name": "hood_peak"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    2.5,
+    0.0
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "earring"
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    2.5,
+    0.0
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    4,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "earring"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -5.5,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    8,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "pendant"
+  },
+  {
+   "part": "body",
+   "from": [
+    2.4,
+    -10.6,
+    2.1
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    14,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "chain_link"
+  },
+  {
+   "part": "body",
+   "from": [
+    2.4,
+    -12.1,
+    2.1
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    18,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "chain_link"
+  },
+  {
+   "part": "body",
+   "from": [
+    2.4,
+    -13.6,
+    2.1
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    22,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "chain_link"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
- "tex": "sword_core_f",
+ "tex": "sword_core_f_1",
  "w": 64,
- "h": 128,
+ "h": 192,
  "slim": false,
  "cubes": [
   {
@@ -79,6 +79,63 @@
    ],
    "inflate": 0.25,
    "name": "knot_band"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -4.5,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "pendant"
+  },
+  {
+   "part": "body",
+   "from": [
+    2.6,
+    -10.0,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    6,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "sash_knot"
+  },
+  {
+   "part": "body",
+   "from": [
+    2.4,
+    -14.0,
+    2.1
+   ],
+   "size": [
+    1,
+    4,
+    1
+   ],
+   "uv": [
+    12,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "sash_end"
   }
  ]
 }

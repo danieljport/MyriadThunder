@@ -1,0 +1,217 @@
+{
+ "tex": "fam_rong_22",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "rarm",
+   "from": [
+    -3.5,
+    -9.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    5,
+    5
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "wide_sleeve"
+  },
+  {
+   "part": "rarm",
+   "from": [
+    -3.5,
+    -10.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "sleeve_edge"
+  },
+  {
+   "part": "larm",
+   "from": [
+    -1.5,
+    -9.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    5,
+    5
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "wide_sleeve"
+  },
+  {
+   "part": "larm",
+   "from": [
+    -1.5,
+    -10.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    0,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "sleeve_edge"
+  },
+  {
+   "part": "body",
+   "from": [
+    1.5,
+    -10.5,
+    2
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    20,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "jade_cord"
+  },
+  {
+   "part": "body",
+   "from": [
+    1,
+    -13,
+    2
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    24,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "jade_knot"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    6,
+    -4.5
+   ],
+   "size": [
+    9,
+    2,
+    1
+   ],
+   "uv": [
+    30,
+    10
+   ],
+   "inflate": 0.1,
+   "name": "crown_braid"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    6,
+    3.5
+   ],
+   "size": [
+    9,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    16
+   ],
+   "inflate": 0.1,
+   "name": "crown_braid"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    6,
+    -3.5
+   ],
+   "size": [
+    1,
+    2,
+    7
+   ],
+   "uv": [
+    20,
+    16
+   ],
+   "inflate": 0.1,
+   "name": "crown_braid"
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    6,
+    -3.5
+   ],
+   "size": [
+    1,
+    2,
+    7
+   ],
+   "uv": [
+    36,
+    16
+   ],
+   "inflate": 0.1,
+   "name": "crown_braid"
+  },
+  {
+   "part": "head",
+   "from": [
+    2,
+    7.5,
+    3.6
+   ],
+   "size": [
+    2,
+    1,
+    1
+   ],
+   "uv": [
+    52,
+    16
+   ],
+   "inflate": 0.2,
+   "name": "hairpin"
+  }
+ ]
+}

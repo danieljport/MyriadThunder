@@ -1,0 +1,65 @@
+{
+ "tex": "fam_cui_39",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -2.5,
+    1,
+    -6
+   ],
+   "size": [
+    5,
+    4,
+    2
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "chignon"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    2,
+    -6.6
+   ],
+   "size": [
+    3,
+    2,
+    1
+   ],
+   "uv": [
+    14,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "chignon_coil"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4,
+    3.5,
+    -5.5
+   ],
+   "size": [
+    8,
+    1,
+    1
+   ],
+   "uv": [
+    22,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hairpin"
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "tex": "fam_wen_58",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -3,
+    -5.0,
+    3.5
+   ],
+   "size": [
+    1,
+    7,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "beard_moustache"
+  },
+  {
+   "part": "head",
+   "from": [
+    2,
+    -5.0,
+    3.5
+   ],
+   "size": [
+    1,
+    7,
+    1
+   ],
+   "uv": [
+    4,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "beard_moustache"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    2.0,
+    -5.0
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    8,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "band_tail_a",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    0.5,
+    2.0,
+    -5.0
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    12,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "band_tail_b",
+   "keep": 1
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -4.5,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    16,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "pendant",
+   "keep": 1
+  }
+ ]
+}

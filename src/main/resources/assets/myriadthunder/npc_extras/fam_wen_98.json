@@ -1,0 +1,179 @@
+{
+ "tex": "fam_wen_98",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "body",
+   "from": [
+    -3,
+    -10,
+    2
+   ],
+   "size": [
+    6,
+    6,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "belly"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1,
+    6,
+    -4.5
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    14,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "braid_root"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    0,
+    -5
+   ],
+   "size": [
+    3,
+    7,
+    1
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "braid_head"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -3,
+    -4
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    28,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -5,
+    -4
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    36,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -7,
+    -4
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    44,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -9,
+    -4
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    52,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -0.5,
+    -11,
+    -4
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    60,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.5,
+    6.5,
+    -2
+   ],
+   "size": [
+    2,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    8
+   ],
+   "inflate": 0.0,
+   "name": "hairpin"
+  }
+ ]
+}

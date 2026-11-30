@@ -1,0 +1,201 @@
+{
+ "tex": "fam_xuan_275",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -1,
+    6,
+    -4.5
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "braid_root"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    0,
+    -5
+   ],
+   "size": [
+    3,
+    7,
+    1
+   ],
+   "uv": [
+    6,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "braid_head"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -3,
+    -4
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    14,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -5,
+    -4
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    22,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -7,
+    -4
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    30,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -9,
+    -4
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    38,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -0.5,
+    -11,
+    -4
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    46,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    9.5,
+    -1.5
+   ],
+   "size": [
+    9,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    8
+   ],
+   "inflate": 0.0,
+   "name": "hairpin",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    -5.0,
+    9.5,
+    -1.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    20,
+    8
+   ],
+   "inflate": 0.0,
+   "name": "pin_head",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    4.0,
+    9.5,
+    -1.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    24,
+    8
+   ],
+   "inflate": 0.0,
+   "name": "pin_head",
+   "keep": 1
+  }
+ ]
+}

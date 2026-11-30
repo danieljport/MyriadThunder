@@ -1,0 +1,123 @@
+{
+ "tex": "fam_cui_45",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "body",
+   "from": [
+    1.5,
+    -10.5,
+    2
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "jade_cord"
+  },
+  {
+   "part": "body",
+   "from": [
+    1,
+    -13,
+    2
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    4,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "jade_knot"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1,
+    0,
+    -5
+   ],
+   "size": [
+    2,
+    3,
+    1
+   ],
+   "uv": [
+    10,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "tail_root"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    0.5,
+    -5.4
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    16,
+    0
+   ],
+   "inflate": 0.2,
+   "name": "hair_tie"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -11,
+    -3.0
+   ],
+   "size": [
+    3,
+    11,
+    1
+   ],
+   "uv": [
+    24,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "low_tail"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -4.5,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    32,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "pendant",
+   "keep": 1
+  }
+ ]
+}

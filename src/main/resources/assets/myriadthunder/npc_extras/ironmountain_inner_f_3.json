@@ -1,7 +1,7 @@
 {
- "tex": "ironmountain_inner_f",
+ "tex": "ironmountain_inner_f_3",
  "w": 64,
- "h": 64,
+ "h": 128,
  "slim": false,
  "cubes": [
   {
@@ -98,6 +98,44 @@
    ],
    "inflate": 0.0,
    "name": "crown_tie"
+  },
+  {
+   "part": "body",
+   "from": [
+    3.6,
+    -12.0,
+    1.6
+   ],
+   "size": [
+    1,
+    3,
+    2
+   ],
+   "uv": [
+    0,
+    64
+   ],
+   "inflate": 0.0,
+   "name": "token"
+  },
+  {
+   "part": "body",
+   "from": [
+    3.9,
+    -9.0,
+    1.6
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    6,
+    64
+   ],
+   "inflate": 0.0,
+   "name": "token_tassel"
   }
  ]
 }

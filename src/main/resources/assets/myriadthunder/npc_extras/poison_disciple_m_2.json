@@ -1,7 +1,7 @@
 {
- "tex": "poison_disciple_m",
+ "tex": "poison_disciple_m_2",
  "w": 64,
- "h": 64,
+ "h": 128,
  "slim": false,
  "cubes": [
   {
@@ -70,6 +70,63 @@
     9,
     0
    ]
+  },
+  {
+   "part": "body",
+   "from": [
+    2.4,
+    -10.6,
+    2.1
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    64
+   ],
+   "inflate": 0.0,
+   "name": "chain_link"
+  },
+  {
+   "part": "body",
+   "from": [
+    2.4,
+    -12.1,
+    2.1
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    4,
+    64
+   ],
+   "inflate": 0.0,
+   "name": "chain_link"
+  },
+  {
+   "part": "body",
+   "from": [
+    2.4,
+    -13.6,
+    2.1
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    8,
+    64
+   ],
+   "inflate": 0.0,
+   "name": "chain_link"
   }
  ]
 }

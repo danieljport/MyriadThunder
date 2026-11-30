@@ -1,7 +1,7 @@
 {
- "tex": "taijisword_inner_f",
+ "tex": "taijisword_inner_f_1",
  "w": 64,
- "h": 64,
+ "h": 128,
  "slim": false,
  "cubes": [
   {
@@ -155,6 +155,44 @@
    ],
    "inflate": 0.0,
    "name": "hair_band"
+  },
+  {
+   "part": "body",
+   "from": [
+    3.0,
+    -10.0,
+    2.1
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    64
+   ],
+   "inflate": 0.0,
+   "name": "knot_ring"
+  },
+  {
+   "part": "body",
+   "from": [
+    2.5,
+    -16.0,
+    2.1
+   ],
+   "size": [
+    2,
+    6,
+    1
+   ],
+   "uv": [
+    4,
+    64
+   ],
+   "inflate": 0.0,
+   "name": "knot_tassel"
   }
  ]
 }

@@ -1,0 +1,201 @@
+{
+ "tex": "fam_lei_70",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -0.5,
+    -7.5,
+    3.5
+   ],
+   "size": [
+    1,
+    8,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "beard_mid"
+  },
+  {
+   "part": "head",
+   "from": [
+    -2.5,
+    -5.5,
+    3.5
+   ],
+   "size": [
+    1,
+    6,
+    1
+   ],
+   "uv": [
+    4,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "beard_l"
+  },
+  {
+   "part": "head",
+   "from": [
+    1.5,
+    -5.5,
+    3.5
+   ],
+   "size": [
+    1,
+    6,
+    1
+   ],
+   "uv": [
+    8,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "beard_r"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    -1.0,
+    3.5
+   ],
+   "size": [
+    3,
+    2,
+    1
+   ],
+   "uv": [
+    12,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "beard_top"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    4,
+    -5
+   ],
+   "size": [
+    3,
+    2,
+    1
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "tied_knot"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    4.5,
+    -5.3
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    28,
+    0
+   ],
+   "inflate": 0.2,
+   "name": "hair_tie"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1,
+    0,
+    -5
+   ],
+   "size": [
+    2,
+    4,
+    1
+   ],
+   "uv": [
+    36,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "tied_tail"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    9.5,
+    -1.5
+   ],
+   "size": [
+    9,
+    1,
+    1
+   ],
+   "uv": [
+    42,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hairpin",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    -5.0,
+    9.5,
+    -1.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    9
+   ],
+   "inflate": 0.0,
+   "name": "pin_head",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    4.0,
+    9.5,
+    -1.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    4,
+    9
+   ],
+   "inflate": 0.0,
+   "name": "pin_head",
+   "keep": 1
+  }
+ ]
+}

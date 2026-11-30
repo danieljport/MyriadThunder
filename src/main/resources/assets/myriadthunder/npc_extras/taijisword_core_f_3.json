@@ -1,7 +1,7 @@
 {
- "tex": "taijisword_core_f",
+ "tex": "taijisword_core_f_3",
  "w": 64,
- "h": 128,
+ "h": 192,
  "slim": false,
  "cubes": [
   {
@@ -117,6 +117,159 @@
    ],
    "inflate": 0.0,
    "name": "hair_band"
+  },
+  {
+   "part": "head",
+   "from": [
+    -3.3,
+    4.0,
+    4.1
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "beard_brow_l",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "pivot": [
+    -1.8,
+    4.5,
+    4.6
+   ]
+  },
+  {
+   "part": "head",
+   "from": [
+    0.3,
+    4.0,
+    4.1
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    8,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "beard_brow_r",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "pivot": [
+    1.8,
+    4.5,
+    4.6
+   ]
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    3.0,
+    0.0
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    16,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "earring"
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    3.0,
+    0.0
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    20,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "earring"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -4.5,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    24,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "pendant"
+  },
+  {
+   "part": "body",
+   "from": [
+    2.6,
+    -10.0,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    30,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "sash_knot"
+  },
+  {
+   "part": "body",
+   "from": [
+    2.4,
+    -14.0,
+    2.1
+   ],
+   "size": [
+    1,
+    4,
+    1
+   ],
+   "uv": [
+    36,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "sash_end"
   }
  ]
 }

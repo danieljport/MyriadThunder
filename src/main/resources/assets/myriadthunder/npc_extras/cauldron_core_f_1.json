@@ -1,85 +1,9 @@
 {
- "tex": "cauldron_core_f",
+ "tex": "cauldron_core_f_1",
  "w": 64,
  "h": 128,
  "slim": false,
  "cubes": [
-  {
-   "part": "body",
-   "from": [
-    -2.5,
-    -1.5,
-    2.2
-   ],
-   "size": [
-    1,
-    1,
-    1
-   ],
-   "uv": [
-    54,
-    0
-   ],
-   "inflate": 0.2,
-   "name": "pill"
-  },
-  {
-   "part": "body",
-   "from": [
-    -0.5,
-    -1.5,
-    2.2
-   ],
-   "size": [
-    1,
-    1,
-    1
-   ],
-   "uv": [
-    58,
-    0
-   ],
-   "inflate": 0.2,
-   "name": "pill"
-  },
-  {
-   "part": "body",
-   "from": [
-    1.5,
-    -1.5,
-    2.2
-   ],
-   "size": [
-    1,
-    1,
-    1
-   ],
-   "uv": [
-    0,
-    10
-   ],
-   "inflate": 0.2,
-   "name": "pill"
-  },
-  {
-   "part": "body",
-   "from": [
-    -3.5,
-    -11,
-    2.1
-   ],
-   "size": [
-    1,
-    2,
-    1
-   ],
-   "uv": [
-    4,
-    10
-   ],
-   "inflate": 0.0,
-   "name": "vial"
-  },
   {
    "part": "head",
    "from": [

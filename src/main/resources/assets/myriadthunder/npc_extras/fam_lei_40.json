@@ -1,0 +1,86 @@
+{
+ "tex": "fam_lei_40",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -2.5,
+    1,
+    -6
+   ],
+   "size": [
+    5,
+    4,
+    2
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "chignon"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    2,
+    -6.6
+   ],
+   "size": [
+    3,
+    2,
+    1
+   ],
+   "uv": [
+    14,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "chignon_coil"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.5,
+    7.4,
+    1.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    22,
+    0
+   ],
+   "inflate": 0.1,
+   "name": "flower",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    3.0,
+    6.6,
+    1.0
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    28,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "leaf",
+   "keep": 1
+  }
+ ]
+}

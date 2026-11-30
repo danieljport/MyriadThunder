@@ -1,0 +1,125 @@
+{
+ "tex": "fam_zeng_14",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    2.5,
+    7,
+    1
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.1,
+   "name": "flower"
+  },
+  {
+   "part": "head",
+   "from": [
+    -2,
+    0.5,
+    -5.5
+   ],
+   "size": [
+    4,
+    3,
+    2
+   ],
+   "uv": [
+    6,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "low_knot"
+  },
+  {
+   "part": "head",
+   "from": [
+    -3,
+    1.5,
+    -5
+   ],
+   "size": [
+    6,
+    1,
+    1
+   ],
+   "uv": [
+    18,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hairpin"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    2.5,
+    0.0
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    32,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "earring",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    2.5,
+    0.0
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    36,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "earring",
+   "keep": 1
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -4.5,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "pendant",
+   "keep": 1
+  }
+ ]
+}

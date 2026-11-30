@@ -1,0 +1,27 @@
+{
+ "tex": "fam_shangguan_124",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "body",
+   "from": [
+    -3,
+    -10,
+    2
+   ],
+   "size": [
+    6,
+    6,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "belly"
+  }
+ ]
+}

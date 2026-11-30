@@ -1,0 +1,141 @@
+{
+ "tex": "fam_du_8",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -5,
+    -0.5,
+    -5
+   ],
+   "size": [
+    10,
+    3,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "collar_back"
+  },
+  {
+   "part": "head",
+   "from": [
+    -5,
+    -0.5,
+    -4
+   ],
+   "size": [
+    1,
+    3,
+    7
+   ],
+   "uv": [
+    22,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "collar_side"
+  },
+  {
+   "part": "head",
+   "from": [
+    4,
+    -0.5,
+    -4
+   ],
+   "size": [
+    1,
+    3,
+    7
+   ],
+   "uv": [
+    38,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "collar_side"
+  },
+  {
+   "part": "rarm",
+   "from": [
+    -2,
+    -13,
+    -2.5
+   ],
+   "size": [
+    1,
+    3,
+    5
+   ],
+   "uv": [
+    0,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "fan"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    8,
+    -2.5
+   ],
+   "size": [
+    3,
+    2,
+    5
+   ],
+   "uv": [
+    12,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "crown"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1,
+    10,
+    -1.5
+   ],
+   "size": [
+    2,
+    1,
+    3
+   ],
+   "uv": [
+    28,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "crown_ridge"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4,
+    9,
+    -0.5
+   ],
+   "size": [
+    8,
+    1,
+    1
+   ],
+   "uv": [
+    38,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "crown_pin"
+  }
+ ]
+}

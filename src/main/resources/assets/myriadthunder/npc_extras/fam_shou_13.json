@@ -1,0 +1,165 @@
+{
+ "tex": "fam_shou_13",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "rarm",
+   "from": [
+    -2,
+    -13,
+    -2.5
+   ],
+   "size": [
+    1,
+    3,
+    5
+   ],
+   "uv": [
+    20,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "fan"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    8,
+    -2.0
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "uv": [
+    32,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "bun"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.75,
+    8,
+    -2.25
+   ],
+   "size": [
+    3,
+    1,
+    3
+   ],
+   "uv": [
+    44,
+    10
+   ],
+   "inflate": 0.25,
+   "name": "knot_band"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    2.0,
+    -5.0
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    56,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "band_tail_a",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    0.5,
+    2.0,
+    -5.0
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    60,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "band_tail_b",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    -3.3,
+    4.0,
+    4.1
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    18
+   ],
+   "inflate": 0.0,
+   "name": "beard_brow_l",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "pivot": [
+    -1.8,
+    4.5,
+    4.6
+   ],
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    0.3,
+    4.0,
+    4.1
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    8,
+    18
+   ],
+   "inflate": 0.0,
+   "name": "beard_brow_r",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "pivot": [
+    1.8,
+    4.5,
+    4.6
+   ],
+   "keep": 1
+  }
+ ]
+}

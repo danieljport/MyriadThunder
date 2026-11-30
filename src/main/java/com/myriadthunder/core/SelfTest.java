@@ -55,6 +55,7 @@ public final class SelfTest {
 		com.myriadthunder.world.TreePeople.selfTest(SelfTest::check);   // WP-K: tree people's titles and names
 		LookCode.selfTest(SelfTest::check);                          // WP-L: looks
 		TreeAges.selfTest(SelfTest::check);                          // 2.5.1.8: the trees age alongside the player
+		com.myriadthunder.world.FamilySkins.selfTest(SelfTest::check);   // 2.5.1.16: every living person of the trees has a drawn skin
 		com.myriadthunder.world.FallenDisciples.selfTest(SelfTest::check);   // 2.5.1.9: fallen disciples
 		com.myriadthunder.world.Looks.selfTest(SelfTest::check);     // fix-looks: a group's tree people reserved up front
 		TrailRules.selfTest(SelfTest::check);                        // WP-T: trails

@@ -1,0 +1,200 @@
+{
+ "tex": "fam_du_27",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -5,
+    -0.5,
+    -5
+   ],
+   "size": [
+    10,
+    3,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "collar_back"
+  },
+  {
+   "part": "head",
+   "from": [
+    -5,
+    -0.5,
+    -4
+   ],
+   "size": [
+    1,
+    3,
+    7
+   ],
+   "uv": [
+    22,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "collar_side"
+  },
+  {
+   "part": "head",
+   "from": [
+    4,
+    -0.5,
+    -4
+   ],
+   "size": [
+    1,
+    3,
+    7
+   ],
+   "uv": [
+    38,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "collar_side"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    8,
+    -2.5
+   ],
+   "size": [
+    3,
+    2,
+    5
+   ],
+   "uv": [
+    0,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "crown"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1,
+    10,
+    -1.5
+   ],
+   "size": [
+    2,
+    1,
+    3
+   ],
+   "uv": [
+    16,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "crown_ridge"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4,
+    9,
+    -0.5
+   ],
+   "size": [
+    8,
+    1,
+    1
+   ],
+   "uv": [
+    26,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "crown_pin"
+  },
+  {
+   "part": "head",
+   "from": [
+    -3.5,
+    2.6,
+    4.2
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    44,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "beard_tip_l"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.5,
+    2.6,
+    4.2
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    48,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "beard_tip_r"
+  },
+  {
+   "part": "head",
+   "from": [
+    -3.8,
+    2.0,
+    3.3
+   ],
+   "size": [
+    1,
+    3,
+    1
+   ],
+   "uv": [
+    52,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "beard_brow_l",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    2.8,
+    2.0,
+    3.3
+   ],
+   "size": [
+    1,
+    3,
+    1
+   ],
+   "uv": [
+    56,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "beard_brow_r",
+   "keep": 1
+  }
+ ]
+}

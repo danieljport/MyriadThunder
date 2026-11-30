@@ -1,0 +1,201 @@
+{
+ "tex": "fam_xuan_281",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    2.5,
+    7,
+    1
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.1,
+   "name": "flower"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.6,
+    0,
+    0.5
+   ],
+   "size": [
+    2,
+    4,
+    2
+   ],
+   "uv": [
+    6,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "plait_root"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.6,
+    -2,
+    1
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    14,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "side_plait"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.6,
+    -4,
+    1
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    22,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "side_plait"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.6,
+    -6,
+    1
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    30,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "side_plait"
+  },
+  {
+   "part": "head",
+   "from": [
+    3.1,
+    -8,
+    1
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    38,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "side_plait"
+  },
+  {
+   "part": "head",
+   "from": [
+    3,
+    6.5,
+    -1
+   ],
+   "size": [
+    2,
+    1,
+    1
+   ],
+   "uv": [
+    42,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hairpin"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.6,
+    -4,
+    1.5
+   ],
+   "size": [
+    1,
+    8,
+    1
+   ],
+   "uv": [
+    48,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hair_lock_l",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    3.6,
+    -1,
+    1.5
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    52,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hair_lock_r",
+   "keep": 1
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -5.5,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    56,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "pendant",
+   "keep": 1
+  }
+ ]
+}

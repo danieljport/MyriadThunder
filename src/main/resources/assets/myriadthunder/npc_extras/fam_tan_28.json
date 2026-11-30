@@ -1,0 +1,202 @@
+{
+ "tex": "fam_tan_28",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "rarm",
+   "from": [
+    -2,
+    -13,
+    -2.5
+   ],
+   "size": [
+    1,
+    3,
+    5
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "fan"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.6,
+    0,
+    0.5
+   ],
+   "size": [
+    2,
+    4,
+    2
+   ],
+   "uv": [
+    12,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "plait_root"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.6,
+    -2,
+    1
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "side_plait"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.6,
+    -4,
+    1
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    28,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "side_plait"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.6,
+    -6,
+    1
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    36,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "side_plait"
+  },
+  {
+   "part": "head",
+   "from": [
+    3.1,
+    -8,
+    1
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    44,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "side_plait"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    2.0,
+    -5.0
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    48,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "band_tail_a",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    0.5,
+    2.0,
+    -5.0
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    52,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "band_tail_b",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    2.5,
+    0.0
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    56,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "earring",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    2.5,
+    0.0
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    60,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "earring",
+   "keep": 1
+  }
+ ]
+}

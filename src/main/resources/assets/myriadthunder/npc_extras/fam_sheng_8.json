@@ -1,0 +1,103 @@
+{
+ "tex": "fam_sheng_8",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "body",
+   "from": [
+    1.5,
+    -10.5,
+    2
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    20,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "jade_cord"
+  },
+  {
+   "part": "body",
+   "from": [
+    1,
+    -13,
+    2
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    24,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "jade_knot"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    7,
+    -1.5
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "uv": [
+    30,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "twin_bun"
+  },
+  {
+   "part": "head",
+   "from": [
+    1.5,
+    7,
+    -1.5
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "uv": [
+    42,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "twin_bun"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    8,
+    -0.5
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    54,
+    10
+   ],
+   "inflate": 0.1,
+   "name": "hairpin"
+  }
+ ]
+}

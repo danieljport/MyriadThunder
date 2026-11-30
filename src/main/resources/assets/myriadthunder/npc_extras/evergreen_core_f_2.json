@@ -1,199 +1,9 @@
 {
- "tex": "evergreen_core_f",
+ "tex": "evergreen_core_f_2",
  "w": 64,
- "h": 128,
+ "h": 192,
  "slim": false,
  "cubes": [
-  {
-   "part": "body",
-   "from": [
-    -4.6,
-    -9.0,
-    -0.5
-   ],
-   "size": [
-    1,
-    1,
-    1
-   ],
-   "uv": [
-    0,
-    0
-   ],
-   "inflate": 0.25,
-   "name": "wood_bead"
-  },
-  {
-   "part": "body",
-   "from": [
-    -4.6,
-    -10.6,
-    0.5
-   ],
-   "size": [
-    1,
-    1,
-    1
-   ],
-   "uv": [
-    4,
-    0
-   ],
-   "inflate": 0.25,
-   "name": "wood_bead"
-  },
-  {
-   "part": "body",
-   "from": [
-    -4.6,
-    -12.2,
-    -0.5
-   ],
-   "size": [
-    1,
-    1,
-    1
-   ],
-   "uv": [
-    8,
-    0
-   ],
-   "inflate": 0.25,
-   "name": "wood_bead"
-  },
-  {
-   "part": "body",
-   "from": [
-    -4.6,
-    -13.8,
-    0.5
-   ],
-   "size": [
-    1,
-    1,
-    1
-   ],
-   "uv": [
-    12,
-    0
-   ],
-   "inflate": 0.25,
-   "name": "wood_bead"
-  },
-  {
-   "part": "body",
-   "from": [
-    -4.6,
-    -15.4,
-    -0.5
-   ],
-   "size": [
-    1,
-    1,
-    1
-   ],
-   "uv": [
-    16,
-    0
-   ],
-   "inflate": 0.25,
-   "name": "wood_bead"
-  },
-  {
-   "part": "body",
-   "from": [
-    -4.6,
-    -17.0,
-    0.5
-   ],
-   "size": [
-    1,
-    1,
-    1
-   ],
-   "uv": [
-    20,
-    0
-   ],
-   "inflate": 0.25,
-   "name": "wood_bead"
-  },
-  {
-   "part": "body",
-   "from": [
-    3.6,
-    -9.0,
-    -0.5
-   ],
-   "size": [
-    1,
-    1,
-    1
-   ],
-   "uv": [
-    24,
-    0
-   ],
-   "inflate": 0.25,
-   "name": "wood_bead"
-  },
-  {
-   "part": "body",
-   "from": [
-    3.6,
-    -10.6,
-    0.5
-   ],
-   "size": [
-    1,
-    1,
-    1
-   ],
-   "uv": [
-    28,
-    0
-   ],
-   "inflate": 0.25,
-   "name": "wood_bead"
-  },
-  {
-   "part": "body",
-   "from": [
-    3.6,
-    -12.2,
-    -0.5
-   ],
-   "size": [
-    1,
-    1,
-    1
-   ],
-   "uv": [
-    32,
-    0
-   ],
-   "inflate": 0.25,
-   "name": "wood_bead"
-  },
-  {
-   "part": "body",
-   "from": [
-    3.6,
-    -13.8,
-    0.5
-   ],
-   "size": [
-    1,
-    1,
-    1
-   ],
-   "uv": [
-    36,
-    0
-   ],
-   "inflate": 0.25,
-   "name": "wood_bead"
-  },
   {
    "part": "head",
    "from": [
@@ -355,6 +165,44 @@
    ],
    "inflate": 0.2,
    "name": "gold_pin"
+  },
+  {
+   "part": "head",
+   "from": [
+    -3.8,
+    2.0,
+    3.3
+   ],
+   "size": [
+    1,
+    3,
+    1
+   ],
+   "uv": [
+    0,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "beard_brow_l"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.8,
+    2.0,
+    3.3
+   ],
+   "size": [
+    1,
+    3,
+    1
+   ],
+   "uv": [
+    4,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "beard_brow_r"
   }
  ]
 }

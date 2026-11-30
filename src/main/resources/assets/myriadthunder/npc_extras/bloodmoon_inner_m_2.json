@@ -1,7 +1,7 @@
 {
- "tex": "bloodmoon_inner_m",
+ "tex": "bloodmoon_inner_m_2",
  "w": 64,
- "h": 128,
+ "h": 192,
  "slim": false,
  "cubes": [
   {
@@ -117,6 +117,25 @@
    ],
    "inflate": 0.0,
    "name": "ribbon"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -4.5,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "pendant"
   }
  ]
 }

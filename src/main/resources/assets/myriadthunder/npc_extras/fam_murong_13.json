@@ -1,0 +1,124 @@
+{
+ "tex": "fam_murong_13",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    2.5,
+    7,
+    1
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    20,
+    10
+   ],
+   "inflate": 0.1,
+   "name": "flower"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    7,
+    -1.5
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "uv": [
+    26,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "twin_bun"
+  },
+  {
+   "part": "head",
+   "from": [
+    1.5,
+    7,
+    -1.5
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "uv": [
+    38,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "twin_bun"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    8,
+    -0.5
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    50,
+    10
+   ],
+   "inflate": 0.1,
+   "name": "hairpin"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    2.5,
+    0.0
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    58,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "earring",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    2.5,
+    0.0
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    16
+   ],
+   "inflate": 0.0,
+   "name": "earring",
+   "keep": 1
+  }
+ ]
+}

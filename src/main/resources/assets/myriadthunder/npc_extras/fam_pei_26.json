@@ -1,0 +1,295 @@
+{
+ "tex": "fam_pei_26",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "rarm",
+   "from": [
+    -3.5,
+    -9.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    5,
+    5
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "wide_sleeve"
+  },
+  {
+   "part": "rarm",
+   "from": [
+    -3.5,
+    -10.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "sleeve_edge"
+  },
+  {
+   "part": "larm",
+   "from": [
+    -1.5,
+    -9.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    5,
+    5
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "wide_sleeve"
+  },
+  {
+   "part": "larm",
+   "from": [
+    -1.5,
+    -10.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    0,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "sleeve_edge"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    6,
+    -1.5
+   ],
+   "size": [
+    9,
+    1,
+    1
+   ],
+   "uv": [
+    20,
+    10
+   ],
+   "inflate": 0.2,
+   "name": "hair_ribbon"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.6,
+    2.5,
+    -2
+   ],
+   "size": [
+    1,
+    4,
+    1
+   ],
+   "uv": [
+    40,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "ribbon_tail"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    1,
+    -5
+   ],
+   "size": [
+    3,
+    5,
+    1
+   ],
+   "uv": [
+    44,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "braid_root"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -3,
+    -5
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    52,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -5,
+    -5
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    0,
+    16
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -7,
+    -5
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    8,
+    16
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -9,
+    -5
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    16,
+    16
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -11,
+    -5
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    24,
+    16
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -0.5,
+    -13,
+    -5
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    32,
+    16
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    3.0,
+    0.0
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    36,
+    16
+   ],
+   "inflate": 0.0,
+   "name": "earring",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    3.0,
+    0.0
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    40,
+    16
+   ],
+   "inflate": 0.0,
+   "name": "earring",
+   "keep": 1
+  }
+ ]
+}

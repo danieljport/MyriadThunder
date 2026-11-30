@@ -1,0 +1,141 @@
+{
+ "tex": "fam_shangguan_4",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    8,
+    -2.5
+   ],
+   "size": [
+    3,
+    2,
+    5
+   ],
+   "uv": [
+    0,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "crown"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1,
+    10,
+    -1.5
+   ],
+   "size": [
+    2,
+    1,
+    3
+   ],
+   "uv": [
+    16,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "crown_ridge"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4,
+    9,
+    -0.5
+   ],
+   "size": [
+    8,
+    1,
+    1
+   ],
+   "uv": [
+    26,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "crown_pin"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    6,
+    -4.5
+   ],
+   "size": [
+    9,
+    2,
+    1
+   ],
+   "uv": [
+    44,
+    10
+   ],
+   "inflate": 0.1,
+   "name": "crown_braid"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    6,
+    3.5
+   ],
+   "size": [
+    9,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    17
+   ],
+   "inflate": 0.1,
+   "name": "crown_braid"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    6,
+    -3.5
+   ],
+   "size": [
+    1,
+    2,
+    7
+   ],
+   "uv": [
+    20,
+    17
+   ],
+   "inflate": 0.1,
+   "name": "crown_braid"
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    6,
+    -3.5
+   ],
+   "size": [
+    1,
+    2,
+    7
+   ],
+   "uv": [
+    36,
+    17
+   ],
+   "inflate": 0.1,
+   "name": "crown_braid"
+  }
+ ]
+}

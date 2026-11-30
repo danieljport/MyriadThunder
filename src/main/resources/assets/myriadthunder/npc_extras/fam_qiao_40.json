@@ -1,0 +1,256 @@
+{
+ "tex": "fam_qiao_40",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "rarm",
+   "from": [
+    -3.5,
+    0.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "broad_shoulder"
+  },
+  {
+   "part": "larm",
+   "from": [
+    -1.5,
+    0.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "broad_shoulder"
+  },
+  {
+   "part": "head",
+   "from": [
+    -2,
+    -4.5,
+    3.5
+   ],
+   "size": [
+    4,
+    5,
+    1
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "beard"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1,
+    -6,
+    3.5
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    50,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "beard_tip"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1,
+    6,
+    -4.5
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    56,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "braid_root"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    0,
+    -5
+   ],
+   "size": [
+    3,
+    7,
+    1
+   ],
+   "uv": [
+    0,
+    6
+   ],
+   "inflate": 0.0,
+   "name": "braid_head"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -3,
+    -4
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    8,
+    6
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -5,
+    -4
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    16,
+    6
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -7,
+    -4
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    24,
+    6
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -9,
+    -4
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    32,
+    6
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -0.5,
+    -11,
+    -4
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    40,
+    6
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.5,
+    6.5,
+    -2
+   ],
+   "size": [
+    2,
+    1,
+    1
+   ],
+   "uv": [
+    44,
+    6
+   ],
+   "inflate": 0.0,
+   "name": "hairpin"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -4.5,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    50,
+    6
+   ],
+   "inflate": 0.0,
+   "name": "pendant",
+   "keep": 1
+  }
+ ]
+}

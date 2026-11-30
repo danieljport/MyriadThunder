@@ -1,7 +1,7 @@
 {
- "tex": "dragon_inner_m",
+ "tex": "dragon_inner_m_3",
  "w": 64,
- "h": 128,
+ "h": 192,
  "slim": false,
  "cubes": [
   {
@@ -79,6 +79,63 @@
    ],
    "inflate": 0.0,
    "name": "ribbon"
+  },
+  {
+   "part": "body",
+   "from": [
+    -4.8,
+    -11.4,
+    1.0
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "pei_cord"
+  },
+  {
+   "part": "body",
+   "from": [
+    -5.2,
+    -14.2,
+    0.5
+   ],
+   "size": [
+    2,
+    3,
+    2
+   ],
+   "uv": [
+    4,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "pei"
+  },
+  {
+   "part": "body",
+   "from": [
+    -5.0,
+    -18.2,
+    0.8
+   ],
+   "size": [
+    1,
+    4,
+    1
+   ],
+   "uv": [
+    12,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "pei_tassel"
   }
  ]
 }

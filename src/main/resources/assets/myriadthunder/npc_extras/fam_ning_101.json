@@ -1,0 +1,84 @@
+{
+ "tex": "fam_ning_101",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "body",
+   "from": [
+    3.6,
+    -12,
+    0
+   ],
+   "size": [
+    1,
+    7,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "pipe"
+  },
+  {
+   "part": "body",
+   "from": [
+    3.6,
+    -12.5,
+    -0.5
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    4,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "pipe_bowl"
+  },
+  {
+   "part": "body",
+   "from": [
+    -3.5,
+    -10,
+    -3.0
+   ],
+   "size": [
+    7,
+    9,
+    1
+   ],
+   "uv": [
+    10,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hair_panel"
+  },
+  {
+   "part": "body",
+   "from": [
+    -2.5,
+    -13,
+    -3.0
+   ],
+   "size": [
+    5,
+    3,
+    1
+   ],
+   "uv": [
+    26,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hair_panel_tip"
+  }
+ ]
+}

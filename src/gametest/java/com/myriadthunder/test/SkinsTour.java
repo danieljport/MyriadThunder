@@ -41,6 +41,7 @@ final class SkinsTour {
 			}
 			for (String d : new String[]{"leader", "second", "elder_1", "elder_2"}) out.add(sect + "_" + d + "_drawn");
 		}
+		for (com.myriadthunder.core.FamilyTrees.Person p : com.myriadthunder.core.FamilyTrees.people()) if (p.a()) out.add("fam_" + p.i().replace(':', '_'));   // 2.5.1.16: the trees' people
 		return out;
 	}
 
@@ -72,7 +73,7 @@ final class SkinsTour {
 			say("%d skin names: %d missing textures, %d with a pieces file (%d of them with no cubes, so nothing drawn), %d without, baked in %.1f ms (%.3f ms each)%s", names.size(), missing, pieces, empty, noPieces, ms, ms / names.size(), res.substring(res.indexOf(" |") + 2));
 			ClientTests.check(missing == 0, missing + " skin textures or piece textures missing: " + res.substring(res.indexOf(" |") + 2));
 			ClientTests.check(empty <= 30, empty + " pieces files with no cubes (at most 30)");
-			ClientTests.check(noPieces == 2, noPieces + " skins without pieces (want 2: ironmountain_elder_2 and thunder_elder_1)");
+			ClientTests.check(noPieces >= 2 && noPieces <= 45, noPieces + " skins without pieces (2 drawn elders by design, and family people whose look has no piece)");
 			ClientTests.check(ms / names.size() < 5.0, String.format(Locale.ROOT, "pieces baked in %.3f ms each (at most 5)", ms / names.size()));
 
 			// who wears the drawn figures, and the fallen look
@@ -100,12 +101,14 @@ final class SkinsTour {
 
 			// the gallery
 			int X = 0, Y = 250, Z = 0;
-			server.runCommand(String.format(Locale.ROOT, "fill %d %d %d %d %d %d minecraft:smooth_stone", X - 12, Y - 1, Z - 8, X + 12, Y - 1, Z + 12));
+			server.runCommand(String.format(Locale.ROOT, "fill %d %d %d %d %d %d minecraft:smooth_stone", X - 12, Y - 1, Z - 8, X + 12, Y - 1, Z + 15));
 			server.runCommand("time set noon");
 			String[][] rows = {
 				{"thunder_leader_drawn", "thunder_second_drawn", "thunder_elder_1_drawn", "thunder_elder_2_drawn", "thunder_core_m", "thunder_inner_f", "thunder_disciple_m_2", "thunder_disciple_f_fallen"},
 				{"bagua_leader_drawn", "bagua_second_drawn", "bagua_core_m", "bagua_core_f", "bagua_inner_m_1", "bagua_inner_f_1", "bagua_disciple_m", "bagua_disciple_f_3"},
-				{"frost_leader_drawn", "frost_second_drawn", "frost_elder_1_drawn", "frost_elder_2_drawn", "frost_core_f", "frost_inner_m", "frost_disciple_f_1", "frost_disciple_m_fallen"}};
+				{"frost_leader_drawn", "frost_second_drawn", "frost_elder_1_drawn", "frost_elder_2_drawn", "frost_core_f", "frost_inner_m", "frost_disciple_f_1", "frost_disciple_m_fallen"},
+				// 2.5.1.16: people of the trees in their own drawn skins: House Xuan (the Emperor, his partner, the heir) and House Murong
+				{"fam_xuan_9", "fam_xuan_10", "fam_xuan_11", "fam_murong_6", "fam_murong_7", "fam_murong_8", "fam_murong_64", "fam_murong_72"}};
 			int n = server.computeOnServer(s -> {
 				ServerLevel lv = s.overworld();
 				int c = 0;
@@ -114,14 +117,16 @@ final class SkinsTour {
 					if (b == null) continue;
 					b.setNoAi(true); b.temp = true;
 					b.setSkin(rows[row][col]);
-					b.snapTo(X + 0.5 + (col - 3.5) * 1.3, Y, Z + 3.5 + row * 2.2, 180, 0); b.setYBodyRot(180f); b.setYHeadRot(180f);
+					float yaw = row == 3 ? 0f : 180f;   // the family row faces the camera behind
+						b.snapTo(X + 0.5 + (col - 3.5) * 1.3, Y, Z + 3.5 + row * 2.2, yaw, 0); b.setYBodyRot(yaw); b.setYHeadRot(yaw);
 					if (lv.addFreshEntity(b)) c++;
 				}
 				return c;
 			});
-			ClientTests.check(n == 24, n + " of 24 gallery bodies");
+			ClientTests.check(n == 32, n + " of 32 gallery bodies");
 			TownEdgeTour.shot(ctx, server, "skins-0-front", X + 0.5, Y + 2.6, Z - 4.5, 0, 14, 60);
-			TownEdgeTour.shot(ctx, server, "skins-1-back", X + 0.5, Y + 2.6, Z + 13.5, 180, 14, 30);
+			TownEdgeTour.shot(ctx, server, "skins-1-back", X + 0.5, Y + 2.6, Z + 16.5, 180, 14, 30);
+			TownEdgeTour.shot(ctx, server, "skins-3-family", X + 0.5, Y + 2.0, Z + 15.0, 180, 10, 30);
 			TownEdgeTour.shot(ctx, server, "skins-2-close", X - 2.4, Y + 1.7, Z + 0.6, 0, 8, 30);
 			int drawnWithPieces = ctx.computeOnClient(mc -> {
 				int c = 0;
@@ -129,7 +134,7 @@ final class SkinsTour {
 				return c;
 			});
 			say("gallery: %d bodies, %d with 3D pieces on the client", n, drawnWithPieces);
-			ClientTests.check(drawnWithPieces >= 20, drawnWithPieces + " gallery bodies with pieces (at least 20)");
+			ClientTests.check(drawnWithPieces >= 27, drawnWithPieces + " gallery bodies with pieces (at least 27)");
 			server.runCommand("gamemode creative @p");
 			if (!fails.isEmpty()) throw new AssertionError("[skins] " + fails);
 			say("done");

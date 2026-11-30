@@ -1,0 +1,103 @@
+{
+ "tex": "fam_dugu_42",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "body",
+   "from": [
+    -4.5,
+    -8,
+    -3
+   ],
+   "size": [
+    9,
+    8,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "short_cape"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1,
+    0,
+    -5
+   ],
+   "size": [
+    2,
+    3,
+    1
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "tail_root"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    0.5,
+    -5.4
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    26,
+    0
+   ],
+   "inflate": 0.2,
+   "name": "hair_tie"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -11,
+    -3.0
+   ],
+   "size": [
+    3,
+    11,
+    1
+   ],
+   "uv": [
+    34,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "low_tail"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.5,
+    6.5,
+    -2
+   ],
+   "size": [
+    2,
+    1,
+    1
+   ],
+   "uv": [
+    42,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hairpin"
+  }
+ ]
+}

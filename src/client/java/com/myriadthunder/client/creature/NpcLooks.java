@@ -108,7 +108,9 @@ public final class NpcLooks {
 		if (sid == null) { sid = SKIN_IDS.size(); SKIN_IDS.put(skin, sid); }
 		long key = (long) sid << 32 | (code & 0xFFFFFFFFL);
 		Look e = CACHE.get(key);
-		if (e == null && budget > 0 && ready() && (!LookCode.tree(code) || LookCode.ready())) {
+		boolean drawn = skin.startsWith("fam_");   // 2.5.1.16: a person of the trees wears a drawn skin; only their height applies
+		if (drawn) e = null;
+		else if (e == null && budget > 0 && ready() && (!LookCode.tree(code) || LookCode.ready())) {
 			budget--;
 			long c0 = System.nanoTime();
 			e = make(state.texture, code, state.slim);

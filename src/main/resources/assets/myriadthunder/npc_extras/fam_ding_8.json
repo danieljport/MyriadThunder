@@ -1,0 +1,316 @@
+{
+ "tex": "fam_ding_8",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "rarm",
+   "from": [
+    -3.5,
+    -9.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    5,
+    5
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "wide_sleeve"
+  },
+  {
+   "part": "rarm",
+   "from": [
+    -3.5,
+    -10.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "sleeve_edge"
+  },
+  {
+   "part": "larm",
+   "from": [
+    -1.5,
+    -9.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    5,
+    5
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "wide_sleeve"
+  },
+  {
+   "part": "larm",
+   "from": [
+    -1.5,
+    -10.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    0,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "sleeve_edge"
+  },
+  {
+   "part": "body",
+   "from": [
+    -3,
+    -10,
+    2
+   ],
+   "size": [
+    6,
+    6,
+    1
+   ],
+   "uv": [
+    20,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "belly"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    2,
+    0.5
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    34,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "earring"
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    2,
+    0.5
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    38,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "earring"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.6,
+    0,
+    0.5
+   ],
+   "size": [
+    2,
+    4,
+    2
+   ],
+   "uv": [
+    42,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "plait_root"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.6,
+    -2,
+    1
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    50,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "side_plait"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.6,
+    -4,
+    1
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    0,
+    17
+   ],
+   "inflate": 0.0,
+   "name": "side_plait"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.6,
+    -6,
+    1
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    8,
+    17
+   ],
+   "inflate": 0.0,
+   "name": "side_plait"
+  },
+  {
+   "part": "head",
+   "from": [
+    3.1,
+    -8,
+    1
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    16,
+    17
+   ],
+   "inflate": 0.0,
+   "name": "side_plait"
+  },
+  {
+   "part": "head",
+   "from": [
+    -3.3,
+    4.0,
+    4.1
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    20,
+    17
+   ],
+   "inflate": 0.0,
+   "name": "beard_brow_l",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "pivot": [
+    -1.8,
+    4.5,
+    4.6
+   ],
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    0.3,
+    4.0,
+    4.1
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    28,
+    17
+   ],
+   "inflate": 0.0,
+   "name": "beard_brow_r",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "pivot": [
+    1.8,
+    4.5,
+    4.6
+   ],
+   "keep": 1
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -4.5,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    36,
+    17
+   ],
+   "inflate": 0.0,
+   "name": "pendant",
+   "keep": 1
+  }
+ ]
+}

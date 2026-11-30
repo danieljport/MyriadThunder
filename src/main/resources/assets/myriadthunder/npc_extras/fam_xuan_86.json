@@ -1,0 +1,84 @@
+{
+ "tex": "fam_xuan_86",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    6,
+    -1.5
+   ],
+   "size": [
+    9,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.2,
+   "name": "hair_ribbon"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.6,
+    2.5,
+    -2
+   ],
+   "size": [
+    1,
+    4,
+    1
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "ribbon_tail"
+  },
+  {
+   "part": "body",
+   "from": [
+    -3.5,
+    -10,
+    -3.0
+   ],
+   "size": [
+    7,
+    9,
+    1
+   ],
+   "uv": [
+    24,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hair_panel"
+  },
+  {
+   "part": "body",
+   "from": [
+    -2.5,
+    -13,
+    -3.0
+   ],
+   "size": [
+    5,
+    3,
+    1
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hair_panel_tip"
+  }
+ ]
+}

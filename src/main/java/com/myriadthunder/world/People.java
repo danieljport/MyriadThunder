@@ -151,6 +151,8 @@ public final class People {
 	static String skin(WorldData.Site s, Roster.Member m) {
 		String g = m.female ? "f" : "m";
 		if (s.kind.equals("charter")) { String k = CharterCourts.skin(s, m); if (k != null) return k; }   // 2.5.1.7
+		// 2.5.1.16: a person of the family trees wears their own drawn skin everywhere but in a sect, where the sect's robes rule
+		if (m.pid != null && !s.kind.equals("sect") && !s.kind.equals("camp")) { String k = FamilySkins.of(m.pid); if (k != null) return k; }
 		if (s.kind.equals("sect")) {
 			String drawn = drawn(s, m);   // 2.5.1.9: the hand-drawn leaders and elders
 			if (drawn != null) return drawn;

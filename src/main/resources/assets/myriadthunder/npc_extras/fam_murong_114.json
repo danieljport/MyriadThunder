@@ -1,0 +1,46 @@
+{
+ "tex": "fam_murong_114",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -2,
+    -4.5,
+    3.5
+   ],
+   "size": [
+    4,
+    5,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "beard"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1,
+    -6,
+    3.5
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    10,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "beard_tip"
+  }
+ ]
+}

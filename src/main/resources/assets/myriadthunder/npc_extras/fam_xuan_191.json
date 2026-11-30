@@ -1,0 +1,86 @@
+{
+ "tex": "fam_xuan_191",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -2,
+    0.5,
+    -5.5
+   ],
+   "size": [
+    4,
+    3,
+    2
+   ],
+   "uv": [
+    34,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "low_knot"
+  },
+  {
+   "part": "head",
+   "from": [
+    -3,
+    1.5,
+    -5
+   ],
+   "size": [
+    6,
+    1,
+    1
+   ],
+   "uv": [
+    46,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "hairpin"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    2.5,
+    0.0
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    60,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "earring",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    2.5,
+    0.0
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    17
+   ],
+   "inflate": 0.0,
+   "name": "earring",
+   "keep": 1
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "tex": "fam_tian_26",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "rarm",
+   "from": [
+    -2,
+    -13,
+    -2.5
+   ],
+   "size": [
+    1,
+    3,
+    5
+   ],
+   "uv": [
+    20,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "fan"
+  },
+  {
+   "part": "body",
+   "from": [
+    -3.5,
+    -10,
+    -3.0
+   ],
+   "size": [
+    7,
+    9,
+    1
+   ],
+   "uv": [
+    32,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "hair_panel"
+  },
+  {
+   "part": "body",
+   "from": [
+    -2.5,
+    -13,
+    -3.0
+   ],
+   "size": [
+    5,
+    3,
+    1
+   ],
+   "uv": [
+    48,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "hair_panel_tip"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    2.5,
+    0.0
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    60,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "earring",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    2.5,
+    0.0
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    20
+   ],
+   "inflate": 0.0,
+   "name": "earring",
+   "keep": 1
+  }
+ ]
+}

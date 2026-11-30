@@ -5,44 +5,6 @@
  "slim": false,
  "cubes": [
   {
-   "part": "larm",
-   "from": [
-    3,
-    -4,
-    -1
-   ],
-   "size": [
-    1,
-    5,
-    1
-   ],
-   "uv": [
-    0,
-    0
-   ],
-   "inflate": 0.0,
-   "name": "ribbon_tail"
-  },
-  {
-   "part": "larm",
-   "from": [
-    3,
-    -4,
-    1
-   ],
-   "size": [
-    1,
-    3,
-    1
-   ],
-   "uv": [
-    4,
-    0
-   ],
-   "inflate": 0.0,
-   "name": "ribbon_tail"
-  },
-  {
    "part": "head",
    "from": [
     -1.5,
@@ -117,44 +79,6 @@
    ],
    "inflate": 0.0,
    "name": "ribbon"
-  },
-  {
-   "part": "body",
-   "from": [
-    -3.0,
-    -10,
-    -3.0
-   ],
-   "size": [
-    6,
-    9,
-    1
-   ],
-   "uv": [
-    32,
-    0
-   ],
-   "inflate": 0.0,
-   "name": "hair_panel"
-  },
-  {
-   "part": "body",
-   "from": [
-    -2.0,
-    -13,
-    -3.0
-   ],
-   "size": [
-    4,
-    3,
-    1
-   ],
-   "uv": [
-    46,
-    0
-   ],
-   "inflate": 0.0,
-   "name": "hair_panel_tip"
   },
   {
    "part": "head",

@@ -1,9 +1,66 @@
 {
- "tex": "cauldron_disciple_f",
+ "tex": "cauldron_disciple_f_1",
  "w": 64,
- "h": 128,
+ "h": 192,
  "slim": false,
  "cubes": [
+  {
+   "part": "body",
+   "from": [
+    -0.5,
+    -1.5,
+    2.2
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.2,
+   "name": "pill"
+  },
+  {
+   "part": "body",
+   "from": [
+    -3.5,
+    -11,
+    2.1
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    4,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "vial"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.9,
+    -11,
+    2.1
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    8,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "vial"
+  },
   {
    "part": "head",
    "from": [
@@ -212,6 +269,25 @@
    ],
    "inflate": 0.0,
    "name": "tassel"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -5.5,
+    2.0
+   ],
+   "size": [
+    3,
+    3,
+    1
+   ],
+   "uv": [
+    0,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "medal"
   }
  ]
 }

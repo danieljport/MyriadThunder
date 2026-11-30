@@ -1,0 +1,219 @@
+{
+ "tex": "fam_ouyang_52",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "body",
+   "from": [
+    -4.5,
+    -8,
+    -3
+   ],
+   "size": [
+    9,
+    8,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "short_cape"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    1,
+    -5
+   ],
+   "size": [
+    3,
+    5,
+    1
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "braid_root"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -3,
+    -5
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    28,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -5,
+    -5
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    36,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -7,
+    -5
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    44,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -9,
+    -5
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    52,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.0,
+    -11,
+    -5
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    0,
+    9
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "body",
+   "from": [
+    -0.5,
+    -13,
+    -5
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    8,
+    9
+   ],
+   "inflate": 0.0,
+   "name": "braid"
+  },
+  {
+   "part": "head",
+   "from": [
+    -3,
+    6.5,
+    -4.6
+   ],
+   "size": [
+    6,
+    1,
+    1
+   ],
+   "uv": [
+    12,
+    9
+   ],
+   "inflate": 0.0,
+   "name": "hairpin"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    3.0,
+    0.0
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    26,
+    9
+   ],
+   "inflate": 0.0,
+   "name": "earring",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    3.0,
+    0.0
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    30,
+    9
+   ],
+   "inflate": 0.0,
+   "name": "earring",
+   "keep": 1
+  }
+ ]
+}

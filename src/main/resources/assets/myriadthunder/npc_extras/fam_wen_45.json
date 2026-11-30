@@ -1,0 +1,181 @@
+{
+ "tex": "fam_wen_45",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "rarm",
+   "from": [
+    -3.5,
+    0.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "broad_shoulder"
+  },
+  {
+   "part": "larm",
+   "from": [
+    -1.5,
+    0.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    5
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "broad_shoulder"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    1,
+    -5
+   ],
+   "size": [
+    3,
+    6,
+    1
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "tail_lock"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    6,
+    -5
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    48,
+    0
+   ],
+   "inflate": 0.3,
+   "name": "hair_tie"
+  },
+  {
+   "part": "body",
+   "from": [
+    -3.0,
+    -10,
+    -3.0
+   ],
+   "size": [
+    6,
+    9,
+    1
+   ],
+   "uv": [
+    0,
+    7
+   ],
+   "inflate": 0.0,
+   "name": "hair_panel"
+  },
+  {
+   "part": "body",
+   "from": [
+    -2.0,
+    -13,
+    -3.0
+   ],
+   "size": [
+    4,
+    3,
+    1
+   ],
+   "uv": [
+    14,
+    7
+   ],
+   "inflate": 0.0,
+   "name": "hair_panel_tip"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    7,
+    -4.5
+   ],
+   "size": [
+    3,
+    2,
+    2
+   ],
+   "uv": [
+    24,
+    7
+   ],
+   "inflate": 0.0,
+   "name": "tail_root"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    2.0,
+    -5.0
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    34,
+    7
+   ],
+   "inflate": 0.0,
+   "name": "band_tail_a",
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    0.5,
+    2.0,
+    -5.0
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    38,
+    7
+   ],
+   "inflate": 0.0,
+   "name": "band_tail_b",
+   "keep": 1
+  }
+ ]
+}

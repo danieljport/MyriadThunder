@@ -1,0 +1,46 @@
+{
+ "tex": "fam_xuan_159",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -3.5,
+    2.6,
+    4.2
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "beard_tip_l"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.5,
+    2.6,
+    4.2
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    4,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "beard_tip_r"
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "tex": "fam_yue_10",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "body",
+   "from": [
+    -4.6,
+    -9,
+    -0.5
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    20,
+    10
+   ],
+   "inflate": 0.1,
+   "name": "key_ring"
+  },
+  {
+   "part": "body",
+   "from": [
+    -4.8,
+    -11,
+    -0.6
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    26,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "key"
+  },
+  {
+   "part": "body",
+   "from": [
+    -4.8,
+    -11,
+    0.4
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    30,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "key"
+  },
+  {
+   "part": "body",
+   "from": [
+    -4.8,
+    -11,
+    1.0
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    34,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "key"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    4,
+    -5
+   ],
+   "size": [
+    3,
+    2,
+    1
+   ],
+   "uv": [
+    38,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "tied_knot"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    4.5,
+    -5.3
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    46,
+    10
+   ],
+   "inflate": 0.2,
+   "name": "hair_tie"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1,
+    0,
+    -5
+   ],
+   "size": [
+    2,
+    4,
+    1
+   ],
+   "uv": [
+    54,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "tied_tail"
+  },
+  {
+   "part": "head",
+   "from": [
+    -3,
+    5,
+    -4.6
+   ],
+   "size": [
+    6,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    16
+   ],
+   "inflate": 0.0,
+   "name": "hairpin"
+  }
+ ]
+}

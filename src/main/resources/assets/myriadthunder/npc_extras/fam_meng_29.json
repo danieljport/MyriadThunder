@@ -1,0 +1,84 @@
+{
+ "tex": "fam_meng_29",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -1,
+    -1.5,
+    3.5
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "beard_tuft"
+  },
+  {
+   "part": "head",
+   "from": [
+    -2,
+    8,
+    -2
+   ],
+   "size": [
+    4,
+    3,
+    4
+   ],
+   "uv": [
+    6,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "crown_knot"
+  },
+  {
+   "part": "head",
+   "from": [
+    -2.25,
+    8,
+    -2.25
+   ],
+   "size": [
+    4,
+    1,
+    4
+   ],
+   "uv": [
+    22,
+    0
+   ],
+   "inflate": 0.25,
+   "name": "knot_band"
+  },
+  {
+   "part": "head",
+   "from": [
+    -3.5,
+    9.5,
+    -0.5
+   ],
+   "size": [
+    7,
+    1,
+    1
+   ],
+   "uv": [
+    38,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hairpin"
+  }
+ ]
+}

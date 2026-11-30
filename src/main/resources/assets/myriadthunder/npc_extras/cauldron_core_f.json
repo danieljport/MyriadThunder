@@ -1,7 +1,7 @@
 {
  "tex": "cauldron_core_f",
  "w": 64,
- "h": 128,
+ "h": 192,
  "slim": false,
  "cubes": [
   {
@@ -288,6 +288,25 @@
    ],
    "inflate": 0.0,
    "name": "tassel"
+  },
+  {
+   "part": "body",
+   "from": [
+    1.0,
+    -3.4,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "brooch"
   }
  ]
 }

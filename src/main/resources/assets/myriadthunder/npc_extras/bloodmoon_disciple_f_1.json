@@ -1,7 +1,7 @@
 {
- "tex": "bloodmoon_disciple_f",
+ "tex": "bloodmoon_disciple_f_1",
  "w": 64,
- "h": 128,
+ "h": 192,
  "slim": false,
  "cubes": [
   {
@@ -60,6 +60,63 @@
    ],
    "inflate": 0.0,
    "name": "hood_peak"
+  },
+  {
+   "part": "body",
+   "from": [
+    -2.0,
+    -5.2,
+    2.0
+   ],
+   "size": [
+    1,
+    3,
+    1
+   ],
+   "uv": [
+    0,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "fang_l"
+  },
+  {
+   "part": "body",
+   "from": [
+    -0.5,
+    -6.2,
+    2.0
+   ],
+   "size": [
+    1,
+    4,
+    1
+   ],
+   "uv": [
+    4,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "fang_c"
+  },
+  {
+   "part": "body",
+   "from": [
+    1.0,
+    -5.2,
+    2.0
+   ],
+   "size": [
+    1,
+    3,
+    1
+   ],
+   "uv": [
+    8,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "fang_r"
   }
  ]
 }

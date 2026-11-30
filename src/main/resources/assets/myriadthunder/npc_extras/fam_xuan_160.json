@@ -1,0 +1,144 @@
+{
+ "tex": "fam_xuan_160",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -1,
+    0,
+    -5
+   ],
+   "size": [
+    2,
+    3,
+    1
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "tail_root"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    0.5,
+    -5.4
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    46,
+    0
+   ],
+   "inflate": 0.2,
+   "name": "hair_tie"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -11,
+    -3.0
+   ],
+   "size": [
+    3,
+    11,
+    1
+   ],
+   "uv": [
+    54,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "low_tail"
+  },
+  {
+   "part": "head",
+   "from": [
+    2.5,
+    6.5,
+    -2
+   ],
+   "size": [
+    2,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    12
+   ],
+   "inflate": 0.0,
+   "name": "hairpin"
+  },
+  {
+   "part": "head",
+   "from": [
+    -3.3,
+    4.0,
+    4.1
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    6,
+    12
+   ],
+   "inflate": 0.0,
+   "name": "beard_brow_l",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "pivot": [
+    -1.8,
+    4.5,
+    4.6
+   ],
+   "keep": 1
+  },
+  {
+   "part": "head",
+   "from": [
+    0.3,
+    4.0,
+    4.1
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    14,
+    12
+   ],
+   "inflate": 0.0,
+   "name": "beard_brow_r",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "pivot": [
+    1.8,
+    4.5,
+    4.6
+   ],
+   "keep": 1
+  }
+ ]
+}

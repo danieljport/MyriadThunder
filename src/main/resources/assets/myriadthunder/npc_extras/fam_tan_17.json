@@ -1,0 +1,84 @@
+{
+ "tex": "fam_tan_17",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -3.5,
+    8,
+    -1
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "tuft"
+  },
+  {
+   "part": "head",
+   "from": [
+    -3.5,
+    8,
+    -1
+   ],
+   "size": [
+    2,
+    1,
+    2
+   ],
+   "uv": [
+    8,
+    0
+   ],
+   "inflate": 0.2,
+   "name": "tuft_tie"
+  },
+  {
+   "part": "head",
+   "from": [
+    1.5,
+    8,
+    -1
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    16,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "tuft"
+  },
+  {
+   "part": "head",
+   "from": [
+    1.5,
+    8,
+    -1
+   ],
+   "size": [
+    2,
+    1,
+    2
+   ],
+   "uv": [
+    24,
+    0
+   ],
+   "inflate": 0.2,
+   "name": "tuft_tie"
+  }
+ ]
+}

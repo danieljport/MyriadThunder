@@ -1,7 +1,7 @@
 {
- "tex": "poison_core_f",
+ "tex": "poison_core_f_1",
  "w": 64,
- "h": 128,
+ "h": 192,
  "slim": false,
  "cubes": [
   {
@@ -212,6 +212,82 @@
    ],
    "inflate": 0.3,
    "name": "flower_pin"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -5.5,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "pendant"
+  },
+  {
+   "part": "body",
+   "from": [
+    2.4,
+    -10.6,
+    2.1
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    6,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "chain_link"
+  },
+  {
+   "part": "body",
+   "from": [
+    2.4,
+    -12.1,
+    2.1
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    10,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "chain_link"
+  },
+  {
+   "part": "body",
+   "from": [
+    2.4,
+    -13.6,
+    2.1
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    14,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "chain_link"
   }
  ]
 }

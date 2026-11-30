@@ -1,0 +1,27 @@
+{
+ "tex": "fam_murong_63",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "body",
+   "from": [
+    -4.5,
+    -8,
+    -3
+   ],
+   "size": [
+    9,
+    8,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "short_cape"
+  }
+ ]
+}

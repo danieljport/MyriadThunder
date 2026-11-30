@@ -1,7 +1,7 @@
 {
- "tex": "ironmountain_core_f",
+ "tex": "ironmountain_core_f_2",
  "w": 64,
- "h": 128,
+ "h": 192,
  "slim": false,
  "cubes": [
   {
@@ -98,6 +98,101 @@
    ],
    "inflate": 0.0,
    "name": "crown_tie"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    2.5,
+    0.0
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "earring"
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    2.5,
+    0.0
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    4,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "earring"
+  },
+  {
+   "part": "body",
+   "from": [
+    -5,
+    -2.2,
+    -3
+   ],
+   "size": [
+    10,
+    2,
+    6
+   ],
+   "uv": [
+    8,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "fur_collar"
+  },
+  {
+   "part": "body",
+   "from": [
+    2.6,
+    -10.0,
+    2.0
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    40,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "sash_knot"
+  },
+  {
+   "part": "body",
+   "from": [
+    2.4,
+    -14.0,
+    2.1
+   ],
+   "size": [
+    1,
+    4,
+    1
+   ],
+   "uv": [
+    46,
+    128
+   ],
+   "inflate": 0.0,
+   "name": "sash_end"
   }
  ]
 }
