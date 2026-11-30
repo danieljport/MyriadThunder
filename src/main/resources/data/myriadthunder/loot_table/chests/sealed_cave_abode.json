@@ -1,0 +1,90 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "myriadthunder:method_scroll",
+          "weight": 35,
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "myriadthunder:grade": 1,
+                "minecraft:rarity": "uncommon"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "myriadthunder:method_scroll",
+          "weight": 40,
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "myriadthunder:grade": 2,
+                "minecraft:rarity": "rare"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "myriadthunder:method_scroll",
+          "weight": 20,
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "myriadthunder:grade": 3,
+                "minecraft:rarity": "epic"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "myriadthunder:method_scroll",
+          "weight": 5,
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "myriadthunder:grade": 4,
+                "minecraft:rarity": "epic"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 0,
+        "max": 2
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "myriadthunder:method_fragment",
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "random_sequence": "myriadthunder:chests/sealed_cave_abode"
+}

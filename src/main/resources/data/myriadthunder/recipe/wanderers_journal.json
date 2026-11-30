@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:compass",
+    "minecraft:string"
+  ],
+  "result": {
+    "id": "myriadthunder:wanderers_journal",
+    "count": 1
+  }
+}

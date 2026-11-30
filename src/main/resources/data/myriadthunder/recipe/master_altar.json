@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "L": "minecraft:lapis_lazuli",
+    "B": "minecraft:stone_bricks"
+  },
+  "pattern": [
+    "G G",
+    "BLB",
+    "BBB"
+  ],
+  "result": {
+    "id": "myriadthunder:master_altar"
+  }
+}

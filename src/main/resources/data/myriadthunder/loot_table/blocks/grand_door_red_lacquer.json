@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "myriadthunder:blocks/grand_door_red_lacquer",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "myriadthunder:grand_door_red_lacquer"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:survives_explosion"
+          },
+          {
+            "type": "minecraft:match_block",
+            "blocks": "myriadthunder:grand_door_red_lacquer",
+            "state": {
+              "px": "0",
+              "py": "0"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

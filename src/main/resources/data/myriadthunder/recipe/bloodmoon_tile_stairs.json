@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "T": "myriadthunder:bloodmoon_tile"
+  },
+  "pattern": [
+    "T  ",
+    "TT ",
+    "TTT"
+  ],
+  "result": {
+    "id": "myriadthunder:bloodmoon_tile_stairs",
+    "count": 4
+  }
+}

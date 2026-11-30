@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "myriadthunder",
+  "version": "${version}",
+  "name": "Myriad Thunder",
+  "description": "A xianxia cultivation journey: gather Qi, temper your foundation, brew pills, survive heavenly tribulations and face your heart demon on the martial path, from Mortal to True Immortal.",
+  "authors": ["Daniel"],
+  "license": "All rights reserved",
+  "icon": "assets/myriadthunder/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.myriadthunder.MyriadThunder"],
+    "client": ["com.myriadthunder.client.MyriadThunderClient", "com.myriadthunder.client.fx.V6ClientInit"]
+  },
+  "mixins": ["myriadthunder.mixins.json", "myriadthunder.perf.mixins.json", {"config": "myriadthunder.client.mixins.json", "environment": "client"}],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

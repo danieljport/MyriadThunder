@@ -1,0 +1,16 @@
+{
+  "block.myriadthunder.tall_door_dark_oak": "Tall Dark Oak Door",
+  "block.myriadthunder.grand_door_dark_oak": "Grand Dark Oak Door",
+  "block.myriadthunder.tall_door_spruce": "Tall Spruce Door",
+  "block.myriadthunder.grand_door_spruce": "Grand Spruce Door",
+  "block.myriadthunder.tall_door_cherry": "Tall Cherry Door",
+  "block.myriadthunder.grand_door_cherry": "Grand Cherry Door",
+  "block.myriadthunder.tall_door_red_lacquer": "Tall Red Lacquer Door",
+  "block.myriadthunder.grand_door_red_lacquer": "Grand Red Lacquer Door",
+  "block.myriadthunder.colossal_gate_red_lacquer": "Colossal Red Lacquer Gate",
+  "block.myriadthunder.colossal_gate_bronze": "Colossal Bronze Gate",
+  "block.myriadthunder.colossal_gate_stone": "Colossal Stone Gate",
+  "myriadthunder.large_door.tall.desc": "A door three blocks high. Set two side by side for a double door.",
+  "myriadthunder.large_door.grand.desc": "A grand hall door four blocks high and two wide. Set two side by side.",
+  "myriadthunder.large_door.colossal.desc": "The leaf of a sect's great gate. It swings open slowly, as one."
+}

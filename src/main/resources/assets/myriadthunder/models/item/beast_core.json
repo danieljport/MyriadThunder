@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "myriadthunder:item/beast_core",
+    "layer1": "myriadthunder:item/tier_pip"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "myriadthunder:block/dragon_tile",
+    "top": "myriadthunder:block/dragon_tile",
+    "side": "myriadthunder:block/dragon_tile"
+  }
+}

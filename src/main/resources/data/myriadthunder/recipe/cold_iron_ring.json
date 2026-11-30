@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": "myriadthunder:cold_iron_ingot",
+    "Q": "myriadthunder:qi_crystal_lowest"
+  },
+  "pattern": [
+    "QI ",
+    "I I",
+    " I "
+  ],
+  "result": {
+    "id": "myriadthunder:cold_iron_ring",
+    "count": 1
+  }
+}

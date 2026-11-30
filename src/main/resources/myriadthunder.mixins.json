@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.myriadthunder.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "LivingEntityMixin",
+    "PlayerFoodMixin",
+    "FoodDataMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

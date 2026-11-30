@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "myriadthunder:block/sword_paving_slab"
+    },
+    "type=top": {
+      "model": "myriadthunder:block/sword_paving_slab_top"
+    },
+    "type=double": {
+      "model": "myriadthunder:block/sword_paving"
+    }
+  }
+}

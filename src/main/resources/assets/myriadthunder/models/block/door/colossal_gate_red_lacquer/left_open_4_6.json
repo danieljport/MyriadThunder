@@ -1,0 +1,77 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "leaf": "myriadthunder:block/colossal_gate_red_lacquer",
+    "particle": "myriadthunder:block/colossal_gate_red_lacquer"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        3,
+        16,
+        16
+      ],
+      "faces": {
+        "east": {
+          "texture": "#leaf",
+          "uv": [
+            12.8,
+            0.0,
+            16.0,
+            2.2857142857142856
+          ]
+        },
+        "west": {
+          "texture": "#leaf",
+          "uv": [
+            16.0,
+            0.0,
+            12.8,
+            2.2857142857142856
+          ]
+        },
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            0.0,
+            0.6,
+            2.2857142857142856
+          ]
+        },
+        "north": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            0.0,
+            0.6,
+            2.2857142857142856
+          ]
+        },
+        "up": {
+          "texture": "#leaf",
+          "uv": [
+            12.8,
+            0,
+            16.0,
+            0.6
+          ]
+        },
+        "down": {
+          "texture": "#leaf",
+          "uv": [
+            12.8,
+            15.4,
+            16.0,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

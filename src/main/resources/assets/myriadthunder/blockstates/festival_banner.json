@@ -1,0 +1,100 @@
+{
+  "variants": {
+    "facing=north,tier=0": {
+      "model": "myriadthunder:block/festival_banner",
+      "y": 0
+    },
+    "facing=north,tier=1": {
+      "model": "myriadthunder:block/festival_banner",
+      "y": 0
+    },
+    "facing=north,tier=2": {
+      "model": "myriadthunder:block/festival_banner",
+      "y": 0
+    },
+    "facing=north,tier=3": {
+      "model": "myriadthunder:block/festival_banner",
+      "y": 0
+    },
+    "facing=north,tier=4": {
+      "model": "myriadthunder:block/festival_banner",
+      "y": 0
+    },
+    "facing=north,tier=5": {
+      "model": "myriadthunder:block/festival_banner",
+      "y": 0
+    },
+    "facing=east,tier=0": {
+      "model": "myriadthunder:block/festival_banner",
+      "y": 90
+    },
+    "facing=east,tier=1": {
+      "model": "myriadthunder:block/festival_banner",
+      "y": 90
+    },
+    "facing=east,tier=2": {
+      "model": "myriadthunder:block/festival_banner",
+      "y": 90
+    },
+    "facing=east,tier=3": {
+      "model": "myriadthunder:block/festival_banner",
+      "y": 90
+    },
+    "facing=east,tier=4": {
+      "model": "myriadthunder:block/festival_banner",
+      "y": 90
+    },
+    "facing=east,tier=5": {
+      "model": "myriadthunder:block/festival_banner",
+      "y": 90
+    },
+    "facing=south,tier=0": {
+      "model": "myriadthunder:block/festival_banner",
+      "y": 180
+    },
+    "facing=south,tier=1": {
+      "model": "myriadthunder:block/festival_banner",
+      "y": 180
+    },
+    "facing=south,tier=2": {
+      "model": "myriadthunder:block/festival_banner",
+      "y": 180
+    },
+    "facing=south,tier=3": {
+      "model": "myriadthunder:block/festival_banner",
+      "y": 180
+    },
+    "facing=south,tier=4": {
+      "model": "myriadthunder:block/festival_banner",
+      "y": 180
+    },
+    "facing=south,tier=5": {
+      "model": "myriadthunder:block/festival_banner",
+      "y": 180
+    },
+    "facing=west,tier=0": {
+      "model": "myriadthunder:block/festival_banner",
+      "y": 270
+    },
+    "facing=west,tier=1": {
+      "model": "myriadthunder:block/festival_banner",
+      "y": 270
+    },
+    "facing=west,tier=2": {
+      "model": "myriadthunder:block/festival_banner",
+      "y": 270
+    },
+    "facing=west,tier=3": {
+      "model": "myriadthunder:block/festival_banner",
+      "y": 270
+    },
+    "facing=west,tier=4": {
+      "model": "myriadthunder:block/festival_banner",
+      "y": 270
+    },
+    "facing=west,tier=5": {
+      "model": "myriadthunder:block/festival_banner",
+      "y": 270
+    }
+  }
+}

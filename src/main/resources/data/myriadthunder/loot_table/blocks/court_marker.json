@@ -1,0 +1,126 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "myriadthunder:court_marker",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "myriadthunder:court_marker",
+            "state": {
+              "tier": "0"
+            }
+          },
+          "modifier": [
+            {
+              "type": "minecraft:copy_state",
+              "block": "myriadthunder:court_marker",
+              "properties": [
+                "tier"
+              ]
+            },
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": {
+                  "translate": "block.myriadthunder.court_marker.tier_0"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "myriadthunder:court_marker",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "myriadthunder:court_marker",
+            "state": {
+              "tier": "1"
+            }
+          },
+          "modifier": [
+            {
+              "type": "minecraft:copy_state",
+              "block": "myriadthunder:court_marker",
+              "properties": [
+                "tier"
+              ]
+            },
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": {
+                  "translate": "block.myriadthunder.court_marker.tier_1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "myriadthunder:court_marker",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "myriadthunder:court_marker",
+            "state": {
+              "tier": "2"
+            }
+          },
+          "modifier": [
+            {
+              "type": "minecraft:copy_state",
+              "block": "myriadthunder:court_marker",
+              "properties": [
+                "tier"
+              ]
+            },
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": {
+                  "translate": "block.myriadthunder.court_marker.tier_2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "myriadthunder:court_marker",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "myriadthunder:court_marker",
+            "state": {
+              "tier": "3"
+            }
+          },
+          "modifier": [
+            {
+              "type": "minecraft:copy_state",
+              "block": "myriadthunder:court_marker",
+              "properties": [
+                "tier"
+              ]
+            },
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": {
+                  "translate": "block.myriadthunder.court_marker.tier_3"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      }
+    }
+  ],
+  "random_sequence": "myriadthunder:blocks/court_marker"
+}

@@ -1,0 +1,126 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "myriadthunder:dining_table",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "myriadthunder:dining_table",
+            "state": {
+              "hall": "0"
+            }
+          },
+          "modifier": [
+            {
+              "type": "minecraft:copy_state",
+              "block": "myriadthunder:dining_table",
+              "properties": [
+                "hall"
+              ]
+            },
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": {
+                  "translate": "block.myriadthunder.dining_table.hall_0"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "myriadthunder:dining_table",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "myriadthunder:dining_table",
+            "state": {
+              "hall": "1"
+            }
+          },
+          "modifier": [
+            {
+              "type": "minecraft:copy_state",
+              "block": "myriadthunder:dining_table",
+              "properties": [
+                "hall"
+              ]
+            },
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": {
+                  "translate": "block.myriadthunder.dining_table.hall_1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "myriadthunder:dining_table",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "myriadthunder:dining_table",
+            "state": {
+              "hall": "2"
+            }
+          },
+          "modifier": [
+            {
+              "type": "minecraft:copy_state",
+              "block": "myriadthunder:dining_table",
+              "properties": [
+                "hall"
+              ]
+            },
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": {
+                  "translate": "block.myriadthunder.dining_table.hall_2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "myriadthunder:dining_table",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "myriadthunder:dining_table",
+            "state": {
+              "hall": "3"
+            }
+          },
+          "modifier": [
+            {
+              "type": "minecraft:copy_state",
+              "block": "myriadthunder:dining_table",
+              "properties": [
+                "hall"
+              ]
+            },
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": {
+                  "translate": "block.myriadthunder.dining_table.hall_3"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      }
+    }
+  ],
+  "random_sequence": "myriadthunder:blocks/dining_table"
+}

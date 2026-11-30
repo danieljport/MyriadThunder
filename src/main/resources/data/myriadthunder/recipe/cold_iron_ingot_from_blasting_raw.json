@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": "myriadthunder:raw_cold_iron",
+  "result": {
+    "id": "myriadthunder:cold_iron_ingot"
+  },
+  "experience": 0.7,
+  "cookingtime": 100
+}

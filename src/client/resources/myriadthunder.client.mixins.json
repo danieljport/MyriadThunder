@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "package": "com.myriadthunder.mixin.client",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "GenericMessageScreenMixin",
+    "LevelLoadingScreenMixin",
+    "LoadingOverlayMixin",
+    "ScreenBackdropMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

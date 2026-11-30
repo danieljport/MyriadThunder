@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "myriadthunder:vajra_tile",
+  "result": {
+    "id": "myriadthunder:vajra_tile_slab",
+    "count": 2
+  }
+}

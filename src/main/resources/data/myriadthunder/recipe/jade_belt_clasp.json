@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": "myriadthunder:jade",
+    "L": "minecraft:leather"
+  },
+  "pattern": [
+    "ILI"
+  ],
+  "result": {
+    "id": "myriadthunder:jade_belt_clasp",
+    "count": 1
+  }
+}

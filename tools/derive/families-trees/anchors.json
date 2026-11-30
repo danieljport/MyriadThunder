@@ -1,0 +1,3794 @@
+{
+ "houses": [
+  {
+   "house": "murong",
+   "founder": {
+    "name": "Murong Jie",
+    "female": false,
+    "years_ago": 280,
+    "how": "A retired imperial guard captain who, in the grey years after the Hunger Year, began walking merchants through the roads the war had emptied. He was paid in rice at first."
+   },
+   "generations_to_head": 6,
+   "past_heads": [
+    {
+     "name": "Murong Jie",
+     "female": false,
+     "generation": 1,
+     "note": "Founder, a retired imperial guard captain who walked merchants through the emptied roads for rice."
+    },
+    {
+     "name": "Murong Kai",
+     "female": false,
+     "generation": 3,
+     "note": "Under him the house won the Hall of Trades licence to guard caravans on every major road, and its name for never losing a cargo it had accepted."
+    },
+    {
+     "name": "Murong Anlan",
+     "female": true,
+     "generation": 4,
+     "note": "Head about 150 years ago, when the house raised its prices and Tian Hong began undercutting it. She is the head of the time who handed over a cargo in exchange for a life; its flag is one of the three oldest."
+    },
+    {
+     "name": "Murong Lie",
+     "female": false,
+     "generation": 5,
+     "note": "Father of Murong Zhan. Head when Rao left the house ninety years ago over the price of salt-road escorts."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Zhao Yuhua",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 4
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "betrothed",
+    "partner_name": "Tian Ruolan",
+    "partner_female": true,
+    "partner_from_house": "tian"
+   },
+   "steward_relation": "child",
+   "offices": [
+    {
+     "name": "Murong Yuan",
+     "relation_to_head": "sibling"
+    },
+    {
+     "name": "Murong Mei",
+     "relation_to_head": "cousin"
+    }
+   ],
+   "named_others": [],
+   "branches": [
+    {
+     "branch": "murong_b1",
+     "founded_years_ago": 200,
+     "founder_name": "Murong Song",
+     "founder_female": false,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "Chen Boyuan",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "The oldest gate-house, at the south gate of Tianjing. Its guards escort Thunder Wardens along the capital roads."
+    },
+    {
+     "branch": "murong_b2",
+     "founded_years_ago": 175,
+     "founder_name": "Murong Bai",
+     "founder_female": false,
+     "founder_child_of_generation": 3,
+     "head_partner": "living",
+     "head_partner_name": "Liu Qingyan",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Founded after the Hall of Trades licence. Shares patrols with the Pavilion's hunters and trades drill-masters each decade."
+    },
+    {
+     "branch": "murong_b3",
+     "founded_years_ago": 160,
+     "founder_name": "Murong Hui",
+     "founder_female": true,
+     "founder_child_of_generation": 3,
+     "head_partner": "living",
+     "head_partner_name": "Sun Jianping",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "A caravan road gate. Fines every Brotherhood caravan that enters and sues for the debt."
+    },
+    {
+     "branch": "murong_b4",
+     "founded_years_ago": 135,
+     "founder_name": "Murong Jing",
+     "founder_female": true,
+     "founder_child_of_generation": 4,
+     "head_partner": "living",
+     "head_partner_name": "Gao Wenbo",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Guards Iron Mountain's quarry convoys; a Bearer is an honoured guest at its table."
+    },
+    {
+     "branch": "murong_b5",
+     "founded_years_ago": 120,
+     "founder_name": "Murong Tingfeng",
+     "founder_female": false,
+     "founder_child_of_generation": 4,
+     "head_partner": "living",
+     "head_partner_name": "Xu Mingliang",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "A mountain pass gate. Its young guards take a month of the Tiger-Crane Dojo's classes before their first posting."
+    },
+    {
+     "branch": "murong_b6",
+     "founded_years_ago": 85,
+     "founder_name": "Murong Lu",
+     "founder_female": false,
+     "founder_child_of_generation": 5,
+     "head_partner": "living",
+     "head_partner_name": "Han Zhiyuan",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "A cold road-post founded by a younger brother of Murong Zhan. No guard has ever seen the Frost Palace; every guard is sure it watches them."
+    },
+    {
+     "branch": "murong_b7",
+     "founded_years_ago": 65,
+     "founder_name": "Murong He",
+     "founder_female": false,
+     "founder_child_of_generation": 5,
+     "head_partner": "living",
+     "head_partner_name": "Deng Xiaoyu",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "The youngest post, founded by another younger brother of Murong Zhan. Refuses to pass a Soul-Reaping coffin without a Charter stamp."
+    }
+   ],
+   "facts": [
+    "Murong Jie, a retired imperial guard captain, founded the house about 280 years ago in the grey years after the Hunger Year, walking merchants through the emptied roads for rice.",
+    "By the third generation (Murong Kai) the house held a Hall of Trades licence to guard caravans on every major road, and a name for never losing a cargo it had accepted.",
+    "The nine flags fly from the gatehouse for failed contracts until each is made right; three have flown for more than a generation. One is for a cargo that was never stolen, handed over by the fourth head, Murong Anlan, in exchange for a life. No successor has dared to say so.",
+    "Tian Hong began the Red Flag Escort about 150 years ago when Murong raised its prices; Tian now buys Murong's old standards and drills and is a cadet house in all but name.",
+    "Rao left Murong ninety years ago, in Murong Lie's time, over the price of salt-road escorts; the two have been rivals since.",
+    "The heir Murong Zhen is betrothed to Tian Ruolan, daughter of the Tian head Tian Hongqi. She still lives at the Tian seat, and the Wind caravans are watching which gate-house the bride will use.",
+    "Zhan commands, but every gate-house captain holds a flag of their own, and a flag cannot be taken without the head's own seal. The Captain of the Nine Flags, Murong Yuan, is Zhan's younger brother; the steward Murong Xin is his daughter.",
+    "The toll dispute with Ouyang over who guards a bridge is older than either current head."
+   ]
+  },
+  {
+   "house": "meng",
+   "founder": {
+    "name": "Meng Xiu",
+    "female": true,
+    "years_ago": 230,
+    "how": "A herder who found that a spirit-beast calf raised alongside a lamb would obey her whistle for life. She sold the whistle's method to the emperor's cavalry and kept the secret of the first calf."
+   },
+   "generations_to_head": 5,
+   "past_heads": [
+    {
+     "name": "Meng Xiu",
+     "female": true,
+     "generation": 1,
+     "note": "Founder. Raised the first calf and sold the whistle's method to the emperor's cavalry, keeping the calf a secret."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Zhou Mingyuan",
+    "partner_female": false,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Wu Jiahe",
+    "partner_female": false,
+    "partner_from_house": null
+   },
+   "steward_relation": "nephew_or_niece",
+   "offices": [
+    {
+     "name": "Meng Zhong",
+     "relation_to_head": "sibling"
+    },
+    {
+     "name": "Meng Zixuan",
+     "relation_to_head": "child"
+    }
+   ],
+   "named_others": [],
+   "branches": [
+    {
+     "branch": "meng_b1",
+     "founded_years_ago": 170,
+     "founder_name": "Meng Jian",
+     "founder_female": false,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "Li Chengze",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "The oldest stable yard, on the Pavilion road. Breeds the Pavilion's war-horses and its patrol hawks."
+    },
+    {
+     "branch": "meng_b2",
+     "founded_years_ago": 115,
+     "founder_name": "Meng Suyin",
+     "founder_female": true,
+     "founder_child_of_generation": 3,
+     "head_partner": "living",
+     "head_partner_name": "Guo Yifan",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "A town yard near the Tiger-Crane Dojo. Keeps the Dojo's practice cranes, and the one old tiger."
+    },
+    {
+     "branch": "meng_b3",
+     "founded_years_ago": 60,
+     "founder_name": "Meng Shuo",
+     "founder_female": false,
+     "founder_child_of_generation": 4,
+     "head_partner": "living",
+     "head_partner_name": "Lin Cuiwei",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "A small river-village yard. Treats sick beasts for the Spring Sect's healers in exchange for herbs."
+    }
+   ],
+   "facts": [
+    "Meng Xiu, a herder, founded the house about 230 years ago when she found that a spirit-beast calf raised alongside a lamb would obey her whistle for life.",
+    "She sold the whistle's method to the emperor's cavalry and kept the secret of the first calf. The first calf is still alive at the back of the oldest pen and is the size of a hill.",
+    "Zhulin owns the herds, but no beast is sold until the Bonding-Master, her younger daughter Meng Zixuan, has met it.",
+    "The Master of the Pens, Meng Zhong, is Zhulin's younger brother; the steward Meng Jinglan is his daughter.",
+    "To tame is to promise: the house will not buy a wild beast that will not bond, nor sell one to anyone who will not feed it.",
+    "Keepers carry whistles of horn and rarely speak; the house is quiet, honest and slightly shy, and children love the pens.",
+    "Murong's mounts and messenger birds come from the Meng pens on a standing contract; the Dong hunters sell their live game to the pens.",
+    "Branches are stable yards, each founded by a younger child of a main-line head."
+   ]
+  },
+  {
+   "house": "lan",
+   "founder": {
+    "name": "Lan Gengyun",
+    "female": false,
+    "years_ago": 180,
+    "how": "A grower who began raising plain, dependable staple herbs for the Spring Sect and for House Ning, six generations before the present head."
+   },
+   "generations_to_head": 6,
+   "past_heads": [
+    {
+     "name": "Lan Gengyun",
+     "female": false,
+     "generation": 1,
+     "note": "Founder; first grew staple herbs for the Spring Sect and House Ning."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Xu Changping",
+    "partner_female": false,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Song Yuqing",
+    "partner_female": true,
+    "partner_from_house": null
+   },
+   "steward_relation": "nephew_or_niece",
+   "offices": [
+    {
+     "name": "Lan Wei",
+     "relation_to_head": "sibling"
+    }
+   ],
+   "named_others": [
+    {
+     "name": "Lan Qiuyue",
+     "female": true,
+     "alive": true,
+     "relation": "daughter",
+     "lives_at_seat": false,
+     "note": "Married to Ning Tian, heir of House Ning, and lives at the Ning seat. The marriage is the only reason the orchard's Furnace trade has not become a feud with Ning."
+    }
+   ],
+   "branches": [
+    {
+     "branch": "lan_b1",
+     "founded_years_ago": 120,
+     "founder_name": "Lan Suqin",
+     "founder_female": true,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "Zheng Ruiming",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "In the Verdant hills. Grows the Spring's staple herbs on terraces the Sect built."
+    },
+    {
+     "branch": "lan_b2",
+     "founded_years_ago": 70,
+     "founder_name": "Lan Yanshan",
+     "founder_female": false,
+     "founder_child_of_generation": 4,
+     "head_partner": "living",
+     "head_partner_name": "He Xiaoyan",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "In the Furnace valley. Grows the Furnace's smelling herbs; the first row is always a Furnace sprig."
+    }
+   ],
+   "facts": [
+    "The Lan have grown herbs for the Spring Sect and House Ning for six generations, since the founder Lan Gengyun about 180 years ago.",
+    "They grow the plain, dependable roots and leaves that go into every household pill, and are slow to anger and quick to share seed.",
+    "Meilin owns the land; her younger brother Lan Wei, the Orchard-Steward, plans the planting and knows when the sects need it. The steward Lan Zhong is Lan Wei's son.",
+    "Meilin's daughter Lan Qiuyue is married to Ning Tian, the Ning heir, and lives at the Ning seat.",
+    "Ning's staple herbs are grown for Ning alone, but the orchard also supplies the Furnace's lowest-tier herbs, which Ning loathes; the marriage keeps it from becoming a feud.",
+    "The family's oldest tree is a cutting from the Spring Tree. It has never flowered.",
+    "The Zong beekeepers keep the orchard's bees."
+   ]
+  },
+  {
+   "house": "gong",
+   "founder": {
+    "name": "Gong Chao",
+    "female": false,
+    "years_ago": 300,
+    "how": "A fisher of the Drowned Reach, on water whose tides run to no moon, who began the family's tide book about 300 years ago."
+   },
+   "generations_to_head": 9,
+   "past_heads": [
+    {
+     "name": "Gong Chao",
+     "female": false,
+     "generation": 1,
+     "note": "Founder; began the tide book."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Lu Xiaoqin",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Shi Yuemei",
+    "partner_female": true,
+    "partner_from_house": null
+   },
+   "steward_relation": "child",
+   "offices": [],
+   "named_others": [],
+   "branches": [],
+   "facts": [
+    "The founder Gong Chao began the tide book about 300 years ago; the family has kept it ever since and has never learned what it measures.",
+    "The tides of their water run on a schedule that matches no moon. The Gong never fish on the nights the tide rises.",
+    "They leave a portion of the catch at the water's edge.",
+    "They sell pearls to anyone who asks and say little about where they come from.",
+    "The Gong are the Abyssal Dragon Palace's only neighbours and its eyes on the shore; this tie is secret.",
+    "Pearl-divers from the Drowned Reach pay House Ouyang a quiet tithe for passage.",
+    "A closed house the empire does not know; it ignores anyone not on one of its quests."
+   ]
+  },
+  {
+   "house": "ren",
+   "founder": {
+    "name": "Ren Changhe",
+    "female": false,
+    "years_ago": 300,
+    "how": "Head of the one family that walked out of the burning village unhurt when the empire's armies besieged the Phoenix Sect nearby in the Hunger Year. He rebuilt on the same ground."
+   },
+   "generations_to_head": 10,
+   "past_heads": [
+    {
+     "name": "Ren Changhe",
+     "female": false,
+     "generation": 1,
+     "note": "Founder; led his family out of the fire unhurt and rebuilt the village on the same ground."
+    },
+    {
+     "name": "Ren Qingshui",
+     "female": true,
+     "generation": 2,
+     "note": "The founder's daughter, who walked out of the fire as a child with her parents."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Qin Shoushan",
+    "partner_female": false,
+    "partner_from_house": null,
+    "children": 2
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Tang Wenhao",
+    "partner_female": false,
+    "partner_from_house": null
+   },
+   "steward_relation": "sibling",
+   "offices": [],
+   "named_others": [
+    {
+     "name": "Feng Suhe",
+     "female": true,
+     "alive": false,
+     "relation": "wife of the founder, ancestress of the line",
+     "lives_at_seat": false,
+     "note": "Walked out of the burning village unhurt with her husband and child."
+    }
+   ],
+   "branches": [],
+   "facts": [
+    "About 300 years ago, in the Hunger Year, the village burned to ash when the empire's armies besieged the Phoenix Sect nearby; the founder Ren Changhe's family walked out of it unhurt.",
+    "They rebuilt on the same ground and plant a tree for every house that burned.",
+    "Ren children are taught to carry water before they learn to walk.",
+    "None of the family has ever been burned. They do not say this to the Phoenix and the Phoenix does not say it to them; why they walked out is the hidden quest and must not be explained.",
+    "Their ancestors saw the Eastern March's banner in the smoke, so they feud with Jin; they keep an unwritten distance from House Xuan.",
+    "The empire watches them warily and the house is guarded; it needs an introduction.",
+    "The Yue Songhouse of the Red Lantern sings the siege song the empire forbade, with the Ren family in the front row.",
+    "The steward Ren Rui is the head's younger brother."
+   ]
+  },
+  {
+   "house": "wan",
+   "founder": {
+    "name": "Wan Tong",
+    "female": false,
+    "years_ago": 130,
+    "how": "A villager who first kept the river ferry and its lantern on the far bank."
+   },
+   "generations_to_head": 5,
+   "past_heads": [
+    {
+     "name": "Wan Tong",
+     "female": false,
+     "generation": 1,
+     "note": "Founder; first kept the ferry and its lantern."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Ma Chunhua",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "none",
+    "partner_name": null,
+    "partner_female": null,
+    "partner_from_house": null
+   },
+   "steward_relation": "partner",
+   "offices": [],
+   "named_others": [],
+   "branches": [],
+   "facts": [
+    "The head is Wan Dahe (male), Qi Building, the ferryman; his wife Ma Chunhua keeps the house.",
+    "An ordinary village family that keeps a river ferry; its sign is a lantern on the far bank.",
+    "Founder Wan Tong began the ferry about 130 years ago.",
+    "The ferry is House Ouyang's smallest crossing, and the Wan are Ouyang's clients.",
+    "They ferry across the Abyssal Dragon Palace's water and are paid in pearls they refuse to touch.",
+    "Loyal to the empire; they give simple errands and rumours and keep no great secret."
+   ]
+  },
+  {
+   "house": "xuan",
+   "founder": {
+    "name": "Xuan Hongtai",
+    "female": false,
+    "years_ago": 400,
+    "how": "A general of the old wars who took the throne of Tianjing as its first emperor. He was already emperor when Dugu Xun refused him a Pillar about 440 years ago, and about 400 years ago he issued the Imperial Charter from the throne hall and named the first Pillars."
+   },
+   "generations_to_head": 9,
+   "past_heads": [
+    {
+     "name": "Xuan Hongtai",
+     "female": false,
+     "generation": 1,
+     "note": "First emperor; issued the Imperial Charter about 400 years ago, created the Censorate and gave Shangguan the mint."
+    },
+    {
+     "name": "Xuan Chenglie",
+     "female": false,
+     "generation": 3,
+     "note": "Emperor in the Hunger Year, about 300 years ago; the siege of the Phoenix Sect was ordered from the palace in his reign, through the Southern Granaries line."
+    },
+    {
+     "name": "Xuan Jinghe",
+     "female": false,
+     "generation": 8,
+     "note": "The tenth emperor and the present Emperor's late father; elder brother of Xuan Boyan."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Zhao Wanrong",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 4
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Lin Xiyue",
+    "partner_female": true,
+    "partner_from_house": null
+   },
+   "steward_relation": "child",
+   "offices": [
+    {
+     "name": "Xuan Yuan",
+     "relation_to_head": "sibling"
+    },
+    {
+     "name": "Xuan Boyan",
+     "relation_to_head": "uncle_or_aunt"
+    }
+   ],
+   "named_others": [],
+   "branches": [
+    {
+     "branch": "xuan_b1",
+     "founded_years_ago": 350,
+     "founder_name": "Xuan Qiming",
+     "founder_female": false,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "Han Shuyi",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Xuan of the Eastern Palace. Founded by a younger son of the second generation to keep the Eastern Palace, the imperial heir's household; Xuan Chuan lives there and sits as witness at the Peak's oath renewals."
+    },
+    {
+     "branch": "xuan_b2",
+     "founded_years_ago": 390,
+     "founder_name": "Xuan Yurong",
+     "founder_female": true,
+     "founder_child_of_generation": 1,
+     "head_partner": "living",
+     "head_partner_name": "Lu Zhiyuan",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Xuan of the Jade Seal. Founded by Xuan Hongtai's younger daughter to keep the seals and the Charter rolls; the Seal Court without which no princely line can act."
+    },
+    {
+     "branch": "xuan_b3",
+     "founded_years_ago": 330,
+     "founder_name": "Xuan Fengnian",
+     "founder_female": false,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "Fang Lie",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Xuan of the Southern Granaries. Founded by a younger son of the second generation to feed the empire in bad years; it ordered the Hunger Year siege and now sends grain to the Monastery unasked."
+    },
+    {
+     "branch": "xuan_b4",
+     "founded_years_ago": 295,
+     "founder_name": "Xuan Qingxiao",
+     "founder_female": true,
+     "founder_child_of_generation": 3,
+     "head_partner": "living",
+     "head_partner_name": "Song Wenbo",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Xuan of the Western Observatory. Founded by a younger daughter of the Hunger Year emperor, soon after the star fell, to keep the imperial calendar; shares a private reading of the sky with the Star Palace."
+    }
+   ],
+   "facts": [
+    "Xuan Hongtai, a general of the old wars, was the first emperor and issued the Imperial Charter about 400 years ago.",
+    "The house has held the throne through eleven emperors in nine generations; the present Emperor is the eleventh, and twice the throne passed to a younger brother.",
+    "The Hunger Year siege of the Phoenix Sect, about 300 years ago, was ordered from the palace through the Southern Granaries line; the house calls it a necessity and has not apologised.",
+    "The Emperor decides, but the Chamberlain of the Seals, his younger brother Xuan Yuan, decides what he hears; the Cui head reports to the Chamberlain.",
+    "Each princely line holds one function and none can act without the Seal Court of the Jade Seal line.",
+    "The Eastern Palace line keeps the heir's household, and the heir Xuan Chuan sits as witness whenever Azure Thunder Peak renews its oath-sentences.",
+    "The unpublished second Charter lists the sects never named; the Blood Moon Cult, Poison Valley and the Wandering Wind are on it in the emperor's own hand.",
+    "The house punishes disloyalty with silence rather than blood; the Star Palace has kept from it for 300 years that the star fell by its own choice."
+   ]
+  },
+  {
+   "house": "cui",
+   "founder": {
+    "name": "Cui Shenzhi",
+    "female": false,
+    "years_ago": 390,
+    "how": "Held the small office the first emperor created to inspect the Pillars. The family never left the post, which became the Censorate."
+   },
+   "generations_to_head": 7,
+   "past_heads": [
+    {
+     "name": "Cui Shenzhi",
+     "female": false,
+     "generation": 1,
+     "note": "First Censor, appointed by Xuan Hongtai about 390 years ago."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Wang Suqin",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Xu Lanxin",
+    "partner_female": true,
+    "partner_from_house": null
+   },
+   "steward_relation": "child",
+   "offices": [
+    {
+     "name": "Cui Zhen",
+     "relation_to_head": "sibling"
+    },
+    {
+     "name": "Cui Qingyi",
+     "relation_to_head": "cousin"
+    }
+   ],
+   "named_others": [],
+   "branches": [
+    {
+     "branch": "cui_b1",
+     "founded_years_ago": 260,
+     "founder_name": "Cui Jianming",
+     "founder_female": false,
+     "founder_child_of_generation": 3,
+     "head_partner": "living",
+     "head_partner_name": "He Lingyue",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Cui Quiet Office at the Peak, in the Thunder foothills. Reads the Wardens' oath-rolls for the throne; the Wardens call its clerks the second oath."
+    },
+    {
+     "branch": "cui_b2",
+     "founded_years_ago": 190,
+     "founder_name": "Cui Daoheng",
+     "founder_female": false,
+     "founder_child_of_generation": 4,
+     "head_partner": "living",
+     "head_partner_name": "Ma Qiaoyun",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Cui Quiet Office of the Poison Road, in a market town. Set up some twenty years after Poison Valley was founded, to watch the valley road for the sects the Charter does not name."
+    },
+    {
+     "branch": "cui_b3",
+     "founded_years_ago": 120,
+     "founder_name": "Cui Wanyi",
+     "founder_female": true,
+     "founder_child_of_generation": 5,
+     "head_partner": "living",
+     "head_partner_name": "Deng Xiu",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Cui Quiet Office of the Hall of Sects, in the capital; a small hearth office. Keeps the register of every sect that has applied to the Hall of Sects and every complaint against one."
+    }
+   ],
+   "facts": [
+    "About 390 years ago the first emperor created a small office to inspect the Pillars; the Cui family held it and never left it.",
+    "The house is the emperor's eyes: it watches every sect, Court House and town magistrate, and writes the secret annual report that decides who is named for honours.",
+    "Cui Mingzhi answers to the throne alone, and reports to the Chamberlain of the Seals, Xuan Yuan.",
+    "The house trusts no one, including itself; each member is assigned a second member to inspect them.",
+    "The Reader of Letters, Cui Qingyi, reads the sects' mail and knows more than anyone on the Court's side of the wall.",
+    "The house has found Hall of Sects offices passing messages the Censorate did not write, and does not know by whom.",
+    "The Cui are the only house that visits the Peak without being offered tea; Lei notary testimony is their strongest tool in court.",
+    "The Censorate hunts the Wen Night Ledger, which quietly sells it its own leads."
+   ]
+  },
+  {
+   "house": "hou",
+   "founder": {
+    "name": "Hou Shouyi",
+    "female": false,
+    "years_ago": 210,
+    "how": "Head of the Hou, the largest of the families that lost children to the Third Furnace's tainted pills. He built the memorial hall on the hill between the two valleys and began the ledger of the dead, with the vow that someone will answer."
+   },
+   "generations_to_head": 5,
+   "past_heads": [
+    {
+     "name": "Hou Shouyi",
+     "female": false,
+     "generation": 1,
+     "note": "Founder; lost children in the month of deaths, built the memorial hall and began the ledger."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Su Qinghe",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Peng Yuan",
+    "partner_female": false,
+    "partner_from_house": null
+   },
+   "steward_relation": "nephew_or_niece",
+   "offices": [
+    {
+     "name": "Hou Dingxiang",
+     "relation_to_head": "sibling"
+    },
+    {
+     "name": "Hou Jinglan",
+     "relation_to_head": "cousin"
+    }
+   ],
+   "named_others": [
+    {
+     "name": "Hou Lian",
+     "female": true,
+     "alive": false,
+     "relation": "great-grandaunt, a daughter of the founder",
+     "lives_at_seat": false,
+     "note": "Died in the month of the Third Furnace's tainted pills, about 210 years ago; among the first names in the ledger of the dead."
+    },
+    {
+     "name": "Hou Song",
+     "female": false,
+     "alive": false,
+     "relation": "great-granduncle, a son of the founder",
+     "lives_at_seat": false,
+     "note": "Died in the same month as his sister; among the first names in the ledger of the dead."
+    }
+   ],
+   "branches": [
+    {
+     "branch": "hou_b1",
+     "founded_years_ago": 100,
+     "founder_name": "Hou Xueyi",
+     "founder_female": true,
+     "founder_child_of_generation": 3,
+     "head_partner": "living",
+     "head_partner_name": "Kang Wei",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Hou Infirmary of the Frost Road, in a highland village. The Frost Palace sends its sick down here quietly, and Hou nurses ask no questions."
+    },
+    {
+     "branch": "hou_b2",
+     "founded_years_ago": 150,
+     "founder_name": "Hou Anping",
+     "founder_female": false,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "Yu Changfeng",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Hou Infirmary of the Valley, in a village between two valleys. Takes in anyone poisoned by the Valley or burned by the Furnace, and keeps a list of both."
+    }
+   ],
+   "facts": [
+    "About 210 years ago a batch of the Third Furnace's pills was found tainted and a month of deaths followed; the Hou were the largest of the families that lost children.",
+    "The founder Hou Shouyi built the memorial hall on the hill between the two valleys and began the ledger of the dead.",
+    "The Mourner-in-Chief, Hou Dingxiang, keeps the list of names; Zhengrui forbids any feud without a name.",
+    "The house will not take revenge on the Furnace, which has paid in coin; it will not forgive Poison Valley, whose founder Du Mingzhu is the name it keeps.",
+    "The ledger has one name too many: a Fire Keeper of the Furnace who died that month by his own hand. The house has never told the Furnace.",
+    "Hou children are raised to remember the month and to train as healers or fighters; the Hou charge nothing for healing.",
+    "The branches are infirmaries; Frost sends mind-healers each winter and Verdant sends its hardest cases.",
+    "Hou infirmaries buy Fu antidotes at cost, and Fu pharmacists treat Hou patients free on the anniversary of the tainted batch."
+   ]
+  },
+  {
+   "house": "yin",
+   "founder": {
+    "name": "Yin Heng",
+    "female": false,
+    "years_ago": 460,
+    "how": "A kinsman of Yin Shuo and a disciple of both founders of the Taiji Sword Palace. He left the Palace after the two founders slew each other and set up house in a town nearby as a tutor. The undivided house he founded later split into Yin and Yang."
+   },
+   "generations_to_head": 8,
+   "past_heads": [
+    {
+     "name": "Yin Heng",
+     "female": false,
+     "generation": 1,
+     "note": "Founder of the undivided house; shared ancestor of Yin and Yang."
+    },
+    {
+     "name": "Yin Jue",
+     "female": false,
+     "generation": 2,
+     "note": "Founder's son and second head of the undivided house; married Yang Lianyi. Shared ancestor of Yin and Yang."
+    },
+    {
+     "name": "Yin Ce",
+     "female": false,
+     "generation": 3,
+     "note": "Twin brother of Yang Hui; kept the name Yin and began the Yin line when the house split."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Shen Qiulan",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 2
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "none",
+    "partner_name": null,
+    "partner_female": null,
+    "partner_from_house": null
+   },
+   "steward_relation": "child",
+   "offices": [
+    {
+     "name": "Yin Yu",
+     "relation_to_head": "sibling"
+    }
+   ],
+   "named_others": [
+    {
+     "name": "Yang Lianyi",
+     "female": true,
+     "alive": false,
+     "relation": "great-great-great-great-grandmother, wife of Yin Jue",
+     "lives_at_seat": false,
+     "note": "A kinswoman of Yang Rui who married into the undivided house; shared ancestress of Yin and Yang."
+    },
+    {
+     "name": "Yang Hui",
+     "female": true,
+     "alive": false,
+     "relation": "great-great-great-grandaunt, twin sister of his ancestor Yin Ce",
+     "lives_at_seat": false,
+     "note": "Took her mother's surname and began the Yang line at the split; the Yin say she was born second."
+    }
+   ],
+   "branches": [
+    {
+     "branch": "yin_b1",
+     "founded_years_ago": 110,
+     "founder_name": "Yin Mian",
+     "founder_female": false,
+     "founder_child_of_generation": 6,
+     "head_partner": "living",
+     "head_partner_name": "Qian Yue",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Yin Hall of the Far Town, a hearth branch in a town far from the Palace. Its head will not speak to Yang's cadet branch two streets away."
+    }
+   ],
+   "facts": [
+    "Yin and Yang share their founder Yin Heng, about 460 years ago, and his son Yin Jue, who married Yang Lianyi, a kinswoman of Yang Rui.",
+    "The house split in the third generation: the twin Yin Ce began the Yin line, and his twin sister Yang Hui, taking her mother's surname, began the Yang line.",
+    "Each house says its own twin was born first, so each calls the other the cadet; neither can explain the quarrel.",
+    "The two houses share a street, a trade (tutoring), the same hours and the same tea, and do not talk; a visitor who speaks to one is asked by the other what was said.",
+    "The Elder of the Dark Side, Yin Yu, keeps the grievance: the other house's crime.",
+    "The two houses have never been apart for more than a day; one must always be at home.",
+    "Every week a Yang child brings a plate of food, and the Yin return it unwashed.",
+    "The houses are the Taiji Sword Palace's yin and yang halves, long forgotten by it."
+   ]
+  },
+  {
+   "house": "yang",
+   "founder": {
+    "name": "Yin Heng",
+    "female": false,
+    "years_ago": 460,
+    "how": "A kinsman of Yin Shuo and a disciple of both founders of the Taiji Sword Palace. He left the Palace after the two founders slew each other and set up house in a town nearby as a tutor. The undivided house he founded later split into Yin and Yang."
+   },
+   "generations_to_head": 8,
+   "past_heads": [
+    {
+     "name": "Yin Heng",
+     "female": false,
+     "generation": 1,
+     "note": "Founder of the undivided house; shared ancestor of Yin and Yang."
+    },
+    {
+     "name": "Yin Jue",
+     "female": false,
+     "generation": 2,
+     "note": "Founder's son and second head of the undivided house; married Yang Lianyi. Shared ancestor of Yin and Yang."
+    },
+    {
+     "name": "Yang Hui",
+     "female": true,
+     "generation": 3,
+     "note": "Twin sister of Yin Ce; took her mother's surname and began the Yang line when the house split."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Gao Wenyuan",
+    "partner_female": false,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Zhou Lian",
+    "partner_female": true,
+    "partner_from_house": null
+   },
+   "steward_relation": "child",
+   "offices": [
+    {
+     "name": "Yang Yan",
+     "relation_to_head": "sibling"
+    }
+   ],
+   "named_others": [
+    {
+     "name": "Yang Lianyi",
+     "female": true,
+     "alive": false,
+     "relation": "great-great-great-great-grandmother, wife of Yin Jue",
+     "lives_at_seat": false,
+     "note": "A kinswoman of Yang Rui who married into the undivided house; the Yang line takes its surname from her."
+    },
+    {
+     "name": "Yin Ce",
+     "female": false,
+     "alive": false,
+     "relation": "great-great-great-granduncle, twin brother of her ancestor Yang Hui",
+     "lives_at_seat": false,
+     "note": "Kept the name Yin and began the Yin line at the split; the Yang say he was born second."
+    },
+    {
+     "name": "Yang Tao",
+     "female": false,
+     "alive": true,
+     "relation": "grandson, the heir's young son",
+     "lives_at_seat": true,
+     "note": "The child who carries the weekly plate of food to the Yin house."
+    }
+   ],
+   "branches": [
+    {
+     "branch": "yang_b1",
+     "founded_years_ago": 105,
+     "founder_name": "Yang Wanru",
+     "founder_female": true,
+     "founder_child_of_generation": 6,
+     "head_partner": "living",
+     "head_partner_name": "Tang Ming",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Yang Hall of the Far Town, a hearth branch two streets from the Yin Hall in the same far town. The mirror of Yin's cadet branch, and just as unwilling to say who started it."
+    }
+   ],
+   "facts": [
+    "Yin and Yang share their founder Yin Heng, about 460 years ago, and his son Yin Jue, who married Yang Lianyi, a kinswoman of Yang Rui.",
+    "The house split in the third generation: the twin Yang Hui, taking her mother's surname, began the Yang line, and her twin brother Yin Ce began the Yin line.",
+    "Each house says its own twin was born first, so each calls the other the cadet; neither can explain the quarrel.",
+    "The Yang are as bright as the Yin are grey, and as fond of company as the Yin are of silence; they keep the same trade (tutoring), hours and tea.",
+    "The Elder of the Bright Side, Yang Yan, keeps the other house's crime, too.",
+    "Every week the Yang send a child with a plate of food to the Yin, who return it unwashed.",
+    "The two houses have never been apart for more than a day; one must always be at home.",
+    "The houses are the Taiji Sword Palace's yang and yin halves, long forgotten by it."
+   ]
+  },
+  {
+   "house": "hong",
+   "founder": {
+    "name": "Hong Dashan",
+    "female": false,
+    "years_ago": 120,
+    "how": "A village smith who lit the family's small forge about 120 years ago; it has not gone cold since."
+   },
+   "generations_to_head": 4,
+   "past_heads": [
+    {
+     "name": "Hong Dashan",
+     "female": false,
+     "generation": 1,
+     "note": "Founder; lit the village forge."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Liu Cuiping",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "none",
+    "partner_name": null,
+    "partner_female": null,
+    "partner_from_house": null
+   },
+   "steward_relation": "partner",
+   "offices": [],
+   "named_others": [],
+   "branches": [],
+   "facts": [
+    "The present head is Hong Tiezhu, a man of Qi Building, the fourth generation at the forge.",
+    "The family's small forge has not gone cold in the 120 years since Hong Dashan lit it.",
+    "The Hong are village blacksmiths who forge the nails and hinges of the Pei Artificers' Ninefold Forge, as clients of House Pei.",
+    "They are an ordinary family, named so that a village is not a blank; their heads reach Qi Building.",
+    "They give simple errands and village rumours, and are loyal to the empire without a charter."
+   ]
+  },
+  {
+   "house": "ouyang",
+   "founder": {
+    "name": "Ouyang Tong",
+    "female": false,
+    "years_ago": 360,
+    "how": "Dug the house's first canal for the empire, joining two rivers for grain barges; the Charter gave the house the right to toll the waterways it built. The lore names no founder, so the name is a proposal."
+   },
+   "generations_to_head": 7,
+   "past_heads": [
+    {
+     "name": "Ouyang Tong",
+     "female": false,
+     "generation": 1,
+     "note": "Founder; dug the first canal for the empire about 360 years ago and won the toll right."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Lin Suyin",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 5
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Xu Yanling",
+    "partner_female": true,
+    "partner_from_house": null
+   },
+   "steward_relation": "child",
+   "offices": [
+    {
+     "name": "Ouyang Haoran",
+     "relation_to_head": "sibling"
+    },
+    {
+     "name": "Ouyang Heng",
+     "relation_to_head": "child"
+    }
+   ],
+   "named_others": [],
+   "branches": [
+    {
+     "branch": "ouyang_b1",
+     "founded_years_ago": 280,
+     "founder_name": "Ouyang Lang",
+     "founder_female": false,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "Sun Jiayi",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Founded at the estuary port by a younger son of the second head. Its night pilots steer ships past the Dragon Palace's reefs and take a fee in pearls they never explain."
+    },
+    {
+     "branch": "ouyang_b2",
+     "founded_years_ago": 320,
+     "founder_name": "Ouyang Wanqing",
+     "founder_female": true,
+     "founder_child_of_generation": 1,
+     "head_partner": "living",
+     "head_partner_name": "Zhao Mingyuan",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "The oldest branch, founded in the canal city on the plain by a younger daughter of the founder. Rich enough to ignore Cheng; barges herbs and patients for the Spring Sect, free on feast days."
+    },
+    {
+     "branch": "ouyang_b3",
+     "founded_years_ago": 200,
+     "founder_name": "Ouyang Shi",
+     "founder_female": false,
+     "founder_child_of_generation": 4,
+     "head_partner": "living",
+     "head_partner_name": "Chen Junjie",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Founded at the river town below Iron Mountain by a younger son of the fourth head. Ships the Hall's cut stone to the capital and pays the Bearers a fee for the right."
+    },
+    {
+     "branch": "ouyang_b4",
+     "founded_years_ago": 240,
+     "founder_name": "Ouyang Guqiao",
+     "founder_female": false,
+     "founder_child_of_generation": 3,
+     "head_partner": "living",
+     "head_partner_name": "Lu Zhihao",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Founded at the bridge town by a younger son of the third head, before Murong's Gate-Wardens contested the toll. Takes the Gate-Wardens to court each spring."
+    },
+    {
+     "branch": "ouyang_b5",
+     "founded_years_ago": 150,
+     "founder_name": "Ouyang Shuang",
+     "founder_female": true,
+     "founder_child_of_generation": 5,
+     "head_partner": "living",
+     "head_partner_name": "Bai Qingyi",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Founded at the lakeside town by a younger daughter of the fifth head. The only ferry to the shore below the Frost Palace; the Winters tip in silence."
+    },
+    {
+     "branch": "ouyang_b6",
+     "founded_years_ago": 90,
+     "founder_name": "Ouyang Jiang",
+     "founder_female": false,
+     "founder_child_of_generation": 6,
+     "head_partner": "living",
+     "head_partner_name": "He Cuilan",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "A river-village ferry-post founded by a younger brother of Ouyang Cheng. Ships Poison Valley's sealed jars to the road trade and asks no questions about the contents."
+    }
+   ],
+   "facts": [
+    "The lore names no founder; Ouyang Tong (proposed) dug the house's first canal for the empire about 360 years ago, joining two rivers for grain barges, and the Charter gave the house the right to toll the waterways it built.",
+    "Ouyang Cheng rules the rivers, yet each toll-house keeps a third of what it takes, and the Canal House under Ouyang Hanyan is rich enough to ignore him.",
+    "Ouyang Haoran, Cheng's brother, is Harbour-Master and sets every river and canal toll; Ouyang Heng, his son, is Bridge-Warden and raises and mends the bridges; Ouyang Dingxiang, a younger son, is steward.",
+    "Once a year the house sends a barge of grain to a stretch of lake with no village and the grain is gone by morning. Cheng has never been asked why. The barge goes to the Abyssal Dragon Palace, which asks for nothing and is owed a debt the house does not remember incurring.",
+    "The toll dispute with Murong's Gate-Wardens is older than either head; the Old Bridge toll-house under Ouyang Lan takes the Gate-Wardens to court each spring.",
+    "The Lower Reach harbour's night pilots take a fee in pearls they never explain, and the Ferry-post ships Poison Valley's sealed jars without asking what is in them.",
+    "The Wide Water ferry under Ouyang Gang is the only ferry to the shore below the Frost Palace.",
+    "Every new bridge in the realm bears the house's sign. Shangguan lends against the bridge tolls and is repaid from the toll-houses, a coin at a time."
+   ]
+  },
+  {
+   "house": "du",
+   "founder": {
+    "name": "Du Chunhua",
+    "female": true,
+    "years_ago": 330,
+    "how": "Brewed the first wine of nine stages, nine years in the ageing, and opened the family's first inn at a crossroads to sell it. The lore names no founder or date; the house must predate the Hunger Year, so the name and date are proposals."
+   },
+   "generations_to_head": 8,
+   "past_heads": [
+    {
+     "name": "Du Chunhua",
+     "female": true,
+     "generation": 1,
+     "note": "Founder; first brewed the ninefold wine and kept the first crossroads inn."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Li Huiling",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Zhang Yuhang",
+    "partner_female": false,
+    "partner_from_house": null
+   },
+   "steward_relation": "child",
+   "offices": [
+    {
+     "name": "Du Zhaoxue",
+     "relation_to_head": "sibling"
+    }
+   ],
+   "named_others": [],
+   "branches": [
+    {
+     "branch": "du_b1",
+     "founded_years_ago": 190,
+     "founder_name": "Du Feng",
+     "founder_female": false,
+     "founder_child_of_generation": 4,
+     "head_partner": "living",
+     "head_partner_name": "Ma Xiaoqing",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "A caravan inn opened by a younger son of the fourth head. The Brotherhood's usual inn, with one barrel always held back for a courier."
+    },
+    {
+     "branch": "du_b2",
+     "founded_years_ago": 250,
+     "founder_name": "Du Qiuyan",
+     "founder_female": true,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "Gao Zhiyuan",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Opened on the Pavilion road by a younger daughter of the second head. Supplies the Pavilion's feasts; its wine is the only one served in the Law Hall."
+    },
+    {
+     "branch": "du_b3",
+     "founded_years_ago": 120,
+     "founder_name": "Du Mo",
+     "founder_female": false,
+     "founder_child_of_generation": 6,
+     "head_partner": "living",
+     "head_partner_name": "Cao Fang",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Opened on the Soul-Reaping road by a younger son of the sixth head. Brews the wine of the Hall's wakes: no label, a black ribbon."
+    },
+    {
+     "branch": "du_b4",
+     "founded_years_ago": 300,
+     "founder_name": "Du Liang",
+     "founder_female": false,
+     "founder_child_of_generation": 1,
+     "head_partner": "living",
+     "head_partner_name": "Luo Peiyu",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Opened on the granary road in the Hunger Year by a younger son of the founder, who broke a vow that year. The branch still pays the Vajra Body Monastery a tithe of grain for it."
+    }
+   ],
+   "facts": [
+    "The lore names no founder or date; Du Chunhua (proposed) brewed the first wine of nine stages, nine years in the ageing, and opened the first crossroads inn about 330 years ago.",
+    "The house is older than the Hunger Year (about 300 years ago): Du Liang, founder of the Hungry Year winehouse, broke a vow in that year, and the branch still pays the Vajra Body Monastery a tithe of grain for it.",
+    "Du Kang is the face of the house; the Cellar-Master, his sister Du Zhaoxue, keeps the casks and decides what gets served and to whom.",
+    "Du Wan, Kang's daughter, is heir; Du Mingxia, a younger daughter, is steward.",
+    "The ninth stage uses an ingredient the family has never named, brought once a year by a man in a travelling cloak who never takes any wine. He is not of the family.",
+    "Every branch is an inn: the Wind Road holds one barrel back for a courier, the Sword Road's wine is the only one served in the Pavilion's Law Hall, and the Last Cup brews the Hall's wake wine with no label and a black ribbon.",
+    "The Du are the empire's most reliable innkeepers and the family most likely to know a traveller's name by the second night."
+   ]
+  },
+  {
+   "house": "jin",
+   "founder": {
+    "name": "Jin Ke",
+    "female": false,
+    "years_ago": 300,
+    "how": "A general who led the empire's armies against the Phoenix Sect in the Hunger Year; his reward was the Eastern March and the right to garrison it."
+   },
+   "generations_to_head": 5,
+   "past_heads": [
+    {
+     "name": "Jin Ke",
+     "female": false,
+     "generation": 1,
+     "note": "Founder and general of the Phoenix siege. Left his heirs a sealed letter saying the Phoenix did nothing; the house remembers the siege as the worst thing he did."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Han Xiumei",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "none",
+    "partner_name": null,
+    "partner_female": null,
+    "partner_from_house": null
+   },
+   "steward_relation": "nephew_or_niece",
+   "offices": [
+    {
+     "name": "Jin Yan",
+     "relation_to_head": "child"
+    },
+    {
+     "name": "Jin Zhong",
+     "relation_to_head": "sibling"
+    }
+   ],
+   "named_others": [],
+   "branches": [
+    {
+     "branch": "jin_b1",
+     "founded_years_ago": 270,
+     "founder_name": "Jin Huai",
+     "founder_female": false,
+     "founder_child_of_generation": 1,
+     "head_partner": "living",
+     "head_partner_name": "Zhou Kai",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "A younger son of Jin Ke took the watchtower beside Phoenix lands, the tower that watched the siege. Its captain still keeps the day-book from that year."
+    },
+    {
+     "branch": "jin_b2",
+     "founded_years_ago": 180,
+     "founder_name": "Jin Shan",
+     "founder_female": false,
+     "founder_child_of_generation": 3,
+     "head_partner": "living",
+     "head_partner_name": "Feng Shiyu",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Founded at the mountain pass by a younger son of the third head. Shares signal-fires with the Sword Pavilion, whose masters drill its soldiers."
+    }
+   ],
+   "facts": [
+    "Jin Ke, a general, led the empire's armies against the Phoenix Sect in the Hunger Year, about 300 years ago, and was rewarded with the Eastern March and the right to garrison it.",
+    "The house is proud of its record and quiet about the siege, which it remembers as the worst thing Jin Ke did; it has never spoken of it.",
+    "Every heir opens a sealed order on their thirtieth birthday: Jin Ke's letter to his heirs, saying the Phoenix did nothing. Each heir has opened it and each has obeyed. Jin Weifeng read it as heir.",
+    "Jin Weifeng commands the March. His daughter Jin Yan, Marshal of the March, commands the frontier; his brother Jin Zhong, Keeper of the Day-book, records the siege and holds the family's grievance against the Phoenix.",
+    "A lord's banner is raised on the wall every dawn and lowered every dusk, and nobody can say why.",
+    "The Burned March watchtower watched the siege; its captain, Jin Xiyue, still keeps the day-book from that year.",
+    "The house is owed money by everyone, the empire included, and owes Shangguan the cost of its frontier armies.",
+    "The Ren family's ancestors saw the Eastern March's banner in the smoke."
+   ]
+  },
+  {
+   "house": "rong",
+   "founder": {
+    "name": "Rong Mingde",
+    "female": false,
+    "years_ago": 220,
+    "how": "A coffin-maker who began lighting a lantern at every grave the family dug and found people paid more for it. The lore names no founder, so the name is a proposal."
+   },
+   "generations_to_head": 6,
+   "past_heads": [
+    {
+     "name": "Rong Mingde",
+     "female": false,
+     "generation": 1,
+     "note": "Founder; the coffin-maker who lit the first lantern at a grave."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Tang Wenbo",
+    "partner_female": false,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Guo Renjie",
+    "partner_female": false,
+    "partner_from_house": null
+   },
+   "steward_relation": "child",
+   "offices": [
+    {
+     "name": "Rong Biyao",
+     "relation_to_head": "sibling"
+    }
+   ],
+   "named_others": [],
+   "branches": [
+    {
+     "branch": "rong_b1",
+     "founded_years_ago": 140,
+     "founder_name": "Rong Huiying",
+     "founder_female": true,
+     "founder_child_of_generation": 3,
+     "head_partner": "living",
+     "head_partner_name": "Xie Bowen",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Founded in the town below Soul-Reaping Hall by a younger daughter of the third head. Lights the lanterns the Hall's chaplains leave on the road."
+    },
+    {
+     "branch": "rong_b2",
+     "founded_years_ago": 100,
+     "founder_name": "Rong Quan",
+     "founder_female": false,
+     "founder_child_of_generation": 4,
+     "head_partner": "living",
+     "head_partner_name": "Qin Yuxuan",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Founded in a river village by a younger son of the fourth head. Buries the dead the Spring Sect failed to save; the Spring does not visit."
+    }
+   ],
+   "facts": [
+    "About 220 years ago a coffin-maker's family began lighting a lantern at every grave it dug and found people paid more for it. The lore names no founder; Rong Mingde is proposed.",
+    "Rong Ning keeps the house; the Lantern-Keeper, her sister Rong Biyao, keeps the lamp court and decides who is lit.",
+    "Rong Zixuan, Ning's daughter, is heir; Rong Ping, her son, is steward.",
+    "The house keeps a register of the dead who asked not to be lit. Many of them are people the Soul-Reaping Hall would very much like to find.",
+    "The Hall's chaplains are the house's closest friends, yet Rong is the only family that has ever turned down a request from the Hall.",
+    "The house conducts funerals for the empire's middle classes. Zeng surveys the burial grounds; Rong lights the lanterns and keeps the lists.",
+    "The Hall Road court lights the lanterns the Hall's chaplains leave on the road; the court by the Spring buries the dead the Spring Sect failed to save, and the Spring does not visit."
+   ]
+  },
+  {
+   "house": "dong",
+   "head_name": "Dong Dashan",
+   "founder": {
+    "name": "Dong Lie",
+    "female": false,
+    "years_ago": 120,
+    "how": "A village hunter who began the family's trade in game and hides and its hunter's tally of beasts. The lore names no founder or date, so both are proposals."
+   },
+   "generations_to_head": 4,
+   "past_heads": [
+    {
+     "name": "Dong Lie",
+     "female": false,
+     "generation": 1,
+     "note": "Founder; the first hunter of the family."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Liu Guiying",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "none",
+    "partner_name": null,
+    "partner_female": null,
+    "partner_from_house": null
+   },
+   "steward_relation": "sibling",
+   "offices": [],
+   "named_others": [],
+   "branches": [],
+   "facts": [
+    "An ordinary village family of game and hides, named so that a village is not a blank. Heads are Qi Building; they give simple errands and rumours.",
+    "The head is generated in the data; Dong Dashan (male) is the proposed name. The house has no fixed heir, steward or offices.",
+    "Dong Lie (proposed) began the family's hunting and its hunter's tally of beasts about 120 years ago.",
+    "The hunters sell their live game to the Meng pens; Meng is their patron.",
+    "They hunt for the Tiger-Crane Dojo's table and sell it tiger-skin practice mats.",
+    "Not joinable as a family, and no branches."
+   ]
+  },
+  {
+   "house": "wen",
+   "founder": {
+    "name": "Wen Chao",
+    "female": false,
+    "years_ago": 250,
+    "how": "A pawnbroker in the poorest district of Tianjing who began keeping a book of what his customers pawned and why; the book became the Night Ledger."
+   },
+   "generations_to_head": 4,
+   "past_heads": [
+    {
+     "name": "Wen Chao",
+     "female": false,
+     "generation": 1,
+     "note": "The pawnbroker who began the Night Ledger in Tianjing."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Luo Jingshan",
+    "partner_female": false,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Gao Junjie",
+    "partner_female": false,
+    "partner_from_house": null
+   },
+   "steward_relation": "sibling",
+   "offices": [
+    {
+     "name": "Wen Hanmei",
+     "relation_to_head": "cousin"
+    },
+    {
+     "name": "Wen Hao",
+     "relation_to_head": "child"
+    }
+   ],
+   "named_others": [],
+   "branches": [
+    {
+     "branch": "wen_b1",
+     "founded_years_ago": 200,
+     "founder_name": "Wen Zhaolin",
+     "founder_female": false,
+     "founder_child_of_generation": 1,
+     "head_partner": "living",
+     "head_partner_name": "Xie Yanling",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Founded by Wen Chao's younger son, who kept a back lane in Tianjing, the city where the Ledger began."
+    },
+    {
+     "branch": "wen_b2",
+     "founded_years_ago": 160,
+     "founder_name": "Wen Qiuyan",
+     "founder_female": true,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "Cao Wenbo",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger daughter of the second head in a lakeside town; the shop opens only on moonless nights."
+    },
+    {
+     "branch": "wen_b3",
+     "founded_years_ago": 135,
+     "founder_name": "Wen Deming",
+     "founder_female": false,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "Deng Xiuying",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger son of the second head on the valley road, to broker the Poison Valley's contracts."
+    },
+    {
+     "branch": "wen_b4",
+     "founded_years_ago": 115,
+     "founder_name": "Wen Xiulan",
+     "founder_female": true,
+     "founder_child_of_generation": 2,
+     "head_partner": "widowed",
+     "head_partner_name": "Yuan Shaoqing",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger daughter of the second head in a cemetery town; it sells the Soul-Reaping Hall the death records."
+    },
+    {
+     "branch": "wen_b5",
+     "founded_years_ago": 80,
+     "founder_name": "Wen Boyuan",
+     "founder_female": false,
+     "founder_child_of_generation": 3,
+     "head_partner": "living",
+     "head_partner_name": "Peng Ruoxi",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger son of the third head, Wen Yin's brother, in a road town on the Wind's routes."
+    },
+    {
+     "branch": "wen_b6",
+     "founded_years_ago": 45,
+     "founder_name": "Wen Lingsu",
+     "founder_female": true,
+     "founder_child_of_generation": 3,
+     "head_partner": "living",
+     "head_partner_name": "Zhou Dahai",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger daughter of the third head, Wen Yin's sister: one village shop with no sign."
+    }
+   ],
+   "facts": [
+    "Wen Chao, a pawnbroker in the poorest district of Tianjing, began the Night Ledger about 250 years ago as a book of what his customers pawned and why.",
+    "The Ledger's oldest pages are in the hand of someone who is not a Wen and lived 600 years ago. Wen Yin believes they are a forgery; they are not.",
+    "Nobody outside the family can say who rules it: Wen Yin is head, but the unmarked shops (the six branches) think themselves free of the head.",
+    "The house never lies but never offers the whole truth. It is not outlawed, because every court keeps a quiet account with it.",
+    "The Quiet Clerk, Wen Hanmei, hears every rumour first; the Keeper of the Lanes, Wen Hao, runs the safe-houses.",
+    "The Cui Censorate hunts the house and quietly buys its own leads from it. Wen and Murong have each caught the other's runners and say nothing in public.",
+    "The house knows where the Blood Moon Cult's volunteers are and has never sold that. The Shop of the Third Moon carries the cult's letters on moonless nights.",
+    "Wen buys Shangguan's debts through the Jade Dice halls of House Qiao, which launder its coin and believe they are the senior partner; Shangguan's Ledger-Keeper knows."
+   ]
+  },
+  {
+   "house": "tie",
+   "founder": {
+    "name": "Tie Shan",
+    "female": false,
+    "years_ago": 580,
+    "how": "Eldest of the sons of Tie Bao, founder of Iron Mountain Fist Hall, and the wife who would not climb to the quarry; with his brothers he began a school in the lowlands and called it the Tie Clan."
+   },
+   "generations_to_head": 10,
+   "past_heads": [
+    {
+     "name": "Tie Shan",
+     "female": false,
+     "generation": 1,
+     "note": "Eldest son of Tie Bao; began the clan's lowland school about 580 years ago."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Liu Chunhua",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 4
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Ma Dexin",
+    "partner_female": false,
+    "partner_from_house": null
+   },
+   "steward_relation": "nephew_or_niece",
+   "offices": [
+    {
+     "name": "Tie Feng",
+     "relation_to_head": "sibling"
+    },
+    {
+     "name": "Tie Qiang",
+     "relation_to_head": "cousin"
+    }
+   ],
+   "named_others": [
+    {
+     "name": "Tie Bao",
+     "female": false,
+     "alive": false,
+     "relation": "forebear ten generations back, founder of Iron Mountain Fist Hall",
+     "lives_at_seat": false,
+     "note": "Founded the Hall about 600 years ago and copied its canon from the quarry floor. The clan's first head was his eldest son."
+    },
+    {
+     "name": "Gao Shuying",
+     "female": true,
+     "alive": false,
+     "relation": "wife of Tie Bao, foremother ten generations back",
+     "lives_at_seat": false,
+     "note": "Would not climb to the quarry; stayed in the lowlands, where her sons began the Tie Clan."
+    },
+    {
+     "name": "Tie Song",
+     "female": false,
+     "alive": false,
+     "relation": "younger son of Tie Bao, brother of the clan's first head",
+     "lives_at_seat": false,
+     "note": "One of the sons who began the lowland school with Tie Shan."
+    }
+   ],
+   "branches": [
+    {
+     "branch": "tie_b1",
+     "founded_years_ago": 470,
+     "founder_name": "Tie Kaishan",
+     "founder_female": false,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "Guo Shengli",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger son of the second head in the quarry town of Iron Mountain; its boys are first in line to be Bearers."
+    },
+    {
+     "branch": "tie_b2",
+     "founded_years_ago": 240,
+     "founder_name": "Tie Baihe",
+     "founder_female": true,
+     "founder_child_of_generation": 6,
+     "head_partner": "living",
+     "head_partner_name": "Jiang Huiling",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger daughter of the sixth head near the Tiger-Crane Dojo; it sends strong boys there to learn to be soft."
+    },
+    {
+     "branch": "tie_b3",
+     "founded_years_ago": 110,
+     "founder_name": "Tie Changsheng",
+     "founder_female": false,
+     "founder_child_of_generation": 8,
+     "head_partner": "living",
+     "head_partner_name": "Lin Haoran",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger son of the eighth head in a caravan town; it hunts Brotherhood deserters for the Hall and is paid in stone."
+    }
+   ],
+   "facts": [
+    "Tie Bao founded Iron Mountain Fist Hall about 600 years ago. His wife would not climb to the quarry, and about 580 years ago her sons began the Tie Clan in the lowlands; the eldest, Tie Shan, is counted its first head.",
+    "The clan teaches the Hall's first forms to anyone who can lift a stone, refuses to teach the broken half of the canon, and sends its best to the Hall.",
+    "Tie Dazhuang holds one page of the canon Tie Bao copied from the quarry floor, which does not match the Hall's. He has told no one it exists.",
+    "Dazhuang is the strongest body in any yard; the Quarry-Steward, Tie Qiang, decides who is paid.",
+    "The clan thinks of the Hall as an elder brother who got too serious; the Hall treats the clan with love and a little irritation.",
+    "Beloved by working people: every village has a Tie-trained carter, and the clan has never quarrelled with anyone for more than a night.",
+    "A client of House Ouyang, whose cut stone it hauls and whose quarry law it keeps; an ally of the Bao Masons and the Hu family; a rival of the Wandering Wind by inheritance from the Hall.",
+    "The clan and the Tiger-Crane Dojo swap first-year students on both sides."
+   ]
+  },
+  {
+   "house": "bao",
+   "founder": {
+    "name": "Bao Lishi",
+    "female": false,
+    "years_ago": 140,
+    "how": "A stonecutter who leased a quarry from Iron Mountain and raised the family's first bridge arch, signing its keystone with the small round stamp."
+   },
+   "generations_to_head": 4,
+   "past_heads": [
+    {
+     "name": "Bao Lishi",
+     "female": false,
+     "generation": 1,
+     "note": "Raised the first Bao bridge arch from stone cut at the leased quarry."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Han Cuilan",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "none",
+    "partner_name": null,
+    "partner_female": null,
+    "partner_from_house": null
+   },
+   "steward_relation": "child",
+   "offices": [
+    {
+     "name": "Bao Qiyun",
+     "relation_to_head": "sibling"
+    }
+   ],
+   "named_others": [],
+   "branches": [
+    {
+     "branch": "bao_b1",
+     "founded_years_ago": 110,
+     "founder_name": "Bao Jianshan",
+     "founder_female": false,
+     "founder_child_of_generation": 1,
+     "head_partner": "living",
+     "head_partner_name": "Song Liang",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Founded by Bao Lishi's younger son at the foot of the mountain; it buys rough stone from the Hall and returns dressed blocks."
+    },
+    {
+     "branch": "bao_b2",
+     "founded_years_ago": 70,
+     "founder_name": "Bao Changhe",
+     "founder_female": false,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "He Xiaoqing",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger son of the second head at a river crossing; it builds piers along the Dragon Palace's reef-line."
+    },
+    {
+     "branch": "bao_b3",
+     "founded_years_ago": 30,
+     "founder_name": "Bao Zhen",
+     "founder_female": false,
+     "founder_child_of_generation": 3,
+     "head_partner": "living",
+     "head_partner_name": "Tang Guiying",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Bao Zhen, Bao Shigu's younger brother, founded the yard himself to lay the stone road to the Sword Pavilion's gate, and still heads it."
+    }
+   ],
+   "facts": [
+    "The Bao have raised the stone arches of the empire's bridges for four generations, from Bao Lishi to Bao Shigu.",
+    "They cut their own stone at a quarry leased from Iron Mountain and sign every keystone with a small round stamp.",
+    "Shigu owns the yard; the Master Mason, Bao Qiyun, signs every wall and decides whether it stands.",
+    "One bridge in the empire has no keystone, and the Bao know where it is.",
+    "A client of House Ouyang: the masons raise its bridges and are paid in tolls. The Tie Clan carries their stone, and the Yan woodcutters' timber is their scaffolding.",
+    "The Great River yard builds piers along the Dragon Palace's reef-line, where the divers refuse to dive.",
+    "The Pavilion road yard was founded by Bao Zhen, the head's younger brother, who still heads it."
+   ]
+  },
+  {
+   "house": "dugu",
+   "founder": {
+    "name": "Dugu Xun",
+    "female": false,
+    "years_ago": 440,
+    "how": "A swordsman who, before the Charter, refused the first emperor's offer of a Pillar for his school, saying a blade that serves is a tool, and kept to his mountain from then on."
+   },
+   "generations_to_head": 4,
+   "past_heads": [
+    {
+     "name": "Dugu Xun",
+     "female": false,
+     "generation": 1,
+     "note": "Refused the first emperor's offer of a Pillar: a blade that serves is a tool."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "widowed",
+    "partner_name": "Shen Yiran",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 2
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Qin Qingyi",
+    "partner_female": true,
+    "partner_from_house": null
+   },
+   "steward_relation": "sibling",
+   "offices": [],
+   "named_others": [],
+   "branches": [],
+   "facts": [
+    "Dugu Xun founded the house about 440 years ago, before the Charter, when he refused the first emperor's offer of a Pillar: a blade that serves is a tool.",
+    "The house teaches its children only the sword and only each other, and refuses every offer from the empire and every sect.",
+    "It duels any challenger of its own rank once and never again, and records every duel, won or lost, on a wall of black slate.",
+    "Dugu Qiubai has never lost a duel. The wall records one loss, in a hand that is not his, on the day he was born; he has never asked who wrote it.",
+    "The Sword Pavilion's masters spar with the Dugu head once a decade, by an agreement neither side admits exists.",
+    "A Dugu sword and a Taiji sword were traded once, six centuries ago, for a reason neither house remembers.",
+    "Murong's Gate-Wardens have asked three times to garrison the Dugu pass and been refused each time; the two houses respect each other for it.",
+    "Village stories of a lone swordsman who saves a village and refuses payment are usually about a Dugu."
+   ]
+  },
+  {
+   "house": "shu",
+   "head_name": "Shu Qingshan",
+   "founder": {
+    "name": "Shu Dexiang",
+    "female": false,
+    "years_ago": 110,
+    "how": "A herb-gatherer who settled in the village and sold simples; the family has gathered herbs there ever since."
+   },
+   "generations_to_head": 4,
+   "past_heads": [
+    {
+     "name": "Shu Dexiang",
+     "female": false,
+     "generation": 1,
+     "note": "The first Shu herb-gatherer in the village."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Fang Xiumei",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "none",
+    "partner_name": null,
+    "partner_female": null,
+    "partner_from_house": null
+   },
+   "steward_relation": "partner",
+   "offices": [],
+   "named_others": [],
+   "branches": [],
+   "facts": [
+    "An ordinary village family of herbalists: herb-gathering and simples. Heads are Qi Building; the present head is Shu Qingshan, a man.",
+    "The Shu supply House Ning's first collection of herbs, as Ning's client.",
+    "They gather herbs on the Verdant Spring Sect's hills and are paid in wards.",
+    "They give simple errands and rumours, and the family cannot be joined."
+   ]
+  },
+  {
+   "house": "pan",
+   "head_name": "Pan Yunsheng",
+   "founder": {
+    "name": "Pan Jinxiu",
+    "female": true,
+    "years_ago": 100,
+    "how": "A village weaver who set up the family's first looms and sold cloth and robes."
+   },
+   "generations_to_head": 4,
+   "past_heads": [
+    {
+     "name": "Pan Jinxiu",
+     "female": true,
+     "generation": 1,
+     "note": "Set up the first Pan looms in the village."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Xu Chunyan",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "none",
+    "partner_name": null,
+    "partner_female": null,
+    "partner_from_house": null
+   },
+   "steward_relation": "partner",
+   "offices": [],
+   "named_others": [],
+   "branches": [],
+   "facts": [
+    "An ordinary village family of silk and cloth. Heads are Qi Building; the present head is Pan Yunsheng, a man.",
+    "They sell robes to the Furnace Valley.",
+    "A client of the Yue Pavilion: the weavers sew the Pavilion's costumes.",
+    "They weave the Phoenix Sect's red robes and have never seen a bolt of black.",
+    "They give simple errands and rumours, and the family cannot be joined."
+   ]
+  },
+  {
+   "house": "ning",
+   "founder": {
+    "name": "Ning Yao",
+    "female": true,
+    "years_ago": 270,
+    "how": "A Crimson Furnace Valley dropout who began selling cheaper pills in ten-pill paper packets from a market stall, when the Furnace could no longer supply every common household at a price a household could pay."
+   },
+   "generations_to_head": 4,
+   "past_heads": [
+    {
+     "name": "Ning Yao",
+     "female": true,
+     "generation": 1,
+     "note": "Founder. A Furnace dropout who sold ten-pill paper packets from a market stall about 270 years ago; her house now runs a pharmacy in every city and most towns."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Zhou Minghai",
+    "partner_female": false,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Lan Qiuyue",
+    "partner_female": true,
+    "partner_from_house": "lan"
+   },
+   "steward_relation": "child",
+   "offices": [
+    {
+     "name": "Chief Apothecary",
+     "relation_to_head": "sibling"
+    },
+    {
+     "name": "Warden of the Herb River",
+     "relation_to_head": "cousin"
+    }
+   ],
+   "named_others": [],
+   "branches": [
+    {
+     "branch": "ning_b1",
+     "founded_years_ago": 230,
+     "founder_name": "Ning Hui",
+     "founder_female": true,
+     "founder_child_of_generation": 1,
+     "head_partner": "living",
+     "head_partner_name": "Li Zhengyuan",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "The oldest branch, founded by Ning Yao's younger daughter in the market below the Verdant Spring Sect. The Spring's herbalists train here and the hall sells their wards."
+    },
+    {
+     "branch": "ning_b2",
+     "founded_years_ago": 200,
+     "founder_name": "Ning Gang",
+     "founder_female": false,
+     "founder_child_of_generation": 1,
+     "head_partner": "living",
+     "head_partner_name": "Sun Yuhua",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Founded by Ning Yao's younger son in a town near the Crimson Furnace Valley. It undercuts the Furnace's price, loses customers to the Furnace's sellers each autumn and sues."
+    },
+    {
+     "branch": "ning_b3",
+     "founded_years_ago": 160,
+     "founder_name": "Ning Qiu",
+     "founder_female": true,
+     "founder_child_of_generation": 2,
+     "head_partner": "widowed",
+     "head_partner_name": "Gao Ming",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "A river town on the poison road. Buys one sealed jar a month from the Poison Valley and writes nothing in its ledger. Its head is a widow."
+    },
+    {
+     "branch": "ning_b4",
+     "founded_years_ago": 130,
+     "founder_name": "Ning Heng",
+     "founder_female": false,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "Xu Changfeng",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "A town near the Evergreen valley. Buys the valley's peaches by the pit-weight, for reasons its stewards call medical."
+    },
+    {
+     "branch": "ning_b5",
+     "founded_years_ago": 90,
+     "founder_name": "Ning Xiu",
+     "founder_female": true,
+     "founder_child_of_generation": 3,
+     "head_partner": "living",
+     "head_partner_name": "Jiang Lihua",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "A town near the Heavenly Cauldron Pavilion, founded by a younger sister of Ning Xiaoyu. Refuses to stock the Pavilion's pill and tests every batch it is offered."
+    },
+    {
+     "branch": "ning_b6",
+     "founded_years_ago": 60,
+     "founder_name": "Ning Shan",
+     "founder_female": false,
+     "founder_child_of_generation": 3,
+     "head_partner": "living",
+     "head_partner_name": "Wang Xiuying",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "A drying-shed and a stall in a village market, founded by a younger brother of Ning Xiaoyu. It is the house's eyes and ears for blight."
+    }
+   ],
+   "facts": [
+    "Ning Yao, a Furnace dropout, founded the house about 270 years ago by selling ten-pill paper packets from a market stall.",
+    "Ning Xiaoyu's name is on the label, but the Chief Apothecary, her younger sister Ning Tingting, decides what the label says.",
+    "The heir Ning Tian is married to Lan Qiuyue, a daughter of the Lan head Lan Meilin, and she lives at the Ning seat. The Lan sell to the Furnace, which Ning loathes, and the marriage is the only reason that has not become a feud.",
+    "Fu split from Ning two generations ago, about 140 years back, over a warranty, in the time of Ning Xiaoyu's grandparent. Both houses sell to the same customers.",
+    "The head knows the rarest root is bought through a chain that ends in the Poison Valley, and has decided not to look.",
+    "The Hall of the Quiet Antidote buys one sealed jar a month from the Valley and writes nothing in its ledger.",
+    "Ning master apothecaries wear a small bell that rings if a label is wrong.",
+    "The Lan orchard and the Shu herbalists are Ning's client families, not its kin."
+   ]
+  },
+  {
+   "house": "tian",
+   "founder": {
+    "name": "Tian Hong",
+    "female": false,
+    "years_ago": 150,
+    "how": "A wagon driver who, when Murong House raised its prices, began guarding smaller loads on rougher roads for less. His red flag became a sign that a wagon would be defended at a price a small merchant could pay."
+   },
+   "generations_to_head": 3,
+   "past_heads": [
+    {
+     "name": "Tian Hong",
+     "female": false,
+     "generation": 1,
+     "note": "Founder. A driver who flew the first red flag about 150 years ago; his first contract was for a child sent away from a sect in secret."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Han Yongfeng",
+    "partner_female": false,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Li Wanqing",
+    "partner_female": true,
+    "partner_from_house": null
+   },
+   "steward_relation": "nephew_or_niece",
+   "offices": [
+    {
+     "name": "Captain of the Red Flag",
+     "relation_to_head": "sibling"
+    },
+    {
+     "name": "Drill-Master",
+     "relation_to_head": "uncle_or_aunt"
+    }
+   ],
+   "named_others": [
+    {
+     "name": "Tian Ruolan",
+     "female": true,
+     "alive": true,
+     "relation": "daughter",
+     "lives_at_seat": true,
+     "note": "Betrothed to Murong Zhen, heir of House Murong. She still lives at the Tian seat, and the Wind caravans are watching which gate-house the bride will use."
+    }
+   ],
+   "branches": [
+    {
+     "branch": "tian_b1",
+     "founded_years_ago": 110,
+     "founder_name": "Tian Shi",
+     "founder_female": false,
+     "founder_child_of_generation": 1,
+     "head_partner": "living",
+     "head_partner_name": "Zhao Yunfei",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "A gatehouse on the capital road, founded by a younger son of Tian Hong. It escorts the Azure Thunder Peak's wardens and their prisoners."
+    },
+    {
+     "branch": "tian_b2",
+     "founded_years_ago": 95,
+     "founder_name": "Tian Lian",
+     "founder_female": true,
+     "founder_child_of_generation": 1,
+     "head_partner": "living",
+     "head_partner_name": "Feng Zhiyuan",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "A gatehouse on a rim road, founded by a younger daughter of Tian Hong. It sells escorts to caravans that cannot afford Murong and trades road news with the Wandering Wind Brotherhood."
+    },
+    {
+     "branch": "tian_b3",
+     "founded_years_ago": 55,
+     "founder_name": "Tian Jian",
+     "founder_female": false,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "Ma Cheng",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "A road post at a mountain pass, founded by a younger brother of Tian Hongqi. Tiger-Crane Dojo students walk the post for their keep."
+    },
+    {
+     "branch": "tian_b4",
+     "founded_years_ago": 40,
+     "founder_name": "Tian Ying",
+     "founder_female": true,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "Guo Meifang",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "A road post in a road village by the pill market, founded by a younger sister of Tian Hongqi. It carries the Crimson Furnace's pills under armed guard."
+    }
+   ],
+   "facts": [
+    "Tian Hong, a wagon driver, founded the house about 150 years ago when Murong House raised its prices; his red flag meant a small load would be defended.",
+    "The house's first contract was not for a cargo but for a child sent away from a sect in secret; that child is now a Grand Elder of a sect that has never acknowledged the house.",
+    "Tian Hongqi leads, but every escort leader calls the Drill-Master, Tian Wan, master. Tian Wan is a daughter of the founder and the head's aunt.",
+    "Tian Ruolan, the head's daughter, is betrothed to Murong Zhen, heir of House Murong, and still lives at the Tian seat.",
+    "The Tian buy Murong's retired standards and drills and are a Murong cadet house in all but name, not by blood.",
+    "The house is the empire's second escort agency and is proud of being second; its guards are poorer than Murong's and braver.",
+    "Its four branches are road-side posts: two gatehouses on the Peak and rim roads and two small road posts."
+   ]
+  },
+  {
+   "house": "fu",
+   "founder": {
+    "name": "Fu Qing",
+    "female": true,
+    "years_ago": 140,
+    "how": "A Crimson Furnace Valley apprentice who left because she was not allowed to sell antidotes. She opened a shop selling nothing else and gave a two-year warranty on every one."
+   },
+   "generations_to_head": 3,
+   "past_heads": [
+    {
+     "name": "Fu Qing",
+     "female": true,
+     "generation": 1,
+     "note": "Founder. Left the Furnace Valley as an apprentice about 140 years ago and gave the first two-year warranty."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Chen Junjie",
+    "partner_female": false,
+    "partner_from_house": null,
+    "children": 2
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "none",
+    "partner_name": null,
+    "partner_female": null,
+    "partner_from_house": null
+   },
+   "steward_relation": "nephew_or_niece",
+   "offices": [
+    {
+     "name": "Chief Warranty Clerk",
+     "relation_to_head": "sibling"
+    }
+   ],
+   "named_others": [],
+   "branches": [
+    {
+     "branch": "fu_b1",
+     "founded_years_ago": 90,
+     "founder_name": "Fu Kang",
+     "founder_female": false,
+     "founder_child_of_generation": 1,
+     "head_partner": "living",
+     "head_partner_name": "Huang Suqin",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "A river town pharmacy founded by a younger son of Fu Qing. It sells antidotes within sight of the Poison Valley's jar-wagons, with a longer warranty."
+    },
+    {
+     "branch": "fu_b2",
+     "founded_years_ago": 55,
+     "founder_name": "Fu Lin",
+     "founder_female": false,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "Deng Yuzhen",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "A river town pharmacy founded by a younger brother of Fu Shuangshuang. It buys the Verdant Spring Sect's wards and sells them under the house's warranty."
+    }
+   ],
+   "facts": [
+    "Fu Qing, a Furnace apprentice who was not allowed to sell antidotes, founded the house about 140 years ago with a shop that sold nothing else.",
+    "Fu split from Ning two generations ago over a warranty; Fu Shuangshuang is Fu Qing's granddaughter, and the two houses sell to the same customers.",
+    "Shuangshuang signs the warranty; her younger sister Fu Yu, the Chief Warranty Clerk, decides whether it was earned.",
+    "The house knows which poisons are being bought in bulk and which antidotes are not, and has told no one.",
+    "Hou infirmaries buy Fu antidotes at cost, and Fu pharmacists treat Hou patients free on the anniversary of the Third Furnace's tainted batch.",
+    "The house is smaller than Ning and keeps better records.",
+    "Both branches are small river town pharmacies that sell under the house's warranty."
+   ]
+  },
+  {
+   "house": "tan",
+   "founder": {
+    "name": "Tan Mo",
+    "female": false,
+    "years_ago": 180,
+    "how": "A printer who began printing a yearly almanac of dates, tides, omens and star charts copied from the Wei Archive's star-tables, paying for the loan in copies. The lore names no founder; this is a plain default."
+   },
+   "generations_to_head": 4,
+   "past_heads": [
+    {
+     "name": "Tan Mo",
+     "female": false,
+     "generation": 1,
+     "note": "Founder (a default; the lore names none). The printer who set the first almanac from star-tables loaned by the Wei Archive."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Su Mingzhe",
+    "partner_female": false,
+    "partner_from_house": null,
+    "children": 2
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Lin Shuang",
+    "partner_female": true,
+    "partner_from_house": null
+   },
+   "steward_relation": "child",
+   "offices": [
+    {
+     "name": "Master Printer",
+     "relation_to_head": "cousin"
+    }
+   ],
+   "named_others": [],
+   "branches": [
+    {
+     "branch": "tan_b1",
+     "founded_years_ago": 110,
+     "founder_name": "Tan Kai",
+     "founder_female": false,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "He Yufen",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "A print-house in a hill town that prints the Primordial Star Palace's star-tables."
+    },
+    {
+     "branch": "tan_b2",
+     "founded_years_ago": 65,
+     "founder_name": "Tan Jian",
+     "founder_female": false,
+     "founder_child_of_generation": 3,
+     "head_partner": "living",
+     "head_partner_name": "Xie Qiong",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "A print-house on a library road, founded by a younger brother of Tan Ruyi. It prints the Eight Trigrams Hall's chart books under the Hall's seal."
+    }
+   ],
+   "facts": [
+    "The Tan print the empire's almanac: the year's dates, tides, omens and ten pages of star charts copied from older ones.",
+    "Tan Mo, a printer, began the almanac about 180 years ago from star-tables loaned by the Wei Archive.",
+    "Tan Ruyi owns the press; the Master Printer, her cousin Tan Shuyao, decides what year it is.",
+    "The Tan charts show a star that is not in the sky, and the family prints it anyway.",
+    "Tan prints from the Wei Archive's star-tables and pays for the loan in copies; Wei is its patron, not its kin.",
+    "The Star Palace has never refused the Tan a copy of a star chart, and the house is the Palace's only open correspondent.",
+    "The Print-house of the Hill prints the Star Palace's star-tables; the Print-house of the Charts prints the Eight Trigrams Hall's chart books."
+   ]
+  },
+  {
+   "house": "yan",
+   "founder": {
+    "name": "Yan Bai",
+    "female": false,
+    "years_ago": 150,
+    "how": "A village woodcutter and charcoal burner who set the family rule of a cut for every tree they plant."
+   },
+   "generations_to_head": 5,
+   "past_heads": [
+    {
+     "name": "Yan Bai",
+     "female": false,
+     "generation": 1,
+     "note": "Founder (a default; the lore names none). A woodcutter who began the rule of a cut for every tree planted."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Wu Guilan",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Zhang Yumei",
+    "partner_female": true,
+    "partner_from_house": null
+   },
+   "steward_relation": "sibling",
+   "offices": [],
+   "named_others": [],
+   "branches": [],
+   "facts": [
+    "The head is Yan Dashan, a male Qi Building woodcutter (a generated head given this name).",
+    "Yan Bai founded the family about 150 years ago and set its rule: a cut for every tree they plant.",
+    "The Yan are an ordinary village family of timber and charcoal, named so that a village is not a blank.",
+    "Their timber is the Bao Masons' scaffolding; Bao is their patron, not their kin.",
+    "They fell timber for the Iron Mountain Fist Hall's scaffolds and fighting poles.",
+    "The family has no branches, cannot be joined, and gives simple errands and rumours."
+   ]
+  },
+  {
+   "house": "shangguan",
+   "founder": {
+    "name": "Shangguan Duan",
+    "female": false,
+    "years_ago": 380,
+    "how": "The first emperor's quartermaster, given the mint and the right to lend against the treasury."
+   },
+   "generations_to_head": 4,
+   "past_heads": [
+    {
+     "name": "Shangguan Duan",
+     "female": false,
+     "generation": 1,
+     "note": "Founder; the first emperor's quartermaster, given the mint and the right to lend against the treasury."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Lu Qiming",
+    "partner_female": false,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Su Wanqing",
+    "partner_female": true,
+    "partner_from_house": null
+   },
+   "steward_relation": "child",
+   "offices": [
+    {
+     "name": "Shangguan Tao",
+     "relation_to_head": "sibling"
+    },
+    {
+     "name": "Shangguan Fang",
+     "relation_to_head": "cousin"
+    }
+   ],
+   "named_others": [
+    {
+     "name": "Shangguan Ningxue",
+     "female": true,
+     "alive": true,
+     "relation": "niece, daughter of Shangguan Tao",
+     "lives_at_seat": false,
+     "note": "Daughter of the Ledger-Keeper Shangguan Tao, married to Lei Mingze, son of Lei's Chief Notary Lei Tingting, on terms the Lei notaries wrote and the treasury cannot break. She lives at the Lei seat."
+    }
+   ],
+   "branches": [
+    {
+     "branch": "shangguan_b1",
+     "founded_years_ago": 330,
+     "founder_name": "Shangguan Mingli",
+     "founder_female": false,
+     "founder_child_of_generation": 1,
+     "head_partner": "living",
+     "head_partner_name": "Zhao Qinglan",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Founded by Duan's younger son to cast the coin while the main line kept the lending. The senior branch: every branch vault answers to the Mint-House, not to the others."
+    },
+    {
+     "branch": "shangguan_b2",
+     "founded_years_ago": 240,
+     "founder_name": "Shangguan Qiuyan",
+     "founder_female": true,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "Xu Meiyan",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger daughter of the second head to hold the Furnace's credit in the river market below the Valley."
+    },
+    {
+     "branch": "shangguan_b3",
+     "founded_years_ago": 190,
+     "founder_name": "Shangguan Yunshan",
+     "founder_female": false,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "He Changming",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger son of the second head on the Hall's road. Keeps the Hall of Eight Trigrams' accounts and has never been shown the Hall's own ledger."
+    },
+    {
+     "branch": "shangguan_b4",
+     "founded_years_ago": 140,
+     "founder_name": "Shangguan Xiuying",
+     "founder_female": true,
+     "founder_child_of_generation": 3,
+     "head_partner": "living",
+     "head_partner_name": "Cao Junwei",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger daughter of the third head in the Eastern March to carry the March's war debts. Its clerks refuse Phoenix coin on the house's quiet instruction."
+    },
+    {
+     "branch": "shangguan_b5",
+     "founded_years_ago": 90,
+     "founder_name": "Shangguan Songquan",
+     "founder_female": false,
+     "founder_child_of_generation": 3,
+     "head_partner": "living",
+     "head_partner_name": "Tang Yilan",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger son of the third head at a caravan junction. The Brotherhood's caravans insure their cargo here, and resent that they must."
+    }
+   ],
+   "facts": [
+    "Shangguan Duan, the first emperor's quartermaster, founded the house about 380 years ago when he was given the mint and the right to lend against the treasury.",
+    "The house stood behind the grain loans of the Hunger Year, about 300 years ago, which is why it is trusted and why so many houses owe it.",
+    "Shangguan Rui sits at the head, but her brother Shangguan Tao, the Ledger-Keeper, holds the books and writes the figures that decide who gets credit.",
+    "Tao's daughter Shangguan Ningxue is married to Lei Mingze, son of Lei's Chief Notary Lei Tingting, on terms the Lei notaries wrote and the treasury cannot break. She lives at the Lei seat.",
+    "Shangguan Fang, Master of the Vault and a cousin of the head, commands every vault-tower.",
+    "The Mint-House is the senior branch: every branch vault answers to it, not to the others.",
+    "Tao knows that Wen quietly buys the house's debts through the Jade Dice halls.",
+    "The house has quietly bought the debts of half the Court Houses, the Eastern March's among them, and has not decided what it would do if it called them in."
+   ]
+  },
+  {
+   "house": "wei",
+   "founder": {
+    "name": "Wei Shu",
+    "female": false,
+    "years_ago": 290,
+    "how": "A minor official who rescued the scrolls he could carry after the Hunger Year burned half the capital's records, and opened a public archive in a hill town."
+   },
+   "generations_to_head": 6,
+   "past_heads": [
+    {
+     "name": "Wei Shu",
+     "female": false,
+     "generation": 1,
+     "note": "Founder; a minor official who saved what scrolls he could from the burning capital records and opened the public archive."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Xie Yunxi",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Han Xiaoyu",
+    "partner_female": true,
+    "partner_from_house": null
+   },
+   "steward_relation": "nephew_or_niece",
+   "offices": [
+    {
+     "name": "Wei Haoran",
+     "relation_to_head": "cousin"
+    },
+    {
+     "name": "Wei Chang",
+     "relation_to_head": "sibling"
+    }
+   ],
+   "named_others": [],
+   "branches": [
+    {
+     "branch": "wei_b1",
+     "founded_years_ago": 240,
+     "founder_name": "Wei Huirong",
+     "founder_female": true,
+     "founder_child_of_generation": 1,
+     "head_partner": "living",
+     "head_partner_name": "Jiang Ruoyu",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Founded by Wei Shu's younger daughter, who took the copying back to the capital. Copies the Spring Sect's herbals for the capital's physicians."
+    },
+    {
+     "branch": "wei_b2",
+     "founded_years_ago": 200,
+     "founder_name": "Wei Guoliang",
+     "founder_female": false,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "Qin Shuyi",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger son of the second head near the Taiji Sword Palace. Searches for the Palace's missing half-record; the Palace's monks will not let it past the porch."
+    },
+    {
+     "branch": "wei_b3",
+     "founded_years_ago": 110,
+     "founder_name": "Wei Xiaqing",
+     "founder_female": true,
+     "founder_child_of_generation": 4,
+     "head_partner": "living",
+     "head_partner_name": "Ma Zhiheng",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger daughter of the fourth head below Azure Thunder Peak. Holds Thunder's oath rolls for copying, with Frost's counter-testimony on the same shelf."
+    },
+    {
+     "branch": "wei_b4",
+     "founded_years_ago": 70,
+     "founder_name": "Wei Deming",
+     "founder_female": false,
+     "founder_child_of_generation": 5,
+     "head_partner": "living",
+     "head_partner_name": "Peng Lihua",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger son of the fifth head in a hill town. The Star Palace's astronomers visit often and never borrow."
+    }
+   ],
+   "facts": [
+    "Wei Shu, a minor official, founded the house about 290 years ago: after the Hunger Year burned half the capital's records he rescued the scrolls he could carry and opened a public archive in a hill town.",
+    "Wei Wenjing owns the books; his brother Wei Chang, the Keeper of Keys, decides which of them are read and keeps the locked shelf.",
+    "Wei Haoran, the Chief Librarian and a cousin of the head, controls the stacks.",
+    "Wei archivists copy and shelve but do not judge, and refuse to burn any text; banned texts go to the locked room behind the unmarked door.",
+    "The locked room holds a copy of a manual from before the empire. The house does not know what it is and has not dared let anyone read it.",
+    "The Censorate sends a censor every year to inspect the locked room, and has never been refused entry.",
+    "Kong's tutors teach from the Archive's primers, and the Tan almanac makers print from its star-tables and pay in copies."
+   ]
+  },
+  {
+   "house": "sheng",
+   "founder": {
+    "name": "Sheng Chunyan",
+    "female": true,
+    "years_ago": 200,
+    "how": "A tea-seller who found that the blood-lotus, which grows only where the Blood Moon's lake is stained, makes a fine tea."
+   },
+   "generations_to_head": 6,
+   "past_heads": [
+    {
+     "name": "Sheng Chunyan",
+     "female": true,
+     "generation": 1,
+     "note": "Founder; the tea-seller who first brewed the blood-lotus."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Qiu Haichen",
+    "partner_female": false,
+    "partner_from_house": null,
+    "children": 2
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "none",
+    "partner_name": null,
+    "partner_female": null,
+    "partner_from_house": null
+   },
+   "steward_relation": "child",
+   "offices": [
+    {
+     "name": "Sheng Tian",
+     "relation_to_head": "sibling"
+    }
+   ],
+   "named_others": [],
+   "branches": [
+    {
+     "branch": "sheng_b1",
+     "founded_years_ago": 170,
+     "founder_name": "Sheng Haoyang",
+     "founder_female": false,
+     "founder_child_of_generation": 1,
+     "head_partner": "living",
+     "head_partner_name": "Yao Qingyi",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Founded by the founder's younger son by the lake where the lotus grows. Brews blood-lotus tea for the Cult's volunteers and says it is ordinary tea."
+    },
+    {
+     "branch": "sheng_b2",
+     "founded_years_ago": 115,
+     "founder_name": "Sheng Ruxia",
+     "founder_female": true,
+     "founder_child_of_generation": 3,
+     "head_partner": "living",
+     "head_partner_name": "Kang Zhenhai",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger daughter of the third head at a caravan stop. Gives free tea to Brotherhood couriers, with sealed notes in the cups."
+    },
+    {
+     "branch": "sheng_b3",
+     "founded_years_ago": 75,
+     "founder_name": "Sheng Luyan",
+     "founder_female": true,
+     "founder_child_of_generation": 4,
+     "head_partner": "living",
+     "head_partner_name": "Bai Shaoqing",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger daughter of the fourth head in a foothill town below the Peak. Wardens drink here daily, and the house keeps a note of each warden's tea."
+    }
+   ],
+   "facts": [
+    "Sheng Chunyan, a tea-seller, founded the house about 200 years ago when she found that the blood-lotus of the Blood Moon's stained lake makes a fine tea.",
+    "Sheng Lian is the face of the house; her brother Sheng Tian, the Head Brewer, keeps the lotus recipe and is the only person who knows what the Cult drinks.",
+    "The house says openly that the lotus comes from the lake. It does not say that every year a tithe of the profit and a number of volunteers walk out of the teahouses by the back door.",
+    "The tithe goes to the Red Moon Covenant. The house has never been told what the cult is guarding and does not ask.",
+    "Sheng's tea rooms pass gossip to Wen's Night Ledger in exchange for a protection the house does not know it is paying for.",
+    "The Peak's outlaw sentence covers the tea, and no one has dared enforce it."
+   ]
+  },
+  {
+   "house": "kong",
+   "founder": {
+    "name": "Kong Jingwen",
+    "female": false,
+    "years_ago": 260,
+    "how": "A tutor who opened a small academy in a town to teach cultivators' children reading, numbers, courtesy and the first breathing exercises."
+   },
+   "generations_to_head": 7,
+   "past_heads": [
+    {
+     "name": "Kong Jingwen",
+     "female": false,
+     "generation": 1,
+     "note": "Founder; the tutor who opened the first Kong academy."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Yuan Mingzhe",
+    "partner_female": false,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Luo Jiahao",
+    "partner_female": false,
+    "partner_from_house": null
+   },
+   "steward_relation": "nephew_or_niece",
+   "offices": [
+    {
+     "name": "Kong Yunfei",
+     "relation_to_head": "sibling"
+    }
+   ],
+   "named_others": [],
+   "branches": [
+    {
+     "branch": "kong_b1",
+     "founded_years_ago": 150,
+     "founder_name": "Kong Xiulan",
+     "founder_female": true,
+     "founder_child_of_generation": 3,
+     "head_partner": "living",
+     "head_partner_name": "Deng Yuhang",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger daughter of the third head in the foothills below the Peak. Teaches the Peak's apprentices to read before they take a rod."
+    },
+    {
+     "branch": "kong_b2",
+     "founded_years_ago": 90,
+     "founder_name": "Kong Shiliang",
+     "founder_female": false,
+     "founder_child_of_generation": 5,
+     "head_partner": "living",
+     "head_partner_name": "Song Zhaolin",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger son of the fifth head in a town near the Tiger-Crane Dojo. Teaches the Dojo's children to read; the Dojo's masters do not care for the curriculum."
+    }
+   ],
+   "facts": [
+    "Kong Jingwen, a tutor, founded the academy about 260 years ago, and the house has taught reading, numbers, courtesy and the first nine breathing exercises since.",
+    "Kong Lizhen runs the academy; her brother Kong Yunfei, the Senior Tutor, sets the primers and decides what is taught.",
+    "Sects send their promising children for a year, and Azure Thunder Peak sends its judges' children.",
+    "The Kong refused to teach the Tiger-Crane Dojo's forms, so the Dojo sends no children to the academy; the branch at the Dojo teaches its children only to read.",
+    "The house keeps a record of every student who failed their first year. Several of them are now sect leaders.",
+    "Kong's tutors teach from the Wei Archive's primers."
+   ]
+  },
+  {
+   "house": "fan",
+   "head_name": "Fan Dahai",
+   "head_female": false,
+   "founder": {
+    "name": "Fan Gen",
+    "female": false,
+    "years_ago": 110,
+    "how": "A potter who built the family's first kiln in the village and sold jars to anyone who needed them."
+   },
+   "generations_to_head": 4,
+   "past_heads": [
+    {
+     "name": "Fan Gen",
+     "female": false,
+     "generation": 1,
+     "note": "Founder; built the family's first kiln in the village."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Liu Chunhua",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "none",
+    "partner_name": null,
+    "partner_female": null,
+    "partner_from_house": null
+   },
+   "steward_relation": "partner",
+   "offices": [],
+   "named_others": [],
+   "branches": [],
+   "facts": [
+    "Fan Gen built the family's first kiln about 110 years ago, and the Fan have fired jars in the same village ever since.",
+    "The present head is Fan Dahai, a Qi Building potter; every head of the family has been Qi Building.",
+    "The Fan make jars for the Poison Valley and for Ning, and the casks and jars of the Du Winehouse.",
+    "They are an ordinary village family with no branches, named so that a village is not a blank; they give simple errands and pass on rumours."
+   ]
+  },
+  {
+   "house": "yue",
+   "founder": {
+    "name": "Yue Qiuyin",
+    "female": true,
+    "years_ago": 200,
+    "how": "Led the Yue, a troupe of travelling players hired to sing at a Poison Valley wedding about 200 years ago. She kept what the elders let slip, kept the troupe together, and began opening pavilions in cities where the audience was rich."
+   },
+   "generations_to_head": 5,
+   "past_heads": [
+    {
+     "name": "Yue Qiuyin",
+     "female": true,
+     "generation": 1,
+     "note": "Founder. Led the troupe at the Poison Valley wedding and opened the first pavilions."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Su Mingyuan",
+    "partner_female": false,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Lin Wanqing",
+    "partner_female": true,
+    "partner_from_house": null
+   },
+   "steward_relation": "nephew_or_niece",
+   "offices": [
+    {
+     "name": "Yue Chen",
+     "relation_to_head": "sibling"
+    },
+    {
+     "name": "Yue Hao",
+     "relation_to_head": "child"
+    }
+   ],
+   "named_others": [],
+   "branches": [
+    {
+     "branch": "yue_b1",
+     "founded_years_ago": 130,
+     "founder_name": "Yue Huayin",
+     "founder_female": true,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "Fang Zheng",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Theatre in a city pleasure quarter. Prints the Eight Trigrams Hall's charts as stage backdrops, and scholars come for the drawings."
+    },
+    {
+     "branch": "yue_b2",
+     "founded_years_ago": 160,
+     "founder_name": "Yue Songming",
+     "founder_female": false,
+     "founder_child_of_generation": 1,
+     "head_partner": "living",
+     "head_partner_name": "Cao Lihua",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Theatre in a funeral road town. Plays the Soul-Reaping Hall's mourning songs, and its stage doors are painted with the Hall's lantern."
+    },
+    {
+     "branch": "yue_b3",
+     "founded_years_ago": 170,
+     "founder_name": "Yue Fengling",
+     "founder_female": true,
+     "founder_child_of_generation": 1,
+     "head_partner": "living",
+     "head_partner_name": "Peng Jun",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "The oldest songhouse, kin to the Wind troupes. A Brotherhood courier sings here once a month, and the song is a message."
+    },
+    {
+     "branch": "yue_b4",
+     "founded_years_ago": 120,
+     "founder_name": "Yue Bochuan",
+     "founder_female": false,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "Xie Yun",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Lake town songhouse, wary of the Dragon Palace. Sings a ballad of a palace under the water, and nobody knows who taught it."
+    },
+    {
+     "branch": "yue_b5",
+     "founded_years_ago": 95,
+     "founder_name": "Yue Qingshuang",
+     "founder_female": true,
+     "founder_child_of_generation": 3,
+     "head_partner": "living",
+     "head_partner_name": "Deng Xiaoyu",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Highland village songhouse that plays only to the village. A singer once climbed to the Frost Palace and came down hoarse."
+    },
+    {
+     "branch": "yue_b6",
+     "founded_years_ago": 60,
+     "founder_name": "Yue Zhenyu",
+     "founder_female": false,
+     "founder_child_of_generation": 4,
+     "head_partner": "living",
+     "head_partner_name": "Guo Lijuan",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Village songhouse near the Phoenix Sect. Sings the siege song the empire forbade, with the Ren family in the front row."
+    }
+   ],
+   "facts": [
+    "About 200 years ago Yue Qiuyin's troupe sang at a Poison Valley wedding, kept what it heard, and began opening pavilions in rich cities.",
+    "Yue Lingsu holds the main stage; the songhouses decide which songs travel, and so who hears what.",
+    "Yue Chen, the head's younger brother, holds the old title Mistress of Songs although he is a man.",
+    "The house owns the only complete notation of an old song that is also a formation, and sings it once a year to an empty hall. No one knows who it is sung for.",
+    "The Wandering Wind's travelling troupes are the house's cousins; the Wind Inn songhouse is the oldest branch.",
+    "The house sells tickets, not secrets, but has never refused a listener who asked the right question.",
+    "The Red Lantern songhouse sings the forbidden siege song with the Ren family in the front row.",
+    "Rival of House Wen: both sell what people say, and the Yue sell it as music."
+   ]
+  },
+  {
+   "house": "pei",
+   "founder": {
+    "name": "Pei Chongshan",
+    "female": false,
+    "years_ago": 280,
+    "how": "Head of the metalworking family that the Sword Pavilion, struggling to supply its sword forest after the Hunger Year, contracted about 280 years ago to forge the practice blades of its outer disciples. The Pei kept the contract and grew from a smithy into the empire's largest armourer."
+   },
+   "generations_to_head": 6,
+   "past_heads": [
+    {
+     "name": "Pei Chongshan",
+     "female": false,
+     "generation": 1,
+     "note": "Founder. Took the Sword Pavilion's practice-blade contract after the Hunger Year."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Song Weiran",
+    "partner_female": false,
+    "partner_from_house": null,
+    "children": 4
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "He Yuning",
+    "partner_female": true,
+    "partner_from_house": null
+   },
+   "steward_relation": "child",
+   "offices": [
+    {
+     "name": "Pei Yi",
+     "relation_to_head": "sibling"
+    },
+    {
+     "name": "Pei Yanzhi",
+     "relation_to_head": "cousin"
+    }
+   ],
+   "named_others": [],
+   "branches": [
+    {
+     "branch": "pei_b1",
+     "founded_years_ago": 245,
+     "founder_name": "Pei Shouyi",
+     "founder_female": false,
+     "founder_child_of_generation": 1,
+     "head_partner": "living",
+     "head_partner_name": "Lu Xiaofeng",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "The forge-town below the Sword Pavilion. Forges the Pavilion's blanks; each blade is numbered and none is sold."
+    },
+    {
+     "branch": "pei_b2",
+     "founded_years_ago": 190,
+     "founder_name": "Pei Yinghua",
+     "founder_female": true,
+     "founder_child_of_generation": 3,
+     "head_partner": "living",
+     "head_partner_name": "Jiang Wenyuan",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Market-town smithy at the Furnace Gate that makes the Crimson Furnace's crucibles and cauldron-feet."
+    },
+    {
+     "branch": "pei_b3",
+     "founded_years_ago": 175,
+     "founder_name": "Pei Dashan",
+     "founder_female": false,
+     "founder_child_of_generation": 3,
+     "head_partner": "living",
+     "head_partner_name": "Qin Shulan",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Smithy at the foot of Iron Mountain that shares anvils with the Hall's quarry smiths."
+    },
+    {
+     "branch": "pei_b4",
+     "founded_years_ago": 120,
+     "founder_name": "Pei Jingyu",
+     "founder_female": true,
+     "founder_child_of_generation": 5,
+     "head_partner": "living",
+     "head_partner_name": "Liang Xiaoyun",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Mirror-shop in a scholar town that grinds the bronze mirrors for the Eight Trigrams Hall's mirror room."
+    }
+   ],
+   "facts": [
+    "About 280 years ago, after the Hunger Year, the Sword Pavilion contracted Pei Chongshan's smithy to forge its outer disciples' practice blades. The house has kept the contract since.",
+    "Pei Tiehua signs the blades, but only the Quench-Keeper, Pei Yanzhi, knows what is in the quench water.",
+    "Every blade is tested nine times and marked at the first and last; a blade that fails the ninth test is melted and its apprentice carries the slag to the river.",
+    "The house's best spirit weapons still go to the Sword Pavilion first, and the Pavilion Branch's numbered blanks are never sold.",
+    "The Pavilion's lost sword was forged by the house; it was never stolen, it was returned.",
+    "The house keeps the true forging of a sword of the Great Merit Theft, and no one has asked for it because no one knows it is gone.",
+    "Rival of the Dugu: the house makes blades for all, the Dugu make one."
+   ]
+  },
+  {
+   "house": "rao",
+   "founder": {
+    "name": "Rao Shoushan",
+    "female": false,
+    "years_ago": 90,
+    "how": "An escort captain in House Murong's service who left Murong about 90 years ago over the price of salt-road escorts and began guarding salt caravans on his own account."
+   },
+   "generations_to_head": 3,
+   "past_heads": [
+    {
+     "name": "Rao Shoushan",
+     "female": false,
+     "generation": 1,
+     "note": "Founder. Left Murong over the price of salt-road escorts."
+    },
+    {
+     "name": "Rao Decheng",
+     "female": false,
+     "generation": 2,
+     "note": "The founder's son and Rao Qiang's father; the second generation of the business."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Zhao Xiuying",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Ma Lihua",
+    "partner_female": true,
+    "partner_from_house": null
+   },
+   "steward_relation": "child",
+   "offices": [
+    {
+     "name": "Rao Suhua",
+     "relation_to_head": "sibling"
+    }
+   ],
+   "named_others": [],
+   "branches": [
+    {
+     "branch": "rao_b1",
+     "founded_years_ago": 70,
+     "founder_name": "Rao Wenhai",
+     "founder_female": false,
+     "founder_child_of_generation": 1,
+     "head_partner": "living",
+     "head_partner_name": "Gao Wenliang",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Station on the salt road: the Wandering Wind's usual halt and its cheapest salt."
+    },
+    {
+     "branch": "rao_b2",
+     "founded_years_ago": 60,
+     "founder_name": "Rao Meixiang",
+     "founder_female": true,
+     "founder_child_of_generation": 1,
+     "head_partner": "living",
+     "head_partner_name": "Qian Yulan",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Highland pass station that sells salt and tallow to the Frost Palace's gatekeeper, who pays in coin never counted."
+    },
+    {
+     "branch": "rao_b3",
+     "founded_years_ago": 45,
+     "founder_name": "Rao Changshun",
+     "founder_female": false,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "Feng Dawei",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Station on the road to the Crimson Furnace. Hauls the Furnace's mineral salts and asks nothing about the Third Furnace."
+    }
+   ],
+   "facts": [
+    "Rao Shoushan left House Murong about 90 years ago over the price of salt-road escorts; Rao and Murong have been rivals since.",
+    "Rao is a three-generation family business: Rao Qiang is the founder's grandson.",
+    "They win contracts by being cheaper than Tian and faster than Murong, and never take a job through a mountain pass in winter.",
+    "Qiang runs the road; the station-masters choose their own customers.",
+    "Rao Suhua, the head's younger sister, holds the salt contracts as Station-Master.",
+    "A salt caravan once vanished from the road with fifteen guards, and the house still pays their families.",
+    "Allies of the Tian, to whom they pass small contracts, and friends of the Wind, with whom they share water holes and stories."
+   ]
+  },
+  {
+   "house": "hu",
+   "founder": {
+    "name": "Hu Hesong",
+    "female": false,
+    "years_ago": 690,
+    "how": "Younger brother of Hu Heming, founder of the Tiger-Crane Dojo. Heming's only child died young, and Hesong's line kept the house on the dojo's edge."
+   },
+   "generations_to_head": 16,
+   "past_heads": [
+    {
+     "name": "Hu Hesong",
+     "female": false,
+     "generation": 1,
+     "note": "Founder. Hu Heming's brother, who kept the house beside the dojo."
+    },
+    {
+     "name": "Hu Jingyuan",
+     "female": false,
+     "generation": 2,
+     "note": "Hu Heming's nephew; the house is the dojo founder's nephew's line."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Zhou Huilan",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Wu Peiling",
+    "partner_female": true,
+    "partner_from_house": null
+   },
+   "steward_relation": "child",
+   "offices": [
+    {
+     "name": "Hu Ping",
+     "relation_to_head": "sibling"
+    }
+   ],
+   "named_others": [
+    {
+     "name": "Hu Heming",
+     "female": false,
+     "alive": false,
+     "relation": "brother of the house founder, an ancestral great-uncle",
+     "lives_at_seat": false,
+     "note": "Founded the Tiger-Crane Dojo about 700 years ago and taught his art in two halves, the tiger and the crane."
+    },
+    {
+     "name": "Hu Xiaohe",
+     "female": false,
+     "alive": false,
+     "relation": "only child of Hu Heming, a distant ancestral cousin",
+     "lives_at_seat": false,
+     "note": "Died young. Heming split his art in two in grief at the death."
+    }
+   ],
+   "branches": [
+    {
+     "branch": "hu_b1",
+     "founded_years_ago": 250,
+     "founder_name": "Hu Yunhe",
+     "founder_female": false,
+     "founder_child_of_generation": 10,
+     "head_partner": "living",
+     "head_partner_name": "Luo Zhiyuan",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "The Hu cousins who followed the crane: their founder left with the Wandering Wind's founder. They teach the Brotherhood's boys the old square stances."
+    }
+   ],
+   "facts": [
+    "Hu Heming founded the Tiger-Crane Dojo about 700 years ago; his only child died young, and his brother's line kept the house on the dojo's edge.",
+    "The house is the dojo founder's nephew's line, and serves as the dojo's unofficial kitchen and guest house.",
+    "The Hu teach no martial art, only the old square courtesies the dojo keeps, and feed any student who needs a place to eat.",
+    "Hu Wenjun inherited the house and the grudge, and teaches both.",
+    "A cousin line left with the Wandering Wind's founder about 250 years ago and now teaches the Brotherhood's boys the old square stances.",
+    "The family keeps a child's toy sword in a cedar box; the dojo does not know it exists.",
+    "Old friends of the Tie Clan: old schools, old friends."
+   ]
+  },
+  {
+   "house": "mu",
+   "founder": {
+    "name": "Mu Gengtian",
+    "female": false,
+    "years_ago": 300,
+    "how": "First of the Mu to farm the seven farmsteads near the Vajra Body Monastery. The family's three centuries of unbroken harvests, and its count of the golden-robed harvesters, begin in his time."
+   },
+   "generations_to_head": 9,
+   "past_heads": [
+    {
+     "name": "Mu Gengtian",
+     "female": false,
+     "generation": 1,
+     "note": "Founder. First Mu at the seven farmsteads, about 300 years ago."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Tang Xiuzhen",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Xu Lanying",
+    "partner_female": true,
+    "partner_from_house": null
+   },
+   "steward_relation": "child",
+   "offices": [],
+   "named_others": [],
+   "branches": [],
+   "facts": [
+    "The Mu farm a village of seven farmsteads near the Vajra Body Monastery and have not lost a crop in three centuries.",
+    "At dawn men in golden robes carry the Mu fields and vanish before payment; the Mu say nothing and leave a bowl of rice at the monastery gate each autumn.",
+    "The Mu have counted the golden-robed men for 300 years and the number does not change; the men are not in the monastery's records.",
+    "The seven farmsteads send grain by river to House Ouyang, unrecorded in Ouyang's books.",
+    "The house is closed and the empire does not know it exists.",
+    "Mu Shan is head; his son Mu Yanzhi is heir and his daughter Mu Shuyao is steward."
+   ]
+  },
+  {
+   "house": "zong",
+   "founder": {
+    "name": "Zong Laifu",
+    "female": false,
+    "years_ago": 140,
+    "how": "The first of the family to keep bees in the village, from whom the Zong bee-whisperers descend."
+   },
+   "generations_to_head": 5,
+   "past_heads": [
+    {
+     "name": "Zong Laifu",
+     "female": false,
+     "generation": 1,
+     "note": "Founder and first beekeeper of the family."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Wang Dacheng",
+    "partner_female": false,
+    "partner_from_house": null,
+    "children": 2
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "none",
+    "partner_name": null,
+    "partner_female": null,
+    "partner_from_house": null
+   },
+   "steward_relation": "sibling",
+   "offices": [],
+   "named_others": [],
+   "branches": [],
+   "facts": [
+    "The current head is Zong Mihua (female, Qi Building); heads of the family are Qi Building.",
+    "An ordinary village family of honey and wax, known as bee-whisperers.",
+    "Clients of the Lan Orchard Family: the Zong keep the orchard's bees.",
+    "They give simple errands and village rumours.",
+    "Loyal to the empire without a charter."
+   ]
+  },
+  {
+   "house": "lei",
+   "founder": {
+    "name": "Lei Chengming",
+    "female": false,
+    "years_ago": 520,
+    "how": "Brother of Lei Chengtian, the Peak's founder. He stayed in the valley when Chengtian climbed the bare peak, received his letter, and took the first notary's seal about 520 years ago."
+   },
+   "generations_to_head": 6,
+   "past_heads": [
+    {
+     "name": "Lei Chengming",
+     "female": false,
+     "generation": 1,
+     "note": "Founder; Lei Chengtian's brother, who took the first notary's seal and kept the letter."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Fang Yuehua",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Song Mingyue",
+    "partner_female": true,
+    "partner_from_house": null
+   },
+   "steward_relation": "child",
+   "offices": [
+    {
+     "name": "Lei Tingting",
+     "relation_to_head": "sibling"
+    },
+    {
+     "name": "Lei Xin",
+     "relation_to_head": "child"
+    }
+   ],
+   "named_others": [
+    {
+     "name": "Lei Chengtian",
+     "female": false,
+     "alive": false,
+     "relation": "elder brother of the house founder, an ancestral great-uncle",
+     "lives_at_seat": false,
+     "note": "Founder of Azure Thunder Peak, who climbed the bare peak about 550 years ago and left his family in the valley. He wrote the letter to his brother that the house still keeps."
+    },
+    {
+     "name": "Lei Mingze",
+     "female": false,
+     "alive": true,
+     "relation": "nephew: son of Lei Tingting, the head's sister",
+     "lives_at_seat": true,
+     "note": "Son of the Chief Notary. Married to Shangguan Ningxue on terms the Lei notaries wrote and the treasury cannot break."
+    },
+    {
+     "name": "Shangguan Ningxue",
+     "female": true,
+     "alive": true,
+     "relation": "wife of Lei Mingze, the head's nephew",
+     "lives_at_seat": true,
+     "note": "born a Shangguan"
+    }
+   ],
+   "branches": [
+    {
+     "branch": "lei_b1",
+     "founded_years_ago": 470,
+     "founder_name": "Lei Boyan",
+     "founder_female": false,
+     "founder_child_of_generation": 1,
+     "head_partner": "living",
+     "head_partner_name": "Xu Lanying",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Founded by the founder's younger son in the court town below the Peak. Draws up the Peak's oath-witness papers, and half its clerks are Thunder cousins."
+    },
+    {
+     "branch": "lei_b2",
+     "founded_years_ago": 390,
+     "founder_name": "Lei Qingyi",
+     "founder_female": true,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "Tang Huiru",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger daughter of the second head near the Myriad Sword Pavilion, soon after the Charter. Records Law Hall rulings in a hand the Hall's own Head cannot read."
+    },
+    {
+     "branch": "lei_b3",
+     "founded_years_ago": 300,
+     "founder_name": "Lei Songhe",
+     "founder_female": false,
+     "founder_child_of_generation": 3,
+     "head_partner": "living",
+     "head_partner_name": "Peng Shaoqing",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger son of the third head at the Hall of Sects in the capital. Notarises every sect's entry, unorthodox ones included, because the Charter does not ask it to look."
+    },
+    {
+     "branch": "lei_b4",
+     "founded_years_ago": 140,
+     "founder_name": "Lei Dingshan",
+     "founder_female": false,
+     "founder_child_of_generation": 5,
+     "head_partner": "living",
+     "head_partner_name": "Gao Xiaomei",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger son of the fifth head in a town near the Tiger-Crane Dojo. Witnesses the Dojo's tournament oaths, and the quarrel over which master it served."
+    },
+    {
+     "branch": "lei_b5",
+     "founded_years_ago": 225,
+     "founder_name": "Lei Shuangxue",
+     "founder_female": true,
+     "founder_child_of_generation": 4,
+     "head_partner": "living",
+     "head_partner_name": "Bai Chenguang",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger daughter of the fourth head in a highland town just after the Storm Winter. Frost elders will give testimony only here, on neutral ground."
+    }
+   ],
+   "facts": [
+    "Lei Chengtian, founder of Azure Thunder Peak, left his family in the valley when he climbed the bare peak about 550 years ago; his brother Lei Chengming took the first notary's seal about 520 years ago.",
+    "The house keeps Lei Chengtian's letter to his brother with the unrecorded answer to his famous question. The Peak's Seats have never been allowed to read it.",
+    "When the Charter named Thunder a Pillar about 400 years ago, the Lei notaries became the sect's written arm, keeping ledgers no sect disciple may open.",
+    "Lei Zhengyi can seal any oath and cannot break one; the branches hold him to the rule.",
+    "The Chief Notary Lei Tingting is the head's sister. Her son Lei Mingze is married to Shangguan Ningxue, daughter of the Shangguan Ledger-Keeper Shangguan Tao, on terms the notaries wrote and the treasury cannot break. Ningxue lives at the Lei seat.",
+    "The heir Lei Zhen, the steward Lei Haoran and Lei Xin, Keeper of the Rod, are the head's children; Lei Xin guards the copper rod in the yard and the Peak's liaison.",
+    "Lei draws Shangguan's treasury contracts as its client but keeps its oath-law apart from that house's money; the Cui Censorate relies on Lei testimony in court.",
+    "The Neutral Desk has taken Frost elders' testimony on neutral ground since the Storm Winter, about 230 years ago."
+   ]
+  },
+  {
+   "house": "qiao",
+   "founder": {
+    "name": "Qiao Wei",
+    "female": false,
+    "years_ago": 180,
+    "how": "An innkeeper at a river inn. When a quarrel between two bandit kings was settled over a game of dice at his table, he kept the dice."
+   },
+   "generations_to_head": 4,
+   "past_heads": [
+    {
+     "name": "Qiao Wei",
+     "female": false,
+     "generation": 1,
+     "note": "Founder; the innkeeper who kept the bandit kings' dice, and the first Qiao, who spent a night in a Wind way-station cellar. Not the same man as the living Qiao Wei who heads the Mountain Road dice room."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Ma Lihua",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Kang Yuwen",
+    "partner_female": true,
+    "partner_from_house": null
+   },
+   "steward_relation": "nephew_or_niece",
+   "offices": [
+    {
+     "name": "Qiao Suhua",
+     "relation_to_head": "sibling"
+    },
+    {
+     "name": "Qiao Qiang",
+     "relation_to_head": "cousin"
+    }
+   ],
+   "named_others": [],
+   "branches": [
+    {
+     "branch": "qiao_b1",
+     "founded_years_ago": 140,
+     "founder_name": "Qiao Changshun",
+     "founder_female": false,
+     "founder_child_of_generation": 1,
+     "head_partner": "living",
+     "head_partner_name": "Zheng Yuqin",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Founded by Qiao Wei's younger son at the Wind Inn in a caravan town. Brotherhood caravaners play here; the house takes a quarter of their winnings and a share of their gossip."
+    },
+    {
+     "branch": "qiao_b2",
+     "founded_years_ago": 110,
+     "founder_name": "Qiao Yinzhu",
+     "founder_female": true,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "Cao Hongbin",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger daughter of the second head in a pill-market town on the Furnace road. Holds the Furnace's gambling debts; Fire Keepers wager their stipends on pill yields."
+    },
+    {
+     "branch": "qiao_b3",
+     "founded_years_ago": 95,
+     "founder_name": "Qiao Desheng",
+     "founder_female": false,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "Deng Jiahui",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger son of the second head in a village inn. Soul-Reaping chaplains play here for the dead's coin and always lose."
+    },
+    {
+     "branch": "qiao_b4",
+     "founded_years_ago": 65,
+     "founder_name": "Qiao Jinbao",
+     "founder_female": false,
+     "founder_child_of_generation": 3,
+     "head_partner": "living",
+     "head_partner_name": "Feng Cuiping",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger son of the third head at a road inn on the mountain road. Hall Bearers are forbidden to play here, so they do, in disguise. Its head, Qiao Wei, was named after the founder and is a different man; the founder died long ago."
+    },
+    {
+     "branch": "qiao_b5",
+     "founded_years_ago": 50,
+     "founder_name": "Qiao Caiyun",
+     "founder_female": true,
+     "founder_child_of_generation": 3,
+     "head_partner": "living",
+     "head_partner_name": "Lin Xiaoyan",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger daughter of the third head at an inn near Azure Thunder Peak. The Wardens raid it once a year and always confiscate the same table."
+    }
+   ],
+   "facts": [
+    "Qiao Wei, an innkeeper at a river inn, founded the house about 180 years ago when a quarrel between two bandit kings was settled over dice at his table and he kept the dice.",
+    "The famous jade dice are not jade: they are the knucklebones of something that was not a man, from a night the first Qiao spent in a Wind way-station cellar.",
+    "Qiao Hu is head, but the Keeper of Markers, his cousin Qiao Qiang, is the only person who knows what everyone owes.",
+    "Qiao Suhua, the head's sister, runs the gaming as Master of the House Floor; the steward Qiao Xiaobo is the head's nephew.",
+    "The house refuses to cheat because it would be bad business, and nobody leaves a Qiao table owing what they cannot pay.",
+    "The Jade Dice halls launder House Wen's coin, and Qiao believes it is the senior partner; the Shangguan treasury tolerates the house and counts its profits.",
+    "A Crimson Furnace Fire Keeper once lost the Valley's best pill-fire to a Qiao dice game and has never said how.",
+    "Two different men bear the name Qiao Wei: the founder, long dead, and the living head of the Mountain Road dice room, who was named after him."
+   ]
+  },
+  {
+   "house": "zeng",
+   "founder": {
+    "name": "Zeng Yu",
+    "female": true,
+    "years_ago": 280,
+    "how": "A geomancer quietly hired by a Valley Master of the Crimson Furnace to measure how long the heat beneath the great furnace would last. Paid well to forget the answer, she began selling the same service to sects, towns and the emperor."
+   },
+   "generations_to_head": 4,
+   "past_heads": [
+    {
+     "name": "Zeng Yu",
+     "female": true,
+     "generation": 1,
+     "note": "Founder; the geomancer who measured the Furnace's heat and was paid to forget the number."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Liang Suyin",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 3
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Qin Yuelan",
+    "partner_female": true,
+    "partner_from_house": null
+   },
+   "steward_relation": "nephew_or_niece",
+   "offices": [
+    {
+     "name": "Zeng Mingyuan",
+     "relation_to_head": "child"
+    },
+    {
+     "name": "Zeng Zhaoyi",
+     "relation_to_head": "sibling"
+    }
+   ],
+   "named_others": [],
+   "branches": [
+    {
+     "branch": "zeng_b1",
+     "founded_years_ago": 230,
+     "founder_name": "Zeng Kun",
+     "founder_female": false,
+     "founder_child_of_generation": 1,
+     "head_partner": "living",
+     "head_partner_name": "Guo Wenhai",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Founded by Zeng Yu's younger son in a hill town. Surveys where the Star Palace's stars cross the earth's veins."
+    },
+    {
+     "branch": "zeng_b2",
+     "founded_years_ago": 180,
+     "founder_name": "Zeng Qiuling",
+     "founder_female": true,
+     "founder_child_of_generation": 2,
+     "head_partner": "living",
+     "head_partner_name": "Shi Junping",
+     "head_partner_female": false,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger daughter of the second head at the foot of a volcano. Knows where the Furnace's third fire sits; Furnace elders pay it never to publish."
+    },
+    {
+     "branch": "zeng_b3",
+     "founded_years_ago": 110,
+     "founder_name": "Zeng Pingyuan",
+     "founder_female": false,
+     "founder_child_of_generation": 3,
+     "head_partner": "living",
+     "head_partner_name": "He Yufang",
+     "head_partner_female": true,
+     "heir_relation_to_head": "child",
+     "note": "Founded by a younger son of the third head in a mountain village. Measures Iron Mountain's quarry boundary, and the Hall's quarrel with its neighbours over it."
+    }
+   ],
+   "facts": [
+    "About 280 years ago a Valley Master of the Crimson Furnace quietly hired the geomancer Zeng Yu to measure how long the heat beneath the great furnace would last; she was paid well to forget the number.",
+    "The house still knows how long the Valley's heat will last and is paid not to say.",
+    "Zeng Bagen's survey is final in any court, but the Keeper of Maps, his brother Zeng Zhaoyi, decides which surveys are made.",
+    "Zeng Mingyuan, the head's second son, settles disputed surveys on the bronze compass floor; the heir Zeng Shiqi is his elder brother, and the steward Zeng Long is the head's nephew.",
+    "Zeng surveys show the qi veins slowly migrating toward the hidden belt. The house has not published this.",
+    "The house reports what the ground says even when it displeases the buyer. Its surveyors carry a bronze needle and do not drink water that has not been tested.",
+    "Iron Mountain Fist Hall has refused every Zeng survey of its quarry floor.",
+    "In the geomancy of graves, Zeng surveys the burial ground and House Rong lights the lanterns and keeps the lists."
+   ]
+  },
+  {
+   "house": "ding",
+   "founder": {
+    "name": "Ding Bowen",
+    "female": false,
+    "years_ago": 250,
+    "how": "Settled the family in a town near the Heavenly Cauldron Pavilion. The household shares its name with the Pavilion's founder, Ding Wu, but has never claimed descent."
+   },
+   "generations_to_head": 7,
+   "past_heads": [
+    {
+     "name": "Ding Bowen",
+     "female": false,
+     "generation": 1,
+     "note": "Founder of the household (the lore names none)."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Jiang Shulan",
+    "partner_female": true,
+    "partner_from_house": null,
+    "children": 2
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Xie Changfeng",
+    "partner_female": false,
+    "partner_from_house": null
+   },
+   "steward_relation": "sibling",
+   "offices": [],
+   "named_others": [
+    {
+     "name": "Ding Lian",
+     "female": true,
+     "alive": false,
+     "relation": "elder sister",
+     "lives_at_seat": false,
+     "note": "The willing one of the head's generation. She went away to the Pavilion and did not come back; the family counts it an honour and does not speak of her fate."
+    },
+    {
+     "name": "Ding Ming",
+     "female": false,
+     "alive": true,
+     "relation": "younger son",
+     "lives_at_seat": true,
+     "note": "The willing one of this generation, about to go away to the Pavilion and not come back. He believes it is a service."
+    }
+   ],
+   "branches": [],
+   "facts": [
+    "The household shares its name with Ding Wu, the alchemist-queen who founded the Heavenly Cauldron Pavilion, and does not claim descent.",
+    "Every generation one member goes away and does not come back. The family calls it an honour; they are told it is a service, and believe it.",
+    "The family gives willingly what the Pavilion also takes unwillingly. The Evergreen Valley, the Pavilion's rival, is mentioned only in whispers.",
+    "In the head's generation the willing one was his elder sister Ding Lian; in this generation it is his younger son Ding Ming, who is about to leave.",
+    "Ding Wuyan's heir is his daughter Ding Yao; his younger brother Ding Hong keeps the house as steward.",
+    "The house is closed and the empire does not know it exists. It has been shuttered for a month, and the family keeps it clean and waits.",
+    "Ding and the Shou of the Peach Stone each keep a name or a voice, and each is sure the other is a fraud. The two houses never meet."
+   ]
+  },
+  {
+   "house": "shou",
+   "founder": {
+    "name": "Shou Lanqing",
+    "female": true,
+    "years_ago": 440,
+    "how": "Sister of Shou Lanxi, the founder of the Evergreen Immortal Valley. She left the Valley before it closed and settled beside a peach orchard. The family is only said to descend from her."
+   },
+   "generations_to_head": 12,
+   "past_heads": [
+    {
+     "name": "Shou Lanqing",
+     "female": true,
+     "generation": 1,
+     "note": "Founder; Shou Lanxi's sister, who left the Evergreen Valley before it closed."
+    }
+   ],
+   "head": {
+    "relation_to_previous_head": "child",
+    "partner": "living",
+    "partner_name": "Zhou Jingshan",
+    "partner_female": false,
+    "partner_from_house": null,
+    "children": 2
+   },
+   "heir": {
+    "relation_to_head": "child",
+    "partner": "living",
+    "partner_name": "Gu Wenyuan",
+    "partner_female": false,
+    "partner_from_house": null
+   },
+   "steward_relation": "sibling",
+   "offices": [],
+   "named_others": [
+    {
+     "name": "Shou Lanxi",
+     "female": true,
+     "alive": false,
+     "relation": "sister of the house founder, a distant ancestral great-aunt",
+     "lives_at_seat": false,
+     "note": "The dying herbalist who planted a peach stone in a hidden valley about 700 years ago and founded the Evergreen Immortal Valley. Descriptions must not reveal the Valley's secret about her."
+    }
+   ],
+   "branches": [],
+   "facts": [
+    "The Shou are said to descend from Shou Lanqing, sister of Shou Lanxi, who left the Evergreen Valley before it closed to all but Heavenly Beings about 420 years ago.",
+    "The family keeps a peach stone in an urn that is warm to the touch. At a certain hour it hums, and the family has learned to hum back.",
+    "They sell a mild tonic from the orchard and refuse to explain why the orchard has never lost a tree.",
+    "The Evergreen Valley counts the Shou as its cousins who left; the Heavenly Cauldron Pavilion sees only a rival's tonic seller.",
+    "Shou Lanyin heads the house; her daughter Shou An is heir, and her younger sister Shou Linyi keeps the house as steward.",
+    "The house is closed and the empire does not know it exists.",
+    "Shou and the Ding Household each keep a voice or a name, and each is sure the other is a fraud. The two houses never meet."
+   ]
+  }
+ ]
+}

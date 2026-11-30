@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "D": "minecraft:spruce_door"
+  },
+  "pattern": [
+    "D",
+    "D",
+    "D"
+  ],
+  "result": {
+    "id": "myriadthunder:tall_door_spruce",
+    "count": 1
+  }
+}

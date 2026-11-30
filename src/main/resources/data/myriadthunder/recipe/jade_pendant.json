@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": "myriadthunder:jade",
+    "Q": "myriadthunder:qi_crystal_low",
+    "S": "minecraft:string"
+  },
+  "pattern": [
+    " S ",
+    "I I",
+    "IQI"
+  ],
+  "result": {
+    "id": "myriadthunder:jade_pendant",
+    "count": 1
+  }
+}

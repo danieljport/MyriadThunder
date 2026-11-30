@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "myriadthunder:cauldron_paving",
+  "result": {
+    "id": "myriadthunder:cauldron_paving_slab",
+    "count": 2
+  }
+}

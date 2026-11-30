@@ -1,0 +1,46 @@
+{
+ "tex": "verdant_inner_m",
+ "w": 64,
+ "h": 128,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -2.0,
+    8,
+    -2.5
+   ],
+   "size": [
+    4,
+    3,
+    4
+   ],
+   "uv": [
+    0,
+    64
+   ],
+   "inflate": 0.0,
+   "name": "bun"
+  },
+  {
+   "part": "head",
+   "from": [
+    -2.25,
+    8,
+    -2.75
+   ],
+   "size": [
+    4,
+    1,
+    4
+   ],
+   "uv": [
+    16,
+    64
+   ],
+   "inflate": 0.25,
+   "name": "knot_band"
+  }
+ ]
+}

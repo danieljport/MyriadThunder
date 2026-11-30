@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "myriadthunder:bloodmoon_tile",
+  "result": {
+    "id": "myriadthunder:bloodmoon_tile_stairs",
+    "count": 1
+  }
+}

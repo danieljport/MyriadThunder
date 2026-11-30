@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "myriadthunder:block/bloodmoon_paving_slab"
+    },
+    "type=top": {
+      "model": "myriadthunder:block/bloodmoon_paving_slab_top"
+    },
+    "type=double": {
+      "model": "myriadthunder:block/bloodmoon_paving"
+    }
+  }
+}

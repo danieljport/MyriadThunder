@@ -1,0 +1,236 @@
+{
+ "tex": "dragon_core_m",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "rarm",
+   "from": [
+    -4.5,
+    1,
+    -3
+   ],
+   "size": [
+    5,
+    2,
+    6
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "winged_mantle"
+  },
+  {
+   "part": "rarm",
+   "from": [
+    -5.5,
+    2,
+    -2
+   ],
+   "size": [
+    1,
+    2,
+    4
+   ],
+   "uv": [
+    22,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "wing_tip"
+  },
+  {
+   "part": "larm",
+   "from": [
+    -0.5,
+    1,
+    -3
+   ],
+   "size": [
+    5,
+    2,
+    6
+   ],
+   "uv": [
+    32,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "winged_mantle"
+  },
+  {
+   "part": "larm",
+   "from": [
+    -1.5,
+    2,
+    -2
+   ],
+   "size": [
+    1,
+    2,
+    4
+   ],
+   "uv": [
+    54,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "wing_tip"
+  },
+  {
+   "part": "head",
+   "from": [
+    -5,
+    -0.5,
+    -5
+   ],
+   "size": [
+    10,
+    3,
+    1
+   ],
+   "uv": [
+    0,
+    8
+   ],
+   "inflate": 0.0,
+   "name": "collar_back"
+  },
+  {
+   "part": "head",
+   "from": [
+    -5,
+    -0.5,
+    -4
+   ],
+   "size": [
+    1,
+    3,
+    7
+   ],
+   "uv": [
+    22,
+    8
+   ],
+   "inflate": 0.0,
+   "name": "collar_side"
+  },
+  {
+   "part": "head",
+   "from": [
+    4,
+    -0.5,
+    -4
+   ],
+   "size": [
+    1,
+    3,
+    7
+   ],
+   "uv": [
+    38,
+    8
+   ],
+   "inflate": 0.0,
+   "name": "collar_side"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    8,
+    -2.0
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "uv": [
+    0,
+    18
+   ],
+   "inflate": 0.0,
+   "name": "bun"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    10.5,
+    -1.5
+   ],
+   "size": [
+    3,
+    1,
+    3
+   ],
+   "uv": [
+    12,
+    18
+   ],
+   "inflate": 0.2,
+   "name": "crown"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    0,
+    -5.5
+   ],
+   "size": [
+    1,
+    8,
+    1
+   ],
+   "uv": [
+    24,
+    18
+   ],
+   "inflate": 0.0,
+   "name": "ribbon"
+  },
+  {
+   "part": "head",
+   "from": [
+    0.5,
+    0,
+    -5.5
+   ],
+   "size": [
+    1,
+    8,
+    1
+   ],
+   "uv": [
+    28,
+    18
+   ],
+   "inflate": 0.0,
+   "name": "ribbon"
+  },
+  {
+   "part": "head",
+   "from": [
+    -2.5,
+    11.5,
+    -0.5
+   ],
+   "size": [
+    5,
+    1,
+    1
+   ],
+   "uv": [
+    32,
+    18
+   ],
+   "inflate": 0.0,
+   "name": "crown_bar"
+  }
+ ]
+}

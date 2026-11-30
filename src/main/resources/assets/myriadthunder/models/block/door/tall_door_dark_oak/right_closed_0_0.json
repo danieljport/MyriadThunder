@@ -1,0 +1,77 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "leaf": "myriadthunder:block/tall_door_dark_oak",
+    "particle": "myriadthunder:block/tall_door_dark_oak"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        13
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            16.0,
+            10.666666666666666,
+            0.0,
+            16.0
+          ]
+        },
+        "north": {
+          "texture": "#leaf",
+          "uv": [
+            0.0,
+            10.666666666666666,
+            16.0,
+            16.0
+          ]
+        },
+        "east": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            10.666666666666666,
+            3.0,
+            16.0
+          ]
+        },
+        "west": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            10.666666666666666,
+            3.0,
+            16.0
+          ]
+        },
+        "up": {
+          "texture": "#leaf",
+          "uv": [
+            0.0,
+            0,
+            16.0,
+            3.0
+          ]
+        },
+        "down": {
+          "texture": "#leaf",
+          "uv": [
+            0.0,
+            13.0,
+            16.0,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

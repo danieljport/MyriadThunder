@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "myriadthunder:block/spirit_forge_side",
+    "top": "myriadthunder:block/spirit_forge_top",
+    "bottom": "myriadthunder:block/pill_furnace_bottom"
+  }
+}

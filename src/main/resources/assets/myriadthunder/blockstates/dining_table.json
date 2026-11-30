@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "hall=0": {
+      "model": "myriadthunder:block/dining_table_0"
+    },
+    "hall=1": {
+      "model": "myriadthunder:block/dining_table_1"
+    },
+    "hall=2": {
+      "model": "myriadthunder:block/dining_table_2"
+    },
+    "hall=3": {
+      "model": "myriadthunder:block/dining_table_3"
+    }
+  }
+}

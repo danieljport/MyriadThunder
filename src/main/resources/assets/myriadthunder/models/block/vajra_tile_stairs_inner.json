@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "myriadthunder:block/vajra_tile",
+    "top": "myriadthunder:block/vajra_tile",
+    "side": "myriadthunder:block/vajra_tile"
+  }
+}

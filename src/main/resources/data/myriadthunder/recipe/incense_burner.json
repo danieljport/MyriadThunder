@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "K": "minecraft:charcoal"
+  },
+  "pattern": [
+    "C C",
+    "CKC",
+    " C "
+  ],
+  "result": {
+    "id": "myriadthunder:incense_burner",
+    "count": 1
+  }
+}

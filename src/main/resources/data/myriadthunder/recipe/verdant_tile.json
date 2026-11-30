@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:bricks",
+  "result": {
+    "id": "myriadthunder:verdant_tile",
+    "count": 1
+  }
+}

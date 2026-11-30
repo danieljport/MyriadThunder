@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": "myriadthunder:cold_iron_ingot",
+    "Q": "myriadthunder:qi_crystal_low"
+  },
+  "pattern": [
+    "III",
+    "IQI"
+  ],
+  "result": {
+    "id": "myriadthunder:cold_iron_spirit_helm",
+    "count": 1
+  }
+}

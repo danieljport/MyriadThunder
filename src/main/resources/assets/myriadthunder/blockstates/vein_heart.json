@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "blessed=false,health=0": {
+      "model": "myriadthunder:block/vein_heart_0"
+    },
+    "blessed=true,health=0": {
+      "model": "myriadthunder:block/vein_heart_4"
+    },
+    "blessed=false,health=1": {
+      "model": "myriadthunder:block/vein_heart_1"
+    },
+    "blessed=true,health=1": {
+      "model": "myriadthunder:block/vein_heart_4"
+    },
+    "blessed=false,health=2": {
+      "model": "myriadthunder:block/vein_heart_2"
+    },
+    "blessed=true,health=2": {
+      "model": "myriadthunder:block/vein_heart_4"
+    },
+    "blessed=false,health=3": {
+      "model": "myriadthunder:block/vein_heart_3"
+    },
+    "blessed=true,health=3": {
+      "model": "myriadthunder:block/vein_heart_4"
+    }
+  }
+}

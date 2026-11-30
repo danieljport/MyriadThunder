@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "myriadthunder:item/harmony_pill_peak",
+    "layer1": "myriadthunder:item/tier_pip"
+  }
+}

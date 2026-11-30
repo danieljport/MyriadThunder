@@ -1,0 +1,496 @@
+{
+ "thunder": [
+  {
+   "skin": "thunder_leader_drawn",
+   "slot": "leader",
+   "female": false,
+   "title": "The Seat of Thunder"
+  },
+  {
+   "skin": "thunder_second_drawn",
+   "slot": "second",
+   "female": true,
+   "title": "A Rod"
+  },
+  {
+   "skin": "thunder_elder_1_drawn",
+   "slot": "elder",
+   "female": false,
+   "title": "A Warden (elder)"
+  },
+  {
+   "skin": "thunder_elder_2_drawn",
+   "slot": "elder",
+   "female": true,
+   "title": "A Warden (elder)"
+  }
+ ],
+ "furnace": [
+  {
+   "skin": "furnace_leader_drawn",
+   "slot": "leader",
+   "female": false,
+   "title": "The Valley Master"
+  },
+  {
+   "skin": "furnace_second_drawn",
+   "slot": "second",
+   "female": true,
+   "title": "The eldest Fire Keeper"
+  },
+  {
+   "skin": "furnace_elder_1_drawn",
+   "slot": "elder",
+   "female": false,
+   "title": "A Fire Keeper (elder)"
+  },
+  {
+   "skin": "furnace_elder_2_drawn",
+   "slot": "elder",
+   "female": true,
+   "title": "A Fire Keeper (elder)"
+  }
+ ],
+ "sword": [
+  {
+   "skin": "sword_leader_drawn",
+   "slot": "leader",
+   "female": false,
+   "title": "The Pavilion Master"
+  },
+  {
+   "skin": "sword_second_drawn",
+   "slot": "second",
+   "female": true,
+   "title": "The Law Hall Head"
+  },
+  {
+   "skin": "sword_elder_1_drawn",
+   "slot": "elder",
+   "female": false,
+   "title": "A Sword Sage (elder)"
+  },
+  {
+   "skin": "sword_elder_2_drawn",
+   "slot": "elder",
+   "female": true,
+   "title": "A Sword Sage (elder)"
+  }
+ ],
+ "frost": [
+  {
+   "skin": "frost_leader_drawn",
+   "slot": "leader",
+   "female": true,
+   "title": "The Stillness"
+  },
+  {
+   "skin": "frost_second_drawn",
+   "slot": "second",
+   "female": false,
+   "title": "A Winter"
+  },
+  {
+   "skin": "frost_elder_1_drawn",
+   "slot": "elder",
+   "female": false,
+   "title": "A Frost (elder)"
+  },
+  {
+   "skin": "frost_elder_2_drawn",
+   "slot": "elder",
+   "female": true,
+   "title": "A Frost (elder)"
+  }
+ ],
+ "verdant": [
+  {
+   "skin": "verdant_leader_drawn",
+   "slot": "leader",
+   "female": true,
+   "title": "The Spring Warden"
+  },
+  {
+   "skin": "verdant_second_drawn",
+   "slot": "second",
+   "female": false,
+   "title": "The Head Gardener"
+  },
+  {
+   "skin": "verdant_elder_1_drawn",
+   "slot": "elder",
+   "female": false,
+   "title": "A Gardener (elder)"
+  },
+  {
+   "skin": "verdant_elder_2_drawn",
+   "slot": "elder",
+   "female": true,
+   "title": "A Gardener (elder)"
+  }
+ ],
+ "ironmountain": [
+  {
+   "skin": "ironmountain_leader_drawn",
+   "slot": "leader",
+   "female": false,
+   "title": "The Hall Master"
+  },
+  {
+   "skin": "ironmountain_second_drawn",
+   "slot": "second",
+   "female": true,
+   "title": "A Wall"
+  },
+  {
+   "skin": "ironmountain_elder_1_drawn",
+   "slot": "elder",
+   "female": false,
+   "title": "A Stonebearer (elder)"
+  },
+  {
+   "skin": "ironmountain_elder_2_drawn",
+   "slot": "elder",
+   "female": true,
+   "title": "A Stonebearer (elder)"
+  }
+ ],
+ "tigercrane": [
+  {
+   "skin": "tigercrane_leader_drawn",
+   "slot": "leader",
+   "female": false,
+   "title": "The Dojo Master"
+  },
+  {
+   "skin": "tigercrane_second_drawn",
+   "slot": "second",
+   "female": true,
+   "title": "The eldest Senior (the dojo has no grand elders)"
+  },
+  {
+   "skin": "tigercrane_elder_1_drawn",
+   "slot": "elder",
+   "female": false,
+   "title": "A Senior (elder)"
+  },
+  {
+   "skin": "tigercrane_elder_2_drawn",
+   "slot": "elder",
+   "female": true,
+   "title": "A Senior (elder)"
+  }
+ ],
+ "bloodmoon": [
+  {
+   "skin": "bloodmoon_leader_drawn",
+   "slot": "leader",
+   "female": true,
+   "title": "The Moon Warden"
+  },
+  {
+   "skin": "bloodmoon_second_drawn",
+   "slot": "second",
+   "female": false,
+   "title": "The first Eclipse"
+  },
+  {
+   "skin": "bloodmoon_elder_1_drawn",
+   "slot": "elder",
+   "female": false,
+   "title": "An Eclipse (elder)"
+  },
+  {
+   "skin": "bloodmoon_elder_2_drawn",
+   "slot": "elder",
+   "female": true,
+   "title": "An Eclipse (elder)"
+  }
+ ],
+ "poison": [
+  {
+   "skin": "poison_leader_drawn",
+   "slot": "leader",
+   "female": false,
+   "title": "The Valley Lord"
+  },
+  {
+   "skin": "poison_second_drawn",
+   "slot": "second",
+   "female": true,
+   "title": "The eldest Gourd Master"
+  },
+  {
+   "skin": "poison_elder_1_drawn",
+   "slot": "elder",
+   "female": false,
+   "title": "A Gourd Master (elder)"
+  },
+  {
+   "skin": "poison_elder_2_drawn",
+   "slot": "elder",
+   "female": true,
+   "title": "A Gourd Master (elder)"
+  }
+ ],
+ "soul": [
+  {
+   "skin": "soul_leader_drawn",
+   "slot": "leader",
+   "female": false,
+   "title": "The Lamp Keeper"
+  },
+  {
+   "skin": "soul_second_drawn",
+   "slot": "second",
+   "female": true,
+   "title": "The great Bell Warden"
+  },
+  {
+   "skin": "soul_elder_1_drawn",
+   "slot": "elder",
+   "female": false,
+   "title": "A Bell Warden (elder)"
+  },
+  {
+   "skin": "soul_elder_2_drawn",
+   "slot": "elder",
+   "female": true,
+   "title": "A Bell Warden (elder)"
+  }
+ ],
+ "wind": [
+  {
+   "skin": "wind_leader_drawn",
+   "slot": "leader",
+   "female": true,
+   "title": "The Caravan Master"
+  },
+  {
+   "skin": "wind_second_drawn",
+   "slot": "second",
+   "female": false,
+   "title": "The eldest Road Warden"
+  },
+  {
+   "skin": "wind_elder_1_drawn",
+   "slot": "elder",
+   "female": false,
+   "title": "A Road Warden (elder)"
+  },
+  {
+   "skin": "wind_elder_2_drawn",
+   "slot": "elder",
+   "female": true,
+   "title": "A Road Warden (elder)"
+  }
+ ],
+ "vajra": [
+  {
+   "skin": "vajra_leader_drawn",
+   "slot": "leader",
+   "female": false,
+   "title": "The Abbot"
+  },
+  {
+   "skin": "vajra_second_drawn",
+   "slot": "second",
+   "female": false,
+   "title": "The eldest Venerable"
+  },
+  {
+   "skin": "vajra_elder_1_drawn",
+   "slot": "elder",
+   "female": false,
+   "title": "A Venerable (elder)"
+  },
+  {
+   "skin": "vajra_elder_2_drawn",
+   "slot": "elder",
+   "female": true,
+   "title": "A Venerable (elder)"
+  }
+ ],
+ "cauldron": [
+  {
+   "skin": "cauldron_leader_drawn",
+   "slot": "leader",
+   "female": false,
+   "title": "The Cauldron Master"
+  },
+  {
+   "skin": "cauldron_second_drawn",
+   "slot": "second",
+   "female": true,
+   "title": "The first Heir of Ding Wu"
+  },
+  {
+   "skin": "cauldron_elder_1_drawn",
+   "slot": "elder",
+   "female": false,
+   "title": "An Heir of Ding Wu (elder)"
+  },
+  {
+   "skin": "cauldron_elder_2_drawn",
+   "slot": "elder",
+   "female": true,
+   "title": "An Heir of Ding Wu (elder)"
+  }
+ ],
+ "bagua": [
+  {
+   "skin": "bagua_leader_drawn",
+   "slot": "leader",
+   "female": false,
+   "title": "The Eight-Sided Master"
+  },
+  {
+   "skin": "bagua_second_drawn",
+   "slot": "second",
+   "female": true,
+   "title": "The Reader of the first trigram"
+  },
+  {
+   "skin": "bagua_elder_1_drawn",
+   "slot": "elder",
+   "female": false,
+   "title": "A Reader (elder)"
+  },
+  {
+   "skin": "bagua_elder_2_drawn",
+   "slot": "elder",
+   "female": true,
+   "title": "A Reader (elder)"
+  }
+ ],
+ "evergreen": [
+  {
+   "skin": "evergreen_leader_drawn",
+   "slot": "leader",
+   "female": false,
+   "title": "The Eldest"
+  },
+  {
+   "skin": "evergreen_second_drawn",
+   "slot": "second",
+   "female": true,
+   "title": "The eldest Ring"
+  },
+  {
+   "skin": "evergreen_elder_1_drawn",
+   "slot": "elder",
+   "female": false,
+   "title": "A Ring (elder)"
+  },
+  {
+   "skin": "evergreen_elder_2_drawn",
+   "slot": "elder",
+   "female": true,
+   "title": "A Ring (elder)"
+  }
+ ],
+ "starpalace": [
+  {
+   "skin": "starpalace_leader_drawn",
+   "slot": "leader",
+   "female": true,
+   "title": "The Astral Sovereign"
+  },
+  {
+   "skin": "starpalace_second_drawn",
+   "slot": "second",
+   "female": false,
+   "title": "The Observer of the North"
+  },
+  {
+   "skin": "starpalace_elder_1_drawn",
+   "slot": "elder",
+   "female": false,
+   "title": "An Observer (elder)"
+  },
+  {
+   "skin": "starpalace_elder_2_drawn",
+   "slot": "elder",
+   "female": true,
+   "title": "An Observer (elder)"
+  }
+ ],
+ "taijisword": [
+  {
+   "skin": "taijisword_leader_drawn",
+   "slot": "leader",
+   "female": false,
+   "title": "Master of the Taiji Sword Palace"
+  },
+  {
+   "skin": "taijisword_second_drawn",
+   "slot": "second",
+   "female": true,
+   "title": "Grand Elder of the Taiji Sword Palace"
+  },
+  {
+   "skin": "taijisword_elder_1_drawn",
+   "slot": "elder",
+   "female": false,
+   "title": "An elder of the white school"
+  },
+  {
+   "skin": "taijisword_elder_2_drawn",
+   "slot": "elder",
+   "female": true,
+   "title": "An elder of the black school"
+  }
+ ],
+ "phoenix": [
+  {
+   "skin": "phoenix_leader_drawn",
+   "slot": "leader",
+   "female": true,
+   "title": "The Phoenix Matriarch"
+  },
+  {
+   "skin": "phoenix_second_drawn",
+   "slot": "second",
+   "female": false,
+   "title": "The first Ember"
+  },
+  {
+   "skin": "phoenix_elder_1_drawn",
+   "slot": "elder",
+   "female": false,
+   "title": "An Ember (elder)"
+  },
+  {
+   "skin": "phoenix_elder_2_drawn",
+   "slot": "elder",
+   "female": true,
+   "title": "An Ember (elder)"
+  }
+ ],
+ "dragon": [
+  {
+   "skin": "dragon_leader_drawn",
+   "slot": "leader",
+   "female": false,
+   "title": "The Palace Lord"
+  },
+  {
+   "skin": "dragon_second_drawn",
+   "slot": "second",
+   "female": true,
+   "title": "The grand Tidewarden"
+  },
+  {
+   "skin": "dragon_elder_1_drawn",
+   "slot": "elder",
+   "female": false,
+   "title": "A Tidewarden (elder)"
+  },
+  {
+   "skin": "dragon_elder_2_drawn",
+   "slot": "elder",
+   "female": true,
+   "title": "A Tidewarden (elder)"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{
+  "required": false,
+  "package": "com.myriadthunder.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["ThreadedLevelLightEngineMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

@@ -1,0 +1,160 @@
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version}"
+}
+
+version = project.mod_version
+group = project.maven_group
+base { archivesName = project.archives_base_name }
+
+loom {
+	splitEnvironmentSourceSets()
+	mods {
+		"myriadthunder" {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+}
+
+processResources {
+	def version = project.version
+	inputs.property "version", version
+	filesMatching("fabric.mod.json") { expand "version": version }
+}
+
+tasks.withType(JavaCompile).configureEach { it.options.release = 25 }
+
+java {
+	sourceCompatibility = JavaVersion.VERSION_25
+	targetCompatibility = JavaVersion.VERSION_25
+}
+
+// The balance bot. It uses only the pure-Java rules in com.myriadthunder.core.
+tasks.register('pacing', JavaExec) {
+	group = 'myriad thunder'
+	description = 'Reports hours to the first gate and to the end on every path.'
+	classpath = sourceSets.main.runtimeClasspath
+	mainClass = 'com.myriadthunder.core.BalanceBot'
+	args 'pacing'
+}
+tasks.register('calibrate', JavaExec) {
+	group = 'myriad thunder'
+	description = 'Reruns the balance bot until the pacing targets hold, and rewrites myriadthunder_tune.json.'
+	classpath = sourceSets.main.runtimeClasspath
+	mainClass = 'com.myriadthunder.core.BalanceBot'
+	args 'calibrate', "${projectDir}/src/main/resources/myriadthunder_tune.json"
+	maxHeapSize = '2g'
+}
+
+tasks.register('roguecheck', JavaExec) {
+	group = 'myriad thunder'
+	description = 'Hours to the end for a rogue cultivator who never joins a sect (2.4.59 polish).'
+	classpath = sourceSets.main.runtimeClasspath
+	mainClass = 'com.myriadthunder.core.BalanceBot'
+	args 'rogue'
+}
+
+tasks.register('peacefulcheck', JavaExec) {
+	group = 'myriad thunder'
+	description = 'Hours to the end on peaceful, where only beasts come upon are killed (2.4.61 polish).'
+	classpath = sourceSets.main.runtimeClasspath
+	mainClass = 'com.myriadthunder.core.BalanceBot'
+	args 'peaceful'
+}
+
+tasks.register('sectcheck', JavaExec) {
+	group = 'myriad thunder'
+	description = 'Hours to the end with a policy per sect (the sect parity gate).'
+	classpath = sourceSets.main.runtimeClasspath
+	mainClass = 'com.myriadthunder.core.BalanceBot'
+	args 'sects'
+}
+tasks.register('physcheck', JavaExec) {
+	group = 'myriad thunder'
+	description = 'Hours to the end per physique against the Ordinary Body (the physique gate of framework phase 3).'
+	classpath = sourceSets.main.runtimeClasspath
+	mainClass = 'com.myriadthunder.core.BalanceBot'
+	args 'phys'
+}
+// A look inside the stock pieces of a sect without starting the game: ./gradlew probe -Psect=thunder -Ppiece=hall -Pmap=1
+tasks.register('probe', JavaExec) {
+	group = 'myriad thunder'
+	description = 'Draws each stock piece of a sect on its own and reports its furnishing, symmetry and door clearance.'
+	classpath = sourceSets.main.runtimeClasspath
+	mainClass = 'com.myriadthunder.world.PieceProbe'
+	def a = [project.findProperty('sect') ?: 'thunder']
+	if (project.hasProperty('piece')) a << project.property('piece')
+	if (project.hasProperty('map')) { if (!project.hasProperty('piece')) a << ''; a << 'map' }
+	args a.collect { it == '' ? '' : it }
+}
+// 2.5.1.1: plan generation 16 towns, family compounds and rosters draw as they did in 2.4.61 (old worlds unchanged)
+tasks.register('townprints', JavaExec) {
+	group = 'myriad thunder'
+	description = 'Draws synthetic towns of plan generation 16 and checks their fingerprints against 2.4.61.'
+	classpath = sourceSets.main.runtimeClasspath
+	mainClass = 'com.myriadthunder.world.PieceProbe'
+	args 'towns'
+	maxHeapSize = '3g'
+}
+// 2.5.1.4: the Town hall of plan generation 19, drawn headless: its floor plans (townhall-slices.txt) and a walk from the door through every room.
+tasks.register('townhall', JavaExec) {
+	group = 'myriad thunder'
+	description = 'Draws a plan generation 19 town and checks that every room of the Town hall can be walked to from its door.'
+	classpath = sourceSets.main.runtimeClasspath
+	mainClass = 'com.myriadthunder.world.PieceProbe'
+	args 'townhall', project.projectDir.absolutePath
+	maxHeapSize = '3g'
+}
+// v6 checks without Minecraft: the tables, the rules, and every 2.0.0 save fixture through the migration.
+tasks.register('coretest', JavaExec) {
+	group = 'myriad thunder'
+	description = 'Checks the v6 tables and rules, and loads the 2.0.0 save fixtures (fixtures/2.0.0).'
+	classpath = sourceSets.main.runtimeClasspath
+	mainClass = 'com.myriadthunder.core.SelfTest'
+	args "${projectDir}/fixtures/2.0.0"
+}
+// The lang keys v6 adds, with their British English text, for the lang files.
+tasks.register('langdump', JavaExec) {
+	group = 'myriad thunder'
+	description = 'Writes build/lang-v6-en_gb.json: every v6 lang key with its British English text.'
+	classpath = sourceSets.main.runtimeClasspath
+	mainClass = 'com.myriadthunder.core.Lang'
+	args "${buildDir}/lang-v6-en_gb.json"
+}
+
+// Every alchemy recipe as JSON; tools/recipe_book.py turns it and the crafting recipes into RECIPE_BOOK.md.
+tasks.register('recipedump', JavaExec) {
+	group = 'myriad thunder'
+	description = 'Writes build/recipes.json: every alchemy recipe and ingredient.'
+	classpath = sourceSets.main.runtimeClasspath
+	mainClass = 'com.myriadthunder.core.RecipeDump'
+	args "${buildDir}/recipes.json"
+}
+
+// In-game tests: a real client opens a world, plays through the gates and takes screenshots.
+// Run with: ./gradlew runClientGameTest -PclientTests (needs a display, or xvfb-run on Linux).
+if (project.hasProperty('clientTests')) {
+	fabricApi {
+		configureTests {
+			createSourceSet = true
+			modId = 'myriadthunder-gametest'
+			enableGameTests = false
+			enableClientGameTests = true
+			eula = true
+			username = 'Tester'
+		}
+	}
+}
+// Pictures of the sect lands from above (SectLandPicture): -Pseed=<n> -Pv=<generation>, into build/landpic.
+tasks.register('landpic', JavaExec) {
+	group = 'myriad thunder'
+	classpath = sourceSets.main.runtimeClasspath
+	mainClass = 'com.myriadthunder.core.SectLandPicture'
+	args((project.findProperty('seed') ?: '1234').toString(), "${buildDir}/landpic", (project.findProperty('v') ?: '2').toString())
+}

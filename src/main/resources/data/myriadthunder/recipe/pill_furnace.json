@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "F": "minecraft:furnace",
+    "S": "minecraft:cobblestone"
+  },
+  "pattern": [
+    "C C",
+    "CFC",
+    "SSS"
+  ],
+  "result": {
+    "id": "myriadthunder:pill_furnace"
+  }
+}

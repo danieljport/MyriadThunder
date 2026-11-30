@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "E": "minecraft:ender_eye",
+    "S": "myriadthunder:spirit_steel_ingot",
+    "R": "myriadthunder:spatial_ring",
+    "Q": "myriadthunder:qi_crystal_high"
+  },
+  "pattern": [
+    "QEQ",
+    "SRS",
+    "QQQ"
+  ],
+  "result": {
+    "id": "myriadthunder:sumeru_ring",
+    "count": 1
+  }
+}

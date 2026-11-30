@@ -1,0 +1,12 @@
+{
+  "block.myriadthunder.barrier_array": "Barrier Array",
+  "item.myriadthunder.barrier_talisman": "Barrier Talisman",
+  "block.myriadthunder.attack_array": "Attack Array",
+  "item.myriadthunder.attack_talisman": "Attack Talisman",
+  "block.myriadthunder.healing_array": "Healing Array",
+  "item.myriadthunder.healing_talisman": "Healing Talisman",
+  "block.myriadthunder.sealing_array": "Sealing Array",
+  "item.myriadthunder.sealing_talisman": "Sealing Talisman",
+  "item.myriadthunder.formation_token": "Formation Token",
+  "itemGroup.myriadthunder.formations": "Myriad Thunder: Formations"
+}

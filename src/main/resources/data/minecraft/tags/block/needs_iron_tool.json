@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "myriadthunder:spirit_vein_medium",
+    "myriadthunder:spirit_vein_high",
+    "myriadthunder:jade_ore",
+    "myriadthunder:deepslate_jade_ore",
+    "myriadthunder:cold_iron_ore",
+    "myriadthunder:deepslate_cold_iron_ore"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "myriadthunder:block/ironmountain_pillar"
+    },
+    "axis=z": {
+      "model": "myriadthunder:block/ironmountain_pillar_horizontal",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "myriadthunder:block/ironmountain_pillar_horizontal",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

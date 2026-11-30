@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "myriadthunder:item/heaven_gold_sabre"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "myriadthunder:pill_furnace"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "myriadthunder:blocks/pill_furnace"
+}

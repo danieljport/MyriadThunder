@@ -1,0 +1,27 @@
+{
+ "tex": "thunder_leader_drawn",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    8,
+    -4.5
+   ],
+   "size": [
+    9,
+    3,
+    9
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "cap"
+  }
+ ]
+}

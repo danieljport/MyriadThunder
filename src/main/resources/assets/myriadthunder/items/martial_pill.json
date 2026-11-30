@@ -1,0 +1,351 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "myriadthunder:martial_realm",
+    "cases": [
+      {
+        "when": 1,
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/martial_pill_1",
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 1,
+              "default": 16777215
+            }
+          ]
+        }
+      },
+      {
+        "when": 2,
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/martial_pill_2",
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 1,
+              "default": 16777215
+            }
+          ]
+        }
+      },
+      {
+        "when": 3,
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/martial_pill_3",
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 1,
+              "default": 16777215
+            }
+          ]
+        }
+      },
+      {
+        "when": 4,
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/martial_pill_4",
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 1,
+              "default": 16777215
+            }
+          ]
+        }
+      },
+      {
+        "when": 5,
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/martial_pill_5",
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 1,
+              "default": 16777215
+            }
+          ]
+        }
+      },
+      {
+        "when": 6,
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/martial_pill_6",
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 1,
+              "default": 16777215
+            }
+          ]
+        }
+      },
+      {
+        "when": 7,
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/martial_pill_7",
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 1,
+              "default": 16777215
+            }
+          ]
+        }
+      },
+      {
+        "when": 8,
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/martial_pill_8",
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 1,
+              "default": 16777215
+            }
+          ]
+        }
+      },
+      {
+        "when": 9,
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/martial_pill_9",
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 1,
+              "default": 16777215
+            }
+          ]
+        }
+      },
+      {
+        "when": 10,
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/martial_pill_10",
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 1,
+              "default": 16777215
+            }
+          ]
+        }
+      },
+      {
+        "when": 11,
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/martial_pill_11",
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 1,
+              "default": 16777215
+            }
+          ]
+        }
+      },
+      {
+        "when": 12,
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/martial_pill_12",
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 1,
+              "default": 16777215
+            }
+          ]
+        }
+      },
+      {
+        "when": 13,
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/martial_pill_13",
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 1,
+              "default": 16777215
+            }
+          ]
+        }
+      },
+      {
+        "when": 14,
+        "model": {
+          "type": "minecraft:model",
+          "model": "myriadthunder:item/martial_pill_14",
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            },
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 1,
+              "default": 16777215
+            }
+          ]
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "myriadthunder:item/martial_pill",
+      "tints": [
+        {
+          "type": "minecraft:constant",
+          "value": 16777215
+        },
+        {
+          "type": "minecraft:custom_model_data",
+          "index": 0,
+          "default": 16777215
+        },
+        {
+          "type": "minecraft:custom_model_data",
+          "index": 1,
+          "default": 16777215
+        }
+      ]
+    }
+  }
+}

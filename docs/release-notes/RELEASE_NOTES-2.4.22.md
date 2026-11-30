@@ -1,0 +1,207 @@
+# Myriad Thunder 2.4.22 release notes
+
+2026-11-19. Minecraft 26.3, Fabric Loader 0.20.1, Fabric API 0.165.2+26.3, Java 25 to build. This release carries **2.4.18 (long walks and the Wanderer's Journal), 2.4.19 (materials and cloth), 2.4.20 (the lecture pavilion and sect quarters) and 2.4.22 (wide qi veins)** of the plan from handoff 50. **2.4.21 (rivers) is not in it** and follows later. It is built on 2.4.17 (the mission board). Items marked † are Opus's proposals and wait for your approval; the †s of the 2.4.14 section are the loading animation's.
+
+## How to install
+
+1. Delete the older `myriad-thunder-*.jar` from your `mods` folder first. Two copies of the mod stop the game (duplicate mod id).
+2. Unzip `myriad-thunder-2.4.22-jar.zip` straight into `mods`. It holds one file, `myriad-thunder-2.4.22.jar`.
+3. Keep Fabric API in `mods` as before. Full steps are in `SETUP.md`.
+
+Your 2.0.0 to 2.4.17 saves load as they were (save version 4). Built sects and towns keep their shape: plan generation 9 (2.4.20) changes only sects of new worlds and sects not yet built. Qi veins are redrawn from the world seed (2.4.22), so veins in an old world lie in new places and reach farther; the pacing is recalibrated so the hours stay the same.
+
+## What is new
+
+**2.4.18: long walks, the sect guide and the Wanderer's Journal (Opus; the journal item is Sonnet's)**
+- People who walk a long way go in legs and no longer snap across the map. They are put back only if stuck in a wall, below the world, or stuck for 30 seconds out of every player's sight.
+- Listeners sit on lecture cushions, one to a cushion.
+- Shift and right-click with the residence token opens the **sect guide**: the places by rank and what each rank asks.
+- **Wanderer's Journal** (`myriadthunder:wanderers_journal`): a leather-bound travel journal with a strap (a book, a compass and string, or given with the first token). It lists the sects, towns, families and the peak you know, lights the way to one and shows a bearing in the off-hand.
+
+**2.4.19: materials and cloth (Sonnet's blocks and items, Opus's qi table)**
+- **Jade** (jade ore and deepslate jade ore, about as rich as redstone, between Y -48 and 48, 1 to 2 jade and more with Fortune) and **cold iron** (cold iron ore and deepslate cold iron ore, rarer than iron, below Y 0; smelts or blasts to cold iron ingots). They are found in new chunks only. Measured on one seed, 81 chunks round spawn held about 28 jade ore and 12 cold iron ore blocks a chunk.
+- **Meteorite steel ingot** (no source yet), **gold-essence copper ingot** (copper, gold ingot and a spirit herb) and **spirit steel ingot** (cold iron, meteorite steel and a medium qi crystal).
+- **Jade blocks:** jade tiles (4 from 4 jade), jade pillar and jade formation core (light 7; 4 jade and a low qi crystal).
+- **Cloth:** cotton (9 string), silk cloth (4 cotton), jade silk (4 silk cloth and 4 jade). The **cotton bush** grows from cotton seeds (3% from grass) in four ages and gives string and seeds. **Cotton, silk and jade silk robes** (4 cloth each) are chest armour of leather, chain and iron strength (3, 5, 6); they carry no sect.
+- **Qi in materials:** each material holds qi for the later item qi bars: vanilla 4 to 10, cold iron 60, jade 150, meteorite steel 180, gold-essence copper 120, spirit steel 500, cotton 30, silk 90, jade silk 300 †. The `myriadthunder:qi` data component (current and most) is registered and carried by nothing yet.
+
+**2.4.20: the lecture pavilion and sect quarters (Opus's plans, Sonnet's blocks; new sects only)**
+- A **lecture pavilion** with a **lecture podium** and **incense burner** (new blocks, tab "Stations"), jade pillars and a formation core; meeting-hall seats in tiers; the sect leader teaches in the hall every third lecture day †.
+- **Four barracks of bunk beds** for outer disciples; **walled inner quarters**; jade tile floors round the meditation mats and jade pillars at elder palaces and the leader's hall.
+- **Sect chests** in alchemy, library, forge and armoury rooms stock themselves once when first opened (old sects too; no blocks change).
+
+**2.4.22: wide qi veins and qi-depleted land (Opus)**
+- Qi veins spread much wider (radius 256 to 512, smooth falloff), and a **Low vein lies near spawn**. The same spot gives about 15% less qi per field point than before; the tuning is recalibrated, so every path still takes 38.7 to 45.1 hours and the first gate 0.96 hours.
+- **Qi-depleted land** has no veins, a slower reserve and normal hunger; the HUD shows a red line there. New sects are not sited on it.
+
+## Gate and checks
+
+| Check | Result |
+| --- | --- |
+| Build, `coretest`, `physcheck`, `probe` | pass; coretest 2,590 checks, 0 failed |
+| Pacing (full simulation to true immortal) | Dual 38.7 h, Cultivator 45.1 h, Martial 44.9 h; first gate 0.96 h; this release widens the qi veins, so the pacing bot was run |
+| Old world (Thunder and Sword kept from a saved world) | 22 cells differ, all of them tier-4 cells (the old plans are otherwise cell for cell) |
+| Plan audit, 20 plans | 0 wall gaps, 0 roof gaps, 0 blocked doors, 0 dark cells, 0 unreached floors, 0 wrong style (toolkit demos show 6 under-furnished, 1 asymmetric) |
+| Client tests | yards, gates, assets, world, residence, build, life, masters, relations, loading, resources, missions, martial, walk, materials: all pass. `build`, `life` and `relations` were updated for plan generation 9 (lectures and lessons now in the pavilions) |
+| Second draw of plan generation 9 | checked on Opus's tree (17 sects, 0 faults); not rerun in this package, the whole-world run does not finish on the packaging machine |
+
+## Known gaps
+
+- 2.4.21 (rivers and docks) is not in this release.
+- Plan generation 9 has not been run through the whole second-draw gate on the packaging machine (it stalls for sects there); Opus's run covers it.
+- Meteorite steel has no source and the qi component no user yet (both for later releases).
+- The cotton bush is a plain four-stage crop; its robes carry no sect and the registrar's issued robes are as before.
+- The farm ring, arrays at training grounds and plazas, and a reading desk on each library floor are not yet in.
+
+## What 2.4.17 added (for reference)
+**The mission board (Opus, with Haiku's postings)**
+- **A new board every day.** Each sect's board posts 6 to 10 missions each dawn, some for any disciple, some only for inner or core disciples (pay ×1.5 and ×2.2, asking for a quarter and a half more). A posting taken is gone for the day. Each must be done by the end of the day, or by the end of the next for a journey ; one not done in time, or given up, costs half its pay .
+- **New missions.**
+  - **Escort a merchant** to the nearest town. Raiders of a hostile sect (four) waylay them once on the road; if the merchant falls, the mission fails.
+  - **Carry a letter** to an allied sect (or the friendliest one) and hand it to an elder or the gate. The sects think a little better of each other.
+  - **Hunt a named beast**, such as the Scar-Tusk Boar or the Ghost-Eye Silk Demon, seen somewhere beyond the sect's walls (three to five times a beast's strength).
+  - **Guard the herb fields**: after dusk, beasts come for the fields in waves; drive off six .
+  - **Gather in the beast garden**: wool, feathers and hides from the sect's creatures, each once a minute.
+  - Hunting, herbs, cores, pills, tending the fields and feeding the beasts are now posted on the board too.
+- **Spying pays more.** A spy mission into a rival or enemy sect now pays twice as much as before (60 before the realm's scaling), more than any posting on the board.
+- **Tasks from masters and elders.** Your master gives a run of three tasks, one after another ; each pays half again as much as the board and brings favour (3, and 6 more at the end of the run with 3 qi crystals). Any other elder gives an inner disciple or above one task a day, for favour with that elder; at 10 favour  they give runs of three too. Failing one costs favour (3).
+
+**Board art and the letter (Sonnet)**
+- **The board and its notes.** The mission board screen now has a wooden notice board (a thin frame of lighter wood with a nail in each corner, over a plain dark grained backing) and three pinned paper notes: plain for any disciple, with a blue ribbon and seal for inner disciples, with a gold ribbon and seal for core disciples. The screen stretches them to its panel and keeps its text clear of the pin and the left edge.
+- **Sealed letter** (`myriadthunder:sealed_letter`): a folded letter tied with a cord and sealed in red wax, stack of 16, in the creative tab "Scrolls". It takes the place of the paper that the letter mission used; the name, the lore and the target of a letter are written by the game as before.
+
+## What 2.4.16 added (for reference)
+**Tournaments and wars (Opus, with Sonnet's Peak of Gathered Heavens, invitation and blessed vein heart)**
+- **Three tournaments.**
+  - **The sect tournament**, every 10 days in the sect's arena: ask an elder. Three bouts against the sect's own disciples of your rank, weakest first. Each win pays contribution, and the champion takes a vault token. (Tournament Day keeps its festival.)
+  - **The town tournament**, every 5 days at each town with grounds: enter with the judge. Three bouts against disciples of other sects. The champion takes qi crystals, the sect's spirit vein is blessed (+5% qi for 7 days), and the judge hands over a **sealed invitation** to the peak.
+  - **The grand tournament**, every 15 days on the **Peak of Gathered Heavens**: six bouts against the strongest disciples of every sect. The champion takes qi crystals and a weapon, and the sect's vein is blessed (+20% qi for 15 days). (A world that has no peak holds it at a town's grounds.)
+- **Finding the peak.** It is not on any map. Win a town tournament for the invitation, come within 64 blocks of the mountain, or listen: townsfolk, guards and disciples now and then (1 talk in 10) mention it and point the way; an elder's directions are near exact. Whoever finds the peak may fight on it; no invitation is asked.
+- **The champion's blessing.** The champion's sect draws more qi from its own vein while it lasts; the vein heart burns gold and the Sect screen shows the days left. Blessings do not stack: a larger one is never replaced by a smaller. A damaged vein is boosted by the same factor.
+- **A mark of promise.** A grand champion with no sect may join any sect without its entry test, once. A grand champion in a sect may ask an elder to be raised one rank: no trial, realm or contribution asked, but never to elder or above. Once per championship.
+- **Wars that reach the sect.** Wars are fought at the sects' camps (border wars). A sect that wins two border wars against the same enemy (the side that lost fewer raiders at the truce) has the upper hand, and its next war is a **siege**: once a day, when a member of the besieged sect is near home, the raiders gather outside the gate. A siege raid that is not driven off strikes the spirit vein and tramples the herbs, as raids did in 2.4.15; raids on the camps no longer do. A won siege ends the run; a lost or drawn war takes one from the count, and it fades by one every 30 days without a war. Members hear when either side gains the upper hand.
+- **Sieges at the main gate.** A siege always gathers at the sect's main gate, wherever in the sect the member stands (deep inside the walls too), and never comes on top of a camp raid for the same player. Finding the gate no longer scans the sect (it cost about 120 ms a look).
+- **The martial path no longer stops at Third-Rate.** The pills for Third-Rate, Second-Rate and First-Rate (Blood-Stirring, Sinew-Forging and Marrow-Cleansing) asked for herbs of a tier that does not exist, so they could never be brewed. They now take the first region's Spirit Grass and Beast Cores (brewing takes 3 minutes). A player waiting at the gate simply brews the pill and goes on. The recipe book is regenerated (three rows change).
+- **Fences stay as planned.** A planned fence or wall in a newly built sect no longer joins itself to the paving beside it when the land around it settles (the cause of Sword's flaky second draw).
+- **Text.** 20 lines of hints about the peak (Haiku). 56 older lines that only existed where they were spoken now reach the language file, so a game joined to a dedicated server no longer shows their bare keys.
+
+**The Peak of Gathered Heavens, the invitation and the blessed vein heart (Sonnet)**
+- **The Peak** (site kind `peak`, one per world, 1,800 to 9,000 blocks from spawn and at least 400 from every other place): a lone mountain of banded rock 64 blocks high standing on a levelled square of grass. A stair of stone bricks, three wide, with a low wall and a lantern every eight blocks, winds more than three quarters of the way round it and comes out through a red gate on the south edge of the flat top. On top: **the ring** (a disc of smooth sandstone with a quartz middle, an andesite rim and a dark oak fence with a gate on the south), two **stands** of three rows facing it, with spruce stairs for seats, **the judges' pavilion** on the north (a raised floor, six pillars, a roof of the palace's tiles, a judges' table with a lectern), a balustrade round the edge and lanterns. Behind each stand a screen wall nine blocks high carries the **great banners of the sects**, the eighteen open sects taking the two screens by turns; a **war flag** and a white **flag of truce** hang on the two pillars of the gate, facing the stair. Zones `peak` and `peak_ring`; posts `peak_judge`, `peak_fighter` (two, eight blocks apart) and `peak_seat` (30). Pictures: `60-peak-from-afar.png` to `64-peak-pavilion.png`, `66-peak-banner-screen.png` and `67-peak-gate-flags.png`.
+- **People of the peak:** a judge in a pale robe with gold trim (new skins `judge_m` and `judge_f`, which the town's tournament judge wears as well) and thirty onlookers, one for each seat, who sit in the stands.
+- **Sealed invitation** (`myriadthunder:invitation`): a cream letter with a red wax seal, one to a stack, in the creative tab "Scrolls". The game writes the peak's name and the way to it on it.
+- **Blessed vein heart:** the vein heart gains a `blessed` state: golden crystals and light 15 whatever its health, while its sect is blessed.
+
+## What 2.4.15 added (for reference)
+**Sect resources (Opus, with Sonnet's spirit herbs, pens and vein heart)**
+- Every game day each sect's **herb fields and gardens, beast pens and spirit vein** add to the sect's stores. How much depends on their size, on the farmers, herb keeper and beast keepers being alive, on the season and, for the vein, on its health.
+- **Four seasons** in the 30-day year: spring (8 days), summer (7), autumn (8) and winter (7). Herbs grow at x1.0, x1.2, x1.4 and x0.4.
+- **The vault's goods shelf** now sells spirit herbs, rare herbs, beast cores and low- and medium-grade crystals from the stores, so its stock grows and shrinks with what the sect makes. A usual sect, fully staffed, in spring makes about the old shelf's week in seven days. The stores hold at most three weeks' output, and a new sect starts with one week. Mats, baths, formation cores and the weapon keep their weekly stock.
+- **The spirit vein** (or a body sect's tempering ground) has a health. While it is damaged, the sect's own vein gives less qi (at worst 40%), the vein rooms' bonus falls with it, and fewer crystals are made. The vein heart in the vein rooms glows dimmer as it weakens. It mends by 5% a day by itself, but not on the day after a raid.
+- **Raids.** In a war, a skirmish whose raiders are not all driven off within its five minutes gets through: the vein loses 20% and half a day's herbs are trampled. Every member of the sect hears of it.
+- **New missions** at the board (not counted by the balance bot):
+  - **Tend the fields** (+7 base): right-click 12 ripe crops in the sect's farms and herb gardens. Each one cut back adds a herb to the stores and helps that day's harvest.
+  - **Feed the beasts** (+8 base): feed 5 of the sect's beasts with spirit herbs or wheat (each beast once a minute).
+  - **Mend the spirit vein** (+12 base, only while it is damaged): sit 60 s in the vein rooms. The mission lets any member in, and it restores 25%.
+- The Cultivation screen shows the season, the vein's health and each store with its daily output.
+
+**Spirit herbs, beast pens and the vein heart (Sonnet)**
+- **Spirit herb** (`myriadthunder:spirit_herb`): a crop with four stages (a low rosette, taller leaves, buds, a ripe herb with a glow). It grows by itself on wet farmland like any crop. It drops nothing and cannot be picked up: it belongs to the sect, whose stores it feeds, and a ripe herb is cut back by right-click (the Tend the fields mission). The redraw leaves a herb's age alone, so a grown or cut-back herb is still "the plan's".
+- **Herb fields.** New sects (plan generation 7) have rows of spirit herbs on farmland in the herb gardens, with a water channel in every fourth row; the cherry tree and walks stay. The gen 1 square plan (Tiger-Crane) has its terraces planted with spirit herbs.
+- **Beast pens.** In each of the three pens of a new sect: a trough along the back rail (three hay bales and a water cauldron) and a little straw (yellow carpet). Tiger-Crane's pens gain straw.
+- **Vein heart** (`myriadthunder:vein_heart`): a crystal cluster on a stone base, health 0 to 3, from dull grey through teal and blue to bright white-cyan, giving light 4, 8, 11 and 14. It stands in the middle of the vein rooms (the tempering hall of a body sect) and dims as the vein is struck by raids. Hardness 50: it counts as the building's structure, so only the leader and the grand elder may break it. Creative tab "Stations". Pictures: `v6-herb-and-heart.png`, `sect-thunder-yard-herbs*.png`, `sect-thunder-yard-pens*.png`, `sect-thunder-in-veinrooms.png`.
+
+## What 2.4.14 added (for reference)
+**Relations between sects (Opus)**
+- Every pair of sects has a standing from -100 to 100, shown in bands: allied, friendly, neutral, rival, enemy. The Cultivation screen lists your sect's standing with every sect that is not neutral to it, any war first.
+- Where pairs start: sworn rivals -50; orthodox against unorthodox -30; two sects of the same kind +25; hidden sects 0. Standing drifts back toward its start by 1 a day.
+- **Wars.** Two enemies at peace may go to war (a 25% chance each day), for 3 to 5 days. Members hear of it; their raiders come for the sect's camps; war banners fly over both sects. The war ends in a truce (standing set to at least -40): the side that lost more raiders pays two crystal lines from its vault to the winner, and truce banners fly that day and the next.
+- In a war the raiders come once every day of the war, at their own hour, never two raids at one camp at once, and a truce ends any raid under way. A raider lost in a feud counts only in a war between its sect and the sect it raided.
+- **War missions.** While your sect is at war the mission board offers "Fight in the war": defeat 5 of their raiders.
+- **Allies** may walk each other's outer courts.
+- **Spies.** On some days (35%, in a sect that has a rival or an enemy) one outer or inner disciple is a spy, and word goes round the sect. Question disciples; the spy draws, and taking them pays 3 bouts' worth of contribution and lowers standing with their sect by 10.
+- **Spy missions.** The board offers "Spy on" your sect's worst rival: take their robe, walk into their outer court, reach the ground floor of their library and come home. Near one of their elders the disguise may fail (about once in 40 s): the robe is torn off, a fine of 3 bouts' worth, standing -10, and the sect turns on you.
+- **The grand tournament** is held every 15 days (day 7 of each fifteen, never on a festival) at the towns with tournament grounds. Enter with the judge: three bouts against disciples of other sects, each a little harder; a win pays 2 bouts' worth of contribution and +2 standing with the sect beaten; the champion takes 8 crystals and a treasure weapon.
+- Felling a disciple of another sect lowers standing between the two by 1.
+
+**Tournament grounds, the disguise robe and war banners (Sonnet)**
+- **Tournament grounds** in every new city and the capital (plan generation 6), on the lot nearest the market square: a 15 by 15 piece with a fenced ring of sand (9 by 9 inside, a gate in the front rail), stands of two steps on the long sides seated with spruce stairs (20 seats), and the judge's table by the gate. Zone `tourney`; posts `tourney_judge`, `tourney_fighter` (two) and `tourney_seat`. Picture: `52t-tournament-grounds.png`, `52u-tournament-ring.png`.
+- **The disguise robe:** a sect robe carrying the component `myriadthunder:disguise`; the tooltip reads "Worn, you pass for a disciple of the <sect>."
+- **War and truce banners:** blocks `war_banner` (dark red, a black 戰) and `truce_banner` (white, a pale blue 和), hung like the festival banner on the sect's festival poles. Creative tab "Stations". Picture: `v6-festival-decor.png`.
+
+**The loading animation (Fable, from 2.4.13.1)**
+- A live-drawn scene, the thunder peak at night above a sea of cloud with lightning, mist, leaves and qi motes and a seated cultivator, shows while a world loads (with a progress bar, the percentage and a line of advice), while the game starts and when resource packs reload, and behind the title screen and the menus in place of the panorama. It stays sharp at 4K. It is client only: a server needs nothing. `config/myriadthunder-loading.json` turns each part off and sets the quality and the figure (SETUP.md, section 4q).
+- † The scene behind the menus; † the animation in place of the Mojang Studios logo at start-up; † no chunk map on the world loading screen; † ten lines of advice under the bar (listed below); † the seated cultivator, a man or a woman at random.
+- The ten lines: Thunder tempers what it does not break. / Qi gathers where the mind is still. / A firm foundation outlasts a swift ascent. / The heart demon wears your own face. / Every tribulation survived is a step towards heaven. / Even a master began as a mortal. / Brew with patience and the furnace repays you. / The martial path asks for sweat before it gives strength. / Where a vein runs rich, cultivation quickens. / A sect gives shelter and asks loyalty in return.
+- The preview video is in `loading-screen-2026-11-15/`.
+
+## What 2.4.13 added (for reference)
+
+**Masters (Opus)**
+- **Masters set a test.** An elder sets a test by the kind of master; a grand elder or the leader asks more. A qi master wants a realm (Qi Building from an elder), a body master a trial pagoda floor (3 from an elder), a Dao master stars of the Laws (1 from an elder), a method master a gift of contribution (10 bouts' worth †), paid on acceptance.
+- Each elder takes at most 3 personal disciples. The world keeps the list, so the places hold while disciples are offline. After leaving a master, no elder will take you for seven days.
+- **Personal disciples** draw a stipend of contribution every ten days from their master (5 bouts' worth †; speak to your master to collect it), and at any lesson take at least their master's boost: x1.3 for an elder, x1.5 for a grand elder or the leader.
+
+**The scripture pavilion (Opus)**
+- Right-click a bookcase, or an empty lectern, on a floor of your sect's library to see the scriptures kept for that rank. (An old plan with a bare `library` zone shows every floor up to your rank.)
+- Copy one to a jade slip: it takes reading time on that floor, 1 minute on the ground floor and 1 minute more for each floor up †, and costs the scripture's contribution when the slip is done. Leaving the floor spoils the copy at no cost.
+- The core disciples' floor and above also need your master's leave (a master with favour 6 or more †). Elders and above need none.
+- A slip is sealed to its sect and rank: anyone else is told why and keeps the slip. Right-click it to learn the method; it becomes your main method, as buying a canon did. The Sect screen no longer sells canons; it says where to copy them.
+
+**The jade slip (Sonnet)**
+- New item `myriadthunder:jade_slip` (a pale green jade tablet, slanted, carved with script and tied with a red tassel), with the data component `myriadthunder:technique` (method, sect, minimum rank, copies). Its name is "Jade slip: <method>"; the tooltip gives the sect (or "Any sect") and "For <rank> and above". A blank slip is in the creative tab "Scrolls". No recipe: slips come only from the shelves.
+
+**Fixed**
+- Lines with arguments inside arguments (a master's offer tooltip, for one) were garbled; nested arguments are now bracketed and decoded properly.
+- The old-world test no longer hangs on the Sword proof: the proof is skipped when `MT_KEEP_OLD_SECTS` is set.
+
+## What 2.4.12 added (for reference)
+
+**The sect's day (Opus)**
+- Every member of a sect keeps a day: a lesson at dawn (23000 to 2400), breakfast, work in the morning (the post, for those who keep one; core disciples meditate), a lesson at midday, lunch, the afternoon (sparring in the arena, reading in the library or chores, by id; elders work, farmers farm), the sunset lesson, supper, then an evening of free time or the lecture, and bed from 18000 to 23000. Keepers of a stall, counter or gate stay at work, and sentries stand day and night. Each person has up to 20 seconds of their own slack, so a sect does not move in step.
+- Each person keeps their own spot in the zone for what they do: the dining hall for their rank, the training field (or the arena in a body sect), the library floor for their rank, the hall, the shrine.
+- **Sleeping.** At night a member walks to the bed paired with their home post and lies down (the pose and place only: nothing is written to the world, and the bed is never marked occupied). They wake if hurt, and at dawn.
+- An ordinary disciple's first line says what they are doing: eating, reading, sparring, asleep.
+
+**Lectures**
+- Every third day at 14600 (not on a festival), for 75 seconds, an elder (rolled by day) lectures in the main hall: a notice the day before and on the morning, one of 40 topics (qi sects and body sects have their own). A disciple who stays the whole time gets insight and comprehension x1.5 for 20 minutes (†), and one time in five a fragment of the lecturer's method (†). The cultivation screen shows "Lecture: insight x1.5" while it lasts.
+- **The lecture hall (new sects).** The grand meeting hall has a lectern on each side of the dais (the lecturer stands behind the left one) and three rows of cushions on the entrance floor between the long tables, in pairs each side of a clear aisle. Picture: `sect-thunder-in-lecturehall.png`. In an older sect the lecturer stands at the hall's post and the pupils gather in the hall.
+
+**Festivals** (three on a 30-day year †)
+- **Founding Day (day 5):** meals last twice as long, the sect market is 25% off, and the evening is a feast in the dining halls.
+- **Ancestor Rite (day 15):** a bow at the ancestral tablets gives clarity for twice as long, and the sect gathers at the shrine mid-morning.
+- **Tournament Day (day 25):** any elder offers one bout a day against the best member of your rank, with five times a bout's contribution as the prize; disciples spar in the arena.
+- **Festival decor.** New blocks: `myriadthunder:festival_lantern` (a red paper lantern, hangs from the block above, light 13) and `myriadthunder:festival_banner` (a red and gold hanging banner), in the creative tab "stations". On a festival day, within 64 blocks of a player near a sect (every 5 seconds, loaded chunks only), the sect's banner poles show the festival banner and lantern in place of the plain ones; they are put back the next day. This needs the posts that new sects (plan generation 5) draw at their banner poles; sects sited earlier have no decor. Picture: `v6-festival-decor.png`.
+
+**Fixed**
+- **Taiji Sword's second draw** no longer changes 26 blocks: when a fluid is taken at a chunk's edge, flowing water or lava across the edge is woken so it drains. The test bench also lets chunks tick 300 ticks before the second draw. The second draw now changes 0 blocks at all 18 sects (and the two toolkit demos).
+- A redraw leaves alone a block that differs from the plan only in open, occupied, powered, triggered, lit or a composter's level, a cauldron the rain has filled, a festival banner or lantern, and a flower or fern that is gone (a plant that could not live where it was planned is counted, and the proof checks that count is 0).
+
+## What 2.4.11 added (for reference)
+
+**Uniforms**
+- The registrar gives a **sect robe** with your residence token: a pale robe with bare forearms for an outer disciple, a lighter robe with the sect's trim and cuffs for an inner disciple, and a dark coat with a mantle and the sect's emblem on the back for a core disciple. 19 sects by 3 ranks, drawn from the same palettes as the sect's disciples. It is worn in the chest slot and gives no protection.
+- A promotion swaps it at the token exchange (elders and above wear the core robe), leaving the sect takes it back, and a robe of another sect is taken when a token is issued. Creative tab "Sect Uniforms". Picture: `v6-robes.png`.
+
+**Building in a sect (Daniel's rule)**
+- Below elder: you cannot build or break anywhere in your sect, except an inner disciple in their own room and a core disciple in their own house. An elder may build anywhere except a building's structure (walls, roofs, floors, frames, doors, windows); only a grand elder, the sect leader or an ancestor may change structure. Furniture and blocks a player placed are never structure. A stranger is stopped by the sect array as before. Creative mode is not checked.
+- A disciple's changes inside their own room or house are never undone when the chunk is drawn again.
+
+**Lessons**
+- Three lessons a day at the training ground (sunrise, midday, sunset): the trainer is rolled from the ranks above the pupil (inner 40%, core 30%, elder 20%, grand elder or leader 10%), ten disciples sit as pupils, and standing on the field or arena gives cultivation x1.1, x1.2, x1.3 or x1.5. The cultivation screen shows a lesson line.
+- An outer disciple works at each farm.
+
+**Cultivation by hand (Daniel's fixes, Opus)**
+- **Qi gathers only while you crouch still or sit on a mat.** The rate is about five times what it was, so pacing holds: about 1 hour to the first gate, Dual 39.6 h, Cultivator 45.2 h and Martial Artist 43.1 h to the end.
+- **Some bodies cultivate by themselves**, at a share of the meditating rate: Spirit-Sensing Body 25%; Heavenly Dao Body, Primordial Chaos Body and Vajra Body 50%. Time away gives nothing, except for these bodies and Frost's Still Mind.
+- **Channelling (G):** a Perfect press gives 30 seconds of cultivation at once, a Good one 10 seconds, anything else nothing.
+- **Foundation:** the step is made solid by gathering past the goal, up to +30%. Tempering no longer counts.
+- **Hunger by realm:** full hunger as a mortal, 75% in Qi Refining, 50% in Qi Building, 25% in Core Formation, none from Nascent Soul.
+- **Sudden enlightenment:** while cultivating, a 0.1% chance every 10 seconds of cultivation x10 for one minute.
+- **Herbs:** right-click to eat one, for 5 seconds of cultivation (15 for a rare herb), less when the herb's tier is below your realm, with a 10 second wait between herbs.
+
+**Fixed**
+- Sleeping in, or setting your respawn on, a bed another disciple holds is refused.
+- Falling blocks (sand, gravel) no longer end the ground fill of a new sect, which could leave its second draw changing blocks (Bloodmoon 31 and Soul about 20 are now 0). New plans only.
+- Farmland of any moisture is left alone by the plan's second draw.
+- Small: chunk reads in the guide and the residence code no longer force a load; a refused placement no longer leaves a ghost stack in the hand.
+

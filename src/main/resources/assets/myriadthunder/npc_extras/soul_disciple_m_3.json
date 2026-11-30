@@ -1,0 +1,141 @@
+{
+ "tex": "soul_disciple_m",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "rleg",
+   "from": [
+    -1.5,
+    -11.5,
+    2.2
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.15,
+   "name": "bell"
+  },
+  {
+   "part": "lleg",
+   "from": [
+    -1.5,
+    -11.5,
+    2.2
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    4,
+    0
+   ],
+   "inflate": 0.15,
+   "name": "bell"
+  },
+  {
+   "part": "rleg",
+   "from": [
+    -2.7,
+    -11.5,
+    -0.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    8,
+    0
+   ],
+   "inflate": 0.15,
+   "name": "bell"
+  },
+  {
+   "part": "lleg",
+   "from": [
+    1.7,
+    -11.5,
+    -0.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    12,
+    0
+   ],
+   "inflate": 0.15,
+   "name": "bell"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    8,
+    -2.0
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "uv": [
+    16,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "bun"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.75,
+    8,
+    -2.25
+   ],
+   "size": [
+    3,
+    1,
+    3
+   ],
+   "uv": [
+    28,
+    0
+   ],
+   "inflate": 0.25,
+   "name": "knot_band"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1,
+    3,
+    -5.4
+   ],
+   "size": [
+    2,
+    6,
+    1
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "ribbon"
+  }
+ ]
+}

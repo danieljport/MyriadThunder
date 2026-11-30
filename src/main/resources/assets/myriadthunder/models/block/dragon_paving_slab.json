@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "myriadthunder:block/dragon_paving",
+    "top": "myriadthunder:block/dragon_paving",
+    "side": "myriadthunder:block/dragon_paving"
+  }
+}

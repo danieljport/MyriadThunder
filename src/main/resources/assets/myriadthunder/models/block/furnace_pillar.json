@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "myriadthunder:block/furnace_pillar_top",
+    "side": "myriadthunder:block/furnace_pillar_side"
+  }
+}

@@ -1,0 +1,293 @@
+{
+ "tex": "soul_inner_f",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "rleg",
+   "from": [
+    -1.5,
+    -11.5,
+    2.2
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.15,
+   "name": "bell"
+  },
+  {
+   "part": "rleg",
+   "from": [
+    0.5,
+    -11.5,
+    2.2
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    4,
+    0
+   ],
+   "inflate": 0.15,
+   "name": "bell"
+  },
+  {
+   "part": "lleg",
+   "from": [
+    -1.5,
+    -11.5,
+    2.2
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    8,
+    0
+   ],
+   "inflate": 0.15,
+   "name": "bell"
+  },
+  {
+   "part": "lleg",
+   "from": [
+    0.5,
+    -11.5,
+    2.2
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    12,
+    0
+   ],
+   "inflate": 0.15,
+   "name": "bell"
+  },
+  {
+   "part": "rleg",
+   "from": [
+    -2.7,
+    -11.5,
+    -0.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    16,
+    0
+   ],
+   "inflate": 0.15,
+   "name": "bell"
+  },
+  {
+   "part": "lleg",
+   "from": [
+    1.7,
+    -11.5,
+    -0.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "inflate": 0.15,
+   "name": "bell"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    1,
+    -5
+   ],
+   "size": [
+    3,
+    6,
+    1
+   ],
+   "uv": [
+    24,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "tail_lock"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    6,
+    -5
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    32,
+    0
+   ],
+   "inflate": 0.3,
+   "name": "hair_tie"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.8,
+    1,
+    -5.8
+   ],
+   "size": [
+    1,
+    5,
+    1
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "ribbon"
+  },
+  {
+   "part": "head",
+   "from": [
+    0.8,
+    2,
+    -5.8
+   ],
+   "size": [
+    1,
+    4,
+    1
+   ],
+   "uv": [
+    44,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "ribbon"
+  },
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    8,
+    -2
+   ],
+   "size": [
+    3,
+    2,
+    3
+   ],
+   "uv": [
+    10,
+    10
+   ],
+   "inflate": 0.0,
+   "name": "crown_knot"
+  },
+  {
+   "part": "head",
+   "from": [
+    -4.5,
+    7.5,
+    -1.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    22,
+    10
+   ],
+   "inflate": 0.3,
+   "name": "flower_pin"
+  },
+  {
+   "part": "head",
+   "from": [
+    3.5,
+    7.5,
+    -1.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    26,
+    10
+   ],
+   "inflate": 0.3,
+   "name": "flower_pin"
+  },
+  {
+   "part": "head",
+   "from": [
+    -2.5,
+    7.5,
+    -3.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    30,
+    10
+   ],
+   "inflate": 0.3,
+   "name": "flower_pin"
+  },
+  {
+   "part": "head",
+   "from": [
+    1.5,
+    7.5,
+    -3.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    34,
+    10
+   ],
+   "inflate": 0.3,
+   "name": "flower_pin"
+  }
+ ]
+}

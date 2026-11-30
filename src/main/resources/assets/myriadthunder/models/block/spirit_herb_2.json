@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/crop",
+  "textures": {
+    "crop": "myriadthunder:block/spirit_herb_2"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": "myriadthunder:cotton"
+  },
+  "pattern": [
+    "C C",
+    "   ",
+    "C C"
+  ],
+  "result": {
+    "id": "myriadthunder:cotton_robe",
+    "count": 1
+  }
+}

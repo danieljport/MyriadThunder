@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "myriadthunder:cold_iron_ingot",
+    "myriadthunder:meteorite_steel_ingot",
+    "myriadthunder:qi_crystal_medium"
+  ],
+  "result": {
+    "id": "myriadthunder:spirit_steel_ingot",
+    "count": 1
+  }
+}

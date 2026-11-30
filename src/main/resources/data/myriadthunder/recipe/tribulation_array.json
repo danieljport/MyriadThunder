@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "S": [
+      "minecraft:smooth_stone",
+      "minecraft:polished_andesite"
+    ],
+    "C": "minecraft:lightning_rod",
+    "I": "myriadthunder:jade"
+  },
+  "pattern": [
+    " I ",
+    "SCS",
+    "S S"
+  ],
+  "result": {
+    "id": "myriadthunder:tribulation_array",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "J": "myriadthunder:jade",
+    "C": "myriadthunder:qi_crystal_low"
+  },
+  "pattern": [
+    " J ",
+    "JCJ",
+    " J "
+  ],
+  "result": {
+    "id": "myriadthunder:jade_formation_core",
+    "count": 1
+  }
+}

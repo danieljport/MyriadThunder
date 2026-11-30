@@ -1,0 +1,65 @@
+{
+ "tex": "bagua_elder_1_drawn",
+ "w": 64,
+ "h": 64,
+ "slim": false,
+ "cubes": [
+  {
+   "part": "head",
+   "from": [
+    -1.5,
+    8,
+    -2
+   ],
+   "size": [
+    3,
+    2,
+    3
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "crown"
+  },
+  {
+   "part": "head",
+   "from": [
+    -5,
+    8.5,
+    -1
+   ],
+   "size": [
+    10,
+    1,
+    1
+   ],
+   "uv": [
+    12,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "hairpin"
+  },
+  {
+   "part": "body",
+   "from": [
+    -1.5,
+    -16,
+    -3.0
+   ],
+   "size": [
+    3,
+    16,
+    1
+   ],
+   "uv": [
+    34,
+    0
+   ],
+   "inflate": 0.0,
+   "name": "ribbon"
+  }
+ ]
+}

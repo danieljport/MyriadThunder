@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "myriadthunder:block/bagua_tile",
+    "top": "myriadthunder:block/bagua_tile",
+    "side": "myriadthunder:block/bagua_tile"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "myriadthunder:block/scripture_shelf_side",
+    "top": "myriadthunder:block/scripture_shelf_top",
+    "bottom": "myriadthunder:block/scripture_shelf_top"
+  }
+}

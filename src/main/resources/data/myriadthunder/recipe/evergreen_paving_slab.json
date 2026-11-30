@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "P": "myriadthunder:evergreen_paving"
+  },
+  "pattern": [
+    "PPP"
+  ],
+  "result": {
+    "id": "myriadthunder:evergreen_paving_slab",
+    "count": 6
+  }
+}

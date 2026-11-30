@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "myriadthunder:sword_paving",
+  "result": {
+    "id": "myriadthunder:sword_paving_stairs",
+    "count": 1
+  }
+}

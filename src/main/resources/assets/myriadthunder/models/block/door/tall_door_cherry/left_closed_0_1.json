@@ -1,0 +1,77 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "leaf": "myriadthunder:block/tall_door_cherry",
+    "particle": "myriadthunder:block/tall_door_cherry"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        13
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            0.0,
+            5.333333333333333,
+            16.0,
+            10.666666666666666
+          ]
+        },
+        "north": {
+          "texture": "#leaf",
+          "uv": [
+            16.0,
+            5.333333333333333,
+            0.0,
+            10.666666666666666
+          ]
+        },
+        "east": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            5.333333333333333,
+            3.0,
+            10.666666666666666
+          ]
+        },
+        "west": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            5.333333333333333,
+            3.0,
+            10.666666666666666
+          ]
+        },
+        "up": {
+          "texture": "#leaf",
+          "uv": [
+            0.0,
+            0,
+            16.0,
+            3.0
+          ]
+        },
+        "down": {
+          "texture": "#leaf",
+          "uv": [
+            0.0,
+            13.0,
+            16.0,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "myriadthunder:robe_furnace_2"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "myriadthunder:robe_furnace_2"
+      }
+    ]
+  }
+}

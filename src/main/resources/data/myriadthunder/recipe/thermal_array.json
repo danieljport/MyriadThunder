@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "S": [
+      "minecraft:smooth_stone",
+      "minecraft:polished_andesite"
+    ],
+    "C": "minecraft:blaze_powder",
+    "I": "myriadthunder:cold_iron_ingot"
+  },
+  "pattern": [
+    " I ",
+    "SCS",
+    "S S"
+  ],
+  "result": {
+    "id": "myriadthunder:thermal_array",
+    "count": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "S": [
+      "minecraft:smooth_stone",
+      "minecraft:polished_andesite"
+    ],
+    "C": "minecraft:bone_block",
+    "I": "myriadthunder:spirit_herb"
+  },
+  "pattern": [
+    " I ",
+    "SCS",
+    "S S"
+  ],
+  "result": {
+    "id": "myriadthunder:sacrifice_array",
+    "count": 1
+  }
+}

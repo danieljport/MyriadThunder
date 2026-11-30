@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "myriadthunder:bagua_paving",
+  "result": {
+    "id": "myriadthunder:bagua_paving_stairs",
+    "count": 1
+  }
+}

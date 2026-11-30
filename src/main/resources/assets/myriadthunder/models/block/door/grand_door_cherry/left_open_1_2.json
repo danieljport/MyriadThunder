@@ -1,0 +1,77 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "leaf": "myriadthunder:block/grand_door_cherry",
+    "particle": "myriadthunder:block/grand_door_cherry"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        3,
+        16,
+        16
+      ],
+      "faces": {
+        "east": {
+          "texture": "#leaf",
+          "uv": [
+            8.0,
+            4.0,
+            16.0,
+            8.0
+          ]
+        },
+        "west": {
+          "texture": "#leaf",
+          "uv": [
+            16.0,
+            4.0,
+            8.0,
+            8.0
+          ]
+        },
+        "south": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            4.0,
+            1.5,
+            8.0
+          ]
+        },
+        "north": {
+          "texture": "#leaf",
+          "uv": [
+            0,
+            4.0,
+            1.5,
+            8.0
+          ]
+        },
+        "up": {
+          "texture": "#leaf",
+          "uv": [
+            8.0,
+            0,
+            16.0,
+            1.5
+          ]
+        },
+        "down": {
+          "texture": "#leaf",
+          "uv": [
+            8.0,
+            14.5,
+            16.0,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

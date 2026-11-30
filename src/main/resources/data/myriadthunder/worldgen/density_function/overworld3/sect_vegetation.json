@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:cache",
+  "input": {
+    "type": "myriadthunder:sect_land",
+    "what": "vegetation",
+    "v": 2
+  }
+}

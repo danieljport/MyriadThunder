@@ -1,0 +1,43 @@
+# Gradle and Java outputs
+/.gradle/
+/build/
+/out/
+/run/
+/bin/
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+hs_err_pid*
+replay_pid*
+
+# Editors
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.whl
+
+# Secrets and local settings (never commit)
+.env
+.env.*
+*.pem
+*.key
+settings.local.json
+.claude/
+
+# Minecraft game files, never part of this repo
+eula.txt
+server.properties
+/saves/
+/world/
+/logs/
+/crash-reports/
+/screenshots*/
+
+# Release bundles and internal hand-off notes
+*.zip
+/handoff/
