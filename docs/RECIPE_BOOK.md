@@ -1,4 +1,4 @@
-# Myriad Thunder: the recipe book
+# Myriad Thunder: the recipe book (version 2.4.45)
 
 Generated from the mod's own data, so it matches the game: the crafting recipes come from `data/myriadthunder/recipe/`, the alchemy tables from `Data.RECIPES` (`./gradlew recipedump`). Rebuild with `python3 tools/recipe_book.py <root> RECIPE_BOOK.md`.
 
@@ -444,6 +444,138 @@ Eighteen sects, eight blocks each, all decorative. The four base blocks are cut 
 | Wind Roof Tile Slab | Stonecutter: Wind Roof Tile | 2 |
 | Wind Roof Tile Stairs | Crafting: T   / TT  / TTT with `T` = Wind Roof Tile | 4 |
 | Wind Roof Tile Stairs | Stonecutter: Wind Roof Tile | 1 |
+
+### Other
+
+**Attack Array** (`attack_array`): S = Smooth Stone or Polished Andesite, C = Low-Grade Qi Crystal or Medium-Grade Qi Crystal or High-Grade Qi Crystal or Supreme-Grade Qi Crystal or Immortal-Grade Qi Crystal, I = Cold Iron Ingot
+
+**Attack Talisman** (`attack_talisman`): minecraft:crafting_shapeless
+
+**Barrier Array** (`barrier_array`): S = Smooth Stone or Polished Andesite, C = Low-Grade Qi Crystal or Medium-Grade Qi Crystal or High-Grade Qi Crystal or Supreme-Grade Qi Crystal or Immortal-Grade Qi Crystal, I = Jade
+
+**Barrier Talisman** (`barrier_talisman`): minecraft:crafting_shapeless
+
+**Cold Iron Belt Clasp** (`cold_iron_belt_clasp`): I = Cold Iron Ingot, L = Leather
+
+**Cold Iron Ingot** (`cold_iron_ingot_from_blasting_deepslate_ore`): minecraft:blasting
+
+**Cold Iron Ingot** (`cold_iron_ingot_from_blasting_ore`): minecraft:blasting
+
+**Cold Iron Ingot** (`cold_iron_ingot_from_blasting_raw`): minecraft:blasting
+
+**Cold Iron Ingot** (`cold_iron_ingot_from_smelting_deepslate_ore`): minecraft:smelting
+
+**Cold Iron Ingot** (`cold_iron_ingot_from_smelting_ore`): minecraft:smelting
+
+**Cold Iron Ingot** (`cold_iron_ingot_from_smelting_raw`): minecraft:smelting
+
+**Cold Iron Pendant** (`cold_iron_pendant`): I = Cold Iron Ingot, Q = Lowest-Grade Qi Crystal, S = String
+
+**Cold Iron Ring** (`cold_iron_ring`): I = Cold Iron Ingot, Q = Lowest-Grade Qi Crystal
+
+**Cold Iron Spirit Boots** (`cold_iron_spirit_boots`): I = Cold Iron Ingot, Q = Low-Grade Qi Crystal
+
+**Cold Iron Spirit Greaves** (`cold_iron_spirit_greaves`): I = Cold Iron Ingot, Q = Low-Grade Qi Crystal
+
+**Cold Iron Spirit Helm** (`cold_iron_spirit_helm`): I = Cold Iron Ingot, Q = Low-Grade Qi Crystal
+
+**Cold Iron Spirit Vest** (`cold_iron_spirit_vest`): I = Cold Iron Ingot, Q = Low-Grade Qi Crystal
+
+**Cotton** (`cotton`): minecraft:crafting_shapeless
+
+**Cotton Robe** (`cotton_robe`): C = Cotton
+
+**Formation Token** (`formation_token`): minecraft:crafting_shapeless
+
+**Gold-Essence Copper Ingot** (`gold_essence_copper_ingot`): minecraft:crafting_shapeless
+
+**Grand Cherry Door** (`grand_door_cherry`): T = Tall Cherry Door, I = Iron Ingot
+
+**Grand Dark Oak Door** (`grand_door_dark_oak`): T = Tall Dark Oak Door, I = Iron Ingot
+
+**Grand Red Lacquer Door** (`grand_door_red_lacquer`): T = Tall Red Lacquer Door, I = Iron Ingot
+
+**Grand Spruce Door** (`grand_door_spruce`): T = Tall Spruce Door, I = Iron Ingot
+
+**Healing Array** (`healing_array`): S = Smooth Stone or Polished Andesite, C = Low-Grade Qi Crystal or Medium-Grade Qi Crystal or High-Grade Qi Crystal or Supreme-Grade Qi Crystal or Immortal-Grade Qi Crystal, I = Spirit Herb
+
+**Healing Talisman** (`healing_talisman`): minecraft:crafting_shapeless
+
+**Herb Infuser** (`herb_infuser`): C = Copper Ingot, F = Campfire, H = Spirit Herb
+
+**Incense Burner** (`incense_burner`): C = Copper Ingot, K = Charcoal
+
+**Jade Belt Clasp** (`jade_belt_clasp`): I = Jade, L = Leather
+
+**Jade Formation Core** (`jade_formation_core`): J = Jade, C = Low-Grade Qi Crystal
+
+**Jade Pendant** (`jade_pendant`): I = Jade, Q = Low-Grade Qi Crystal, S = String
+
+**Jade Pillar** (`jade_pillar`): T = Jade Tiles
+
+**Jade Ring** (`jade_ring`): I = Jade, Q = Low-Grade Qi Crystal
+
+**Jade Silk** (`jade_silk`): minecraft:crafting_shapeless
+
+**Jade Silk Robe** (`jade_silk_robe`): C = Jade Silk
+
+**Jade Tiles** (`jade_tiles`): J = Jade
+
+**Lecture Podium** (`lecture_podium`): minecraft:crafting_shapeless
+
+**Meteorite Steel Spirit Boots** (`meteorite_steel_spirit_boots`): I = Meteorite Steel Ingot, Q = Medium-Grade Qi Crystal
+
+**Meteorite Steel Spirit Greaves** (`meteorite_steel_spirit_greaves`): I = Meteorite Steel Ingot, Q = Medium-Grade Qi Crystal
+
+**Meteorite Steel Spirit Helm** (`meteorite_steel_spirit_helm`): I = Meteorite Steel Ingot, Q = Medium-Grade Qi Crystal
+
+**Meteorite Steel Spirit Vest** (`meteorite_steel_spirit_vest`): I = Meteorite Steel Ingot, Q = Medium-Grade Qi Crystal
+
+**Qiankun Pouch** (`qiankun_pouch`): S = String, C = Silk Cloth, Q = Low-Grade Qi Crystal
+
+**Sacrifice Array Core** (`sacrifice_array`): S = Smooth Stone or Polished Andesite, C = Bone Block, I = Spirit Herb
+
+**Sealing Array** (`sealing_array`): S = Smooth Stone or Polished Andesite, C = Low-Grade Qi Crystal or Medium-Grade Qi Crystal or High-Grade Qi Crystal or Supreme-Grade Qi Crystal or Immortal-Grade Qi Crystal, I = Ender Pearl
+
+**Sealing Talisman** (`sealing_talisman`): minecraft:crafting_shapeless
+
+**Silk Cloth** (`silk_cloth`): C = Cotton
+
+**Silk Robe** (`silk_robe`): C = Silk Cloth
+
+**Spatial Ring** (`spatial_ring`): E = Ender Pearl, M = Meteorite Steel Ingot, R = Jade Ring, Q = Medium-Grade Qi Crystal
+
+**Spirit Steel Belt Clasp** (`spirit_steel_belt_clasp`): I = Spirit Steel Ingot, L = Leather
+
+**Spirit Steel Ingot** (`spirit_steel_ingot`): minecraft:crafting_shapeless
+
+**Spirit Steel Pendant** (`spirit_steel_pendant`): I = Spirit Steel Ingot, Q = Medium-Grade Qi Crystal, S = String
+
+**Spirit Steel Ring** (`spirit_steel_ring`): I = Spirit Steel Ingot, Q = Medium-Grade Qi Crystal
+
+**Spirit Steel Spirit Boots** (`spirit_steel_spirit_boots`): I = Spirit Steel Ingot, Q = High-Grade Qi Crystal
+
+**Spirit Steel Spirit Greaves** (`spirit_steel_spirit_greaves`): I = Spirit Steel Ingot, Q = High-Grade Qi Crystal
+
+**Spirit Steel Spirit Helm** (`spirit_steel_spirit_helm`): I = Spirit Steel Ingot, Q = High-Grade Qi Crystal
+
+**Spirit Steel Spirit Vest** (`spirit_steel_spirit_vest`): I = Spirit Steel Ingot, Q = High-Grade Qi Crystal
+
+**Sumeru Ring** (`sumeru_ring`): E = Ender Eye, S = Spirit Steel Ingot, R = Spatial Ring, Q = High-Grade Qi Crystal
+
+**Tall Cherry Door** (`tall_door_cherry`): D = Cherry Door
+
+**Tall Dark Oak Door** (`tall_door_dark_oak`): D = Dark Oak Door
+
+**Tall Red Lacquer Door** (`tall_door_red_lacquer`): D = Crimson Door, N = Gold Nugget
+
+**Tall Spruce Door** (`tall_door_spruce`): D = Spruce Door
+
+**Thermal Array Core** (`thermal_array`): S = Smooth Stone or Polished Andesite, C = Blaze Powder, I = Cold Iron Ingot
+
+**Tribulation Array Core** (`tribulation_array`): S = Smooth Stone or Polished Andesite, C = Lightning Rod, I = Jade
+
+**Wanderer's Journal** (`wanderers_journal`): minecraft:crafting_shapeless
 
 ## 2. Alchemy
 

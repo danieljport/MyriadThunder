@@ -124,6 +124,10 @@ add('2.5.1.9', 'worn robes (57 + Eight Trigrams yin and yang 6) and their item i
 # ---- 2.5.1.10 to 2.5.1.12 (32 px items, the effects framework, attack graphics)
 add('2.5.1.10', 'item/* at 32 px (214 pictures; 191 from tools/art/items32/, installed by tools/v6/items32.py), tier_pip and grade_pip, graded pill pictures <pill>_<grade>', 'art-concepts sections M, pill_grades_32, pills_32, doors_32; 49 drawn in house (tools/art/draw_missing32.py)', '32', 'done')
 add('2.5.1.12', 'fx strips (266 PNGs) and fx/strips.json, abilities.json, combos.json for the 110 techniques (tools/fx/make_fx_data.py)', 'the pixel art strips (preview v11, v12)', 'mixed', 'done')
+# ---- 2.5.1.13 to 2.5.1.15 (aura, attack movement, pill effects)
+add('2.5.1.13', 'aura strips (26, Sonnet) and skin films (4) in textures/fx', 'the aura design v10 (preview)', 'mixed', 'done')
+add('2.5.1.14', 'motion/poses.json (40 poses for the 110 techniques, melee and item use)', 'work-2.5.1.14-15/POSE-SPEC.md', '-', 'done')
+add('2.5.1.15', 'pill strips pill_low, pill_mid, pill_high, pill_peak, pill_tempering (tools/v6/pillfx.py)', 'art-concepts/2026-11-24/game/fx', 'mixed', 'done')
 # ---- 2.5.0, 3.0.0
 for i in ('encounter marker (3 tiers)', 'encounter sites (4)', 'market stall set', 'auction block final', 'sect war camp props'): add('2.5.0', i, 'bg_*, map_encounter', 'mixed', 'todo')
 for i in ('texture pass 2 at 4x', 'SETUP.md v6 sections', 'screenshot list', 'release notes with proposals'): add('3.0.0', i, '-', '-', 'todo')

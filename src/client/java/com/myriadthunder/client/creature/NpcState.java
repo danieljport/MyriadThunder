@@ -13,4 +13,6 @@ public final class NpcState extends HumanoidRenderState {
 	public float height = 1f;
 	/** 2.5.1.9: the skin's 3D pieces (NpcExtras), or null. */
 	public NpcExtras.Entry extras;
+	/** 2.5.1.13: the body's entity id, so the aura film finds it without a search by position (0 before the first extraction). */
+	public int id;
 }

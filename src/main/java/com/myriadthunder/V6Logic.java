@@ -178,6 +178,7 @@ public final class V6Logic {
 		double cd = Abilities.cooldown(a, mastery);
 		if (!storm) s.ready.put(id, now + Math.round(cd * 20));
 		s.lastCastTick = now;
+		Motion.cast(p, id, mastery);   // 2.5.1.14: the body's move, seen by all
 
 		double atk = Math.max(1, p.getAttributeValue(Attributes.ATTACK_DAMAGE)) * (1 + 0.5 * d.pen);
 		double tide = 0;
@@ -633,6 +634,7 @@ public final class V6Logic {
 			HitResult hr = p.pick(Points.REACH, 0, false);
 			if (hr instanceof BlockHitResult bh && hr.getType() == HitResult.Type.BLOCK && lv.getBlockState(bh.getBlockPos()).is(V6Wares.PRESSURE_DUMMY)) {
 				s.strikeReady = now + Math.round(Points.STRIKE_CD * 20 / 2);
+				Motion.send(p, "point_strike", 1);   // 2.5.1.14
 				Vec3 at = Vec3.atCenterOf(bh.getBlockPos());
 				FxNet.send(lv, "point:" + r.id(), p, null, at, d.tau, 1, region);   // 2.5.1.11
 				lv.playSound(null, at.x, at.y, at.z, SoundEvents.WOOD_HIT, SoundSource.PLAYERS, 0.9f, 1.3f);
@@ -643,6 +645,7 @@ public final class V6Logic {
 			return;
 		}
 		s.strikeReady = now + Math.round(Points.STRIKE_CD * 20);
+		Motion.send(p, "point_strike", 1);   // 2.5.1.14
 		c.abil.reserve = Math.max(0, c.abil.reserve - Points.STRIKE_COST);
 		double atk = Math.max(1, p.getAttributeValue(Attributes.ATTACK_DAMAGE)) * (1 + 0.5 * d.pen);
 		applying = true;
@@ -865,6 +868,7 @@ public final class V6Logic {
 			}
 		}
 		if (why != null) { bar(p, of(why), ChatFormatting.RED); return InteractionResult.FAIL; }
+		MotionUse.item(p, stack);   // 2.5.1.14 and 2.5.1.15: a talisman thrown, a pill swallowed
 		if (!p.isCreative()) stack.shrink(1);
 		p.level().playSound(null, p.getX(), p.getY(), p.getZ(), SoundEvents.BOOK_PAGE_TURN, SoundSource.PLAYERS, 0.8f, 1.0f);
 		ServerLogic.applyStats(p, c);

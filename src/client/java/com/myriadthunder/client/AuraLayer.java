@@ -32,11 +32,18 @@ public final class AuraLayer extends EnergySwirlLayer<AvatarRenderState, PlayerM
 		return e == null ? null : e.getAttached(ServerLogic.AURA);
 	}
 
+	static boolean newAura(AvatarRenderState s) {
+		Minecraft mc = Minecraft.getInstance();
+		Entity e = mc.level == null ? null : mc.level.getEntity(s.id);
+		return e != null && e.getAttached(com.myriadthunder.AuraSync.AURA_V) != null;
+	}
+
 	@Override public void submit(PoseStack pose, SubmitNodeCollector out, int light, AvatarRenderState s, float yRot, float xRot) {
 		String a = auraOf(s);
 		if (a == null || a.isEmpty() || s.isInvisible) return;
 		String[] parts = a.split(",", -1);
-		if (!parts[0].isEmpty()) draw(pose, out, light, s, "textures/entity/aura/" + parts[0] + ".png", ELEMENT);
+		// 2.5.1.13: a body with the new aura (AuraSync) wears that instead of the old element swirl; the rarity stays
+		if (!parts[0].isEmpty() && !newAura(s)) draw(pose, out, light, s, "textures/entity/aura/" + parts[0] + ".png", ELEMENT);
 		if (parts.length > 1 && !parts[1].isEmpty()) draw(pose, out, light, s, "textures/entity/aura/rarity_" + parts[1] + ".png", RARITY);
 	}
 

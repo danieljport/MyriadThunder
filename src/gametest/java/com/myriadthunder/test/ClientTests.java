@@ -45,6 +45,7 @@ public final class ClientTests implements FabricClientGameTest {
 		if ("familycodex".equals(only)) { FamilyCodexTour.run(ctx); return; } // the Codex family pages and trees (2.5.1.7, WP-K)
 		if ("townedge".equals(only)) { TownEdgeTour.run(ctx); return; } // town edges: scars, floating blocks, the label (playtest 2026-11-25)
 		if ("effects".equals(only)) { EffectsTour.run(ctx); return; } // the effects framework and attack graphics (2.5.1.11, 2.5.1.12)
+		if ("aura".equals(only)) { AuraTour.run(ctx); return; } // the cultivation aura (2.5.1.13)
 		if ("ui".equals(only)) { UiTour.run(ctx); return; } // the simpler screens and the Codex (2.5.0.0)
 		if ("missions".equals(only)) { MissionsTour.run(ctx); return; } // the mission board (2.4.17)
 		if ("materials".equals(only)) { MaterialsTour.run(ctx); return; } // jade, cold iron, cloth, robes (2.4.19)
@@ -62,6 +63,7 @@ public final class ClientTests implements FabricClientGameTest {
 		if ("story".equals(only)) { StoryTour.run(ctx); return; } // the storyline engine (2.4.37)
 		if ("dungeon".equals(only)) { DungeonTour.run(ctx); return; } // the dungeons under the sects (2.4.38)
 		if ("arts".equals(only)) { ArtsTour.run(ctx); return; } // the first wave of story arts (2.4.39)
+		if ("motion".equals(only)) { MotionTour.run(ctx); return; } // attack movement and pill effects (2.5.1.14, 2.5.1.15)
 		if ("robe".equals(only)) { RobeTour.run(ctx); return; } // the full-length robe and the look slot (2.4.31)
 		if ("skins".equals(only)) { SkinsTour.run(ctx); return; } // 2.5.1.9: the drawn sect skins and their 3D pieces
 		if ("forge".equals(only)) { ForgeTour.run(ctx); return; } // the forge and Formations II (2.4.30)

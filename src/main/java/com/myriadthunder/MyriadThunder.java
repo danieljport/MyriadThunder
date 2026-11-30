@@ -35,6 +35,7 @@ public final class MyriadThunder implements ModInitializer {
 		com.myriadthunder.creature.Creatures.init();
 		Net.register();
 		FxNet.register();   // 2.5.1.11: the effects message
+		AuraSync.register();   // 2.5.1.13: the cultivation aura, synced to everyone near
 		// make sure the attachment class is loaded before any world reads it
 		LOGGER.debug("Cultivator data: {}", ServerLogic.CULTIVATOR.identifier());
 
@@ -58,6 +59,7 @@ public final class MyriadThunder implements ModInitializer {
 		com.myriadthunder.world.SectEventRun.init(); // 2.4.57: sect events
 		com.myriadthunder.world.Encounters.init(); // opening an encounter: the resolver and the click (2.4.32)
 		com.myriadthunder.world.Journal.init(); // the Wanderer's Journal (2.4.18)
+		Motion.init(); // 2.5.1.14: attack movement and pill effects, the message to clients
 		SpiritGear.init(); // the equipment page: worn gear drops on death (2.4.29)
 		SpiritStorage.init(); // spiritual storage kept with the player (2.4.32)
 		com.myriadthunder.world.Streak.init();

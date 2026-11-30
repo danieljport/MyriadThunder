@@ -10,9 +10,9 @@
   "environment": "*",
   "entrypoints": {
     "main": ["com.myriadthunder.MyriadThunder"],
-    "client": ["com.myriadthunder.client.MyriadThunderClient", "com.myriadthunder.client.fx.V6ClientInit"]
+    "client": ["com.myriadthunder.client.MyriadThunderClient", "com.myriadthunder.client.fx.V6ClientInit", "com.myriadthunder.client.motion.MotionClient"]
   },
-  "mixins": ["myriadthunder.mixins.json", "myriadthunder.perf.mixins.json", {"config": "myriadthunder.client.mixins.json", "environment": "client"}],
+  "mixins": ["myriadthunder.mixins.json", "myriadthunder.perf.mixins.json", {"config": "myriadthunder.client.mixins.json", "environment": "client"}, {"config": "myriadthunder.motion.mixins.json", "environment": "client"}],
   "depends": {
     "fabricloader": ">=0.20.1",
     "minecraft": "~26.3",

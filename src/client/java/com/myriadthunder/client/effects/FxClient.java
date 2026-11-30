@@ -18,5 +18,6 @@ public final class FxClient {
 			com.myriadthunder.MyriadThunder.id("fx"), (net.minecraft.server.packs.resources.ResourceManagerReloadListener) rm -> { FxStrips.reset(); FxData.reset(); });
 		LevelRenderEvents.COLLECT_SUBMITS.register(FxEngine::collect);
 		AbilityFx.register();
+		com.myriadthunder.client.AuraClient.init();   // 2.5.1.13: the cultivation aura
 	}
 }

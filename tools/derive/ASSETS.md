@@ -576,6 +576,24 @@ Rows are `id | reference | size | status`. Status: `todo`, `placeholder` (regist
 | --- | --- | --- | --- |
 | fx strips (266 PNGs) and fx/strips.json, abilities.json, combos.json for the 110 techniques (tools/fx/make_fx_data.py) | the pixel art strips (preview v11, v12) | mixed | done |
 
+## 2.5.1.13
+
+| id | reference | size | status |
+| --- | --- | --- | --- |
+| aura strips (26, Sonnet) and skin films (4) in textures/fx | the aura design v10 (preview) | mixed | done |
+
+## 2.5.1.14
+
+| id | reference | size | status |
+| --- | --- | --- | --- |
+| motion/poses.json (40 poses for the 110 techniques, melee and item use) | work-2.5.1.14-15/POSE-SPEC.md | - | done |
+
+## 2.5.1.15
+
+| id | reference | size | status |
+| --- | --- | --- | --- |
+| pill strips pill_low, pill_mid, pill_high, pill_peak, pill_tempering (tools/v6/pillfx.py) | art-concepts/2026-11-24/game/fx | mixed | done |
+
 ## 2.5.1.6
 
 | id | reference | size | status |

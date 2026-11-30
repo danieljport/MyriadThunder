@@ -882,6 +882,7 @@ public final class ServerLogic {
 		if (item.kind == PillKind.BREAKTHROUGH) {
 			String why = Gates.breakthrough(p);
 			if (why != null) p.sendOverlayMessage(Component.literal(why).withStyle(ChatFormatting.RED));
+			else Motion.pill(p, item.kind, grade);   // 2.5.1.15
 			return;
 		}
 		if (item.kind == PillKind.MARTIAL) {
@@ -895,6 +896,7 @@ public final class ServerLogic {
 		String[] why = new String[1];
 		String msg = Rules.usePill(c, item.kind, tier, grade, attr, why);
 		if (msg == null) { p.sendOverlayMessage(Component.literal(why[0] == null ? "Nothing happens." : why[0]).withStyle(ChatFormatting.RED)); return; }
+		Motion.pill(p, item.kind, grade);   // 2.5.1.15
 		stack.shrink(1);
 		p.sendOverlayMessage(Component.literal(msg).withStyle(ChatFormatting.GREEN));
 		p.level().playSound(null, p.getX(), p.getY(), p.getZ(), SoundEvents.GENERIC_DRINK, SoundSource.PLAYERS, 0.6f, 1.4f);

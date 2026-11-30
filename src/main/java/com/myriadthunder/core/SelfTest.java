@@ -58,7 +58,9 @@ public final class SelfTest {
 		com.myriadthunder.world.FallenDisciples.selfTest(SelfTest::check);   // 2.5.1.9: fallen disciples
 		com.myriadthunder.world.Looks.selfTest(SelfTest::check);     // fix-looks: a group's tree people reserved up front
 		TrailRules.selfTest(SelfTest::check);                        // WP-T: trails
+		MotionChecks.selfTest(SelfTest::check);                      // 2.5.1.14: poses.json, the attack movement data
 		com.myriadthunder.core.fx.FxReach.selfTest(SelfTest::check);   // 2.5.1.11: the effects' size staircase
+		com.myriadthunder.core.fx.AuraSpec.selfTest(SelfTest::check);   // 2.5.1.13: the aura text round trip
 		saved2517();                                                 // WP-0: the new saved fields stay out of every save until they are set
 		codex();
 		roots();                                                     // fix-tours: hasRoot answers as rootEls().contains

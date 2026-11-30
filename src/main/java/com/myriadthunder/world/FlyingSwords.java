@@ -67,6 +67,7 @@ public final class FlyingSwords {
 			return;
 		}
 		if (qi) c.qi -= cost; else if (!c.ascended) c.mxp -= cost;
+		com.myriadthunder.Motion.send(p, "flying_sword", 1);   // 2.5.1.14
 		ServerLevel lv = p.level();
 		Display.ItemDisplay d = EntityTypes.ITEM_DISPLAY.create(lv, EntitySpawnReason.TRIGGERED);
 		if (d == null) return;

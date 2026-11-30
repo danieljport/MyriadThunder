@@ -46,6 +46,7 @@ public final class NpcRenderer extends MobRenderer<Npc, NpcState, NpcRenderer.Bo
 	public void extractRenderState(Npc entity, NpcState state, float partialTicks) {
 		super.extractRenderState(entity, state, partialTicks);
 		HumanoidMobRenderer.extractHumanoidRenderState(entity, state, partialTicks, this.itemModelResolver);
+		state.id = entity.getId();
 		String skin = entity.skin();
 		state.texture = SKINS.computeIfAbsent(skin, NpcRenderer::texture);
 		state.extras = NpcExtras.of(skin);   // 2.5.1.9: the drawn skins say their own arms (all wide)
