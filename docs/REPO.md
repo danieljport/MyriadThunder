@@ -28,9 +28,9 @@ Never commit (the `.gitignore` covers most of it, but check `git status` before 
 
 ## Tags and releases
 
-- After the PR is merged, tag the merge commit `v<version>` (for example `v2.5.1.15`) and push the tag: `git tag v2.5.1.15 <main-sha> && git push origin v2.5.1.15`.
-- The tag starts the `release.yml` workflow. It builds the jar, runs the core self-test, zips the jar (some browsers refuse a bare jar download) and creates a **draft** GitHub Release with both attached, using `docs/release-notes/RELEASE_NOTES-<version>.md` as its text. Daniel publishes the draft.
-- The GitHub MCP tools here cannot create a release or a tag, and `gh` is not allowed for it, so the tag push (plain `git`) plus the workflow is the way.
+- After the PR is merged, run the **Draft release** workflow (Actions tab, Run workflow, on `main`, tag `v<version>`; or `workflow_dispatch` through the GitHub tools). A plain `git push` of a tag is refused (403) in the cloud sessions, so do not rely on it. A tag pushed by Daniel from his own machine also starts the workflow.
+- The workflow builds the jar, runs the core self-test, zips the jar (some browsers refuse a bare jar download) and creates a **draft** GitHub Release with both attached, using `docs/release-notes/RELEASE_NOTES-<version>.md` as its text. The tag appears at the build commit when Daniel publishes the draft.
+- The GitHub MCP tools here cannot create a release or a tag directly.
 - Delivery to Daniel as before: jar zip, release notes and SETUP in the project folder.
 
 ## CI notes

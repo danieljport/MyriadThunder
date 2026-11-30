@@ -3,6 +3,11 @@ name: Draft release
 on:
   push:
     tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release tag to create (for example v2.5.1.15); built from the branch you run it on'
+        required: true
 
 permissions:
   contents: write
@@ -28,12 +33,19 @@ jobs:
           (cd build/libs && zip -q "${base}-jar.zip" "$(basename "$jar")")
           echo "JAR=$jar" >> "$GITHUB_ENV"
           echo "ZIP=build/libs/${base}-jar.zip" >> "$GITHUB_ENV"
-          echo "VERSION=${GITHUB_REF_NAME#v}" >> "$GITHUB_ENV"
+          tag="${{ github.event.inputs.tag || github.ref_name }}"
+          echo "TAG=$tag" >> "$GITHUB_ENV"
+          echo "VERSION=${tag#v}" >> "$GITHUB_ENV"
       - name: Create a draft release with the jar attached
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           notes="docs/release-notes/RELEASE_NOTES-${VERSION}.md"
           if [ -f "$notes" ]; then extra=(--notes-file "$notes"); else extra=(--generate-notes); fi
-          gh release create "$GITHUB_REF_NAME" "$JAR" "$ZIP" --draft \
-            --title "Myriad Thunder ${VERSION}" "${extra[@]}"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$JAR" "$ZIP" --clobber
+          else
+            # a draft release makes its tag (at this commit) when it is published
+            gh release create "$TAG" "$JAR" "$ZIP" --draft --target "$GITHUB_SHA" \
+              --title "Myriad Thunder ${VERSION}" "${extra[@]}"
+          fi
